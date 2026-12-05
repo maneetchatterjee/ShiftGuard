@@ -1,0 +1,63 @@
+# ShiftGuard
+
+**An evidence-audited investigation of distribution shift in robot runtime assurance.**
+
+Status: research in progress. This repository contains a working research implementation, a recomputation of archived SafeVLA simulation statistics, mathematical assumptions, and experiment/communication artifacts. It does **not** establish a novel algorithm, comprehensive pretrained-VLA benchmark gains, or physical robot safety.
+
+## Verified evidence
+
+- Archived CSVs: 1,350 custom MuJoCo v4 executions + 1,440 ManiSkill executions = 2,790 method executions over 630 matched settings. A separate OpenVLA pilot contributes another 20 archived executions.
+- On archived ManiSkill, geometry succeeds on 333/360 episodes versus 286/360 for combined learned supervision; unsafe counts are 4/360 and 0/360. [Audit](docs/audit.md) retains negative results and paired seed-cluster analysis.
+- The source defines 11 collision spheres, not the 13 claimed in its README. Pooled transition calibration, temperature-split reuse and solver-result acceptance require correction.
+- The fresh local test suite passed 29 tests, including a new real MuJoCo adapter/gating integration and 13 inherited tests. See [test output](outputs/tests.xml). Software checks are not a benchmark efficacy result.
+
+Fresh experiments have their own completion markers in results/. Read [STATUS.md](STATUS.md) before using any claim.
+
+## Method and scope
+
+A frozen risk predictor is calibrated using episode-level worst unsafe-proposal scores in fixed groups defined by past interventions. Static, global ACI and history-conditioned ACI share the same corrected geometric layer. Sparse groups reject; quantiles retain the finite-sample infinity atom. The restricted rank proposition needs a fixed exchangeable rollout generator and does not automatically apply after the calibrator changes the supervisor. [Formulation and proof boundary](docs/formulation.md).
+
+This is an application of established statistical constructions. [Literature/novelty review](docs/literature_review.md) and [comparison matrix](docs/literature_matrix.csv) document close prior work and review depth. An exhaustive full-paper review is still required.
+
+## Run
+
+Use Python 3.12 for the pinned custom simulator. The native LIBERO/OpenVLA reproduction uses a separate MuJoCo 3.1.6 environment.
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/pip install -e '.[test,robot]'
+export PYTHONPATH="$PWD/src" MUJOCO_GL=egl PYOPENGL_PLATFORM=egl
+.venv/bin/python -m pytest tests vendor/safevla/tests -q -p no:cacheprovider
+.venv/bin/python -m shiftguard.cli audit
+.venv/bin/python -m shiftguard.cli diagnostic --config configs/diagnostic.json
+.venv/bin/python -m shiftguard.cli analyze
+```
+
+Windows commands, exact environment records, Docker and HPC scope are in [reproduction.md](docs/reproduction.md). The diagnostic trains a small BC policy from archived demonstrations; it is not a pretrained VLA evaluation. It records failed grounding as a task failure and never substitutes oracle grounding or synthetic results.
+
+## Repository map
+
+| Location | Contents |
+|---|---|
+| src/shiftguard | calibration, history, checked projection, risk training, simulator adapters, evaluation and audit |
+| vendor/safevla | preserved original SafeVLA source, assets, demonstrations, archived CSVs and licenses |
+| configs | exact diagnostic and benchmark configuration |
+| tests | statistical, safety, audit and real-simulator integration tests |
+| results | raw/processed results; completion markers distinguish finished runs |
+| docs | audit, proposal, formulation, protocol, limitations, hardware plan, interviews and CV wording |
+| paper | conference-style LaTeX manuscript, bibliography and supplement |
+| outputs | compiled PDFs, ten-slide PPTX, environment and test records |
+| website | portable static research website (site/ is the separate private Sites checkout) |
+| scripts | reproducibility, remote execution, GPU profiling, SLURM and recording helpers |
+
+## Research artifacts
+
+[Manuscript draft](outputs/manuscript.pdf) · [Supplement](outputs/supplement.pdf) · [Ten-slide interview deck](outputs/ShiftGuard_Research_Interview.pptx) · [Research website](https://shiftguard-research-maneet.mphys2022.chatgpt.site) (owner-private publication)
+
+The website deployment is verified; browser rendering QA was unavailable in this session. Deck slides and manuscript pages were rendered and inspected. The manuscript is a research draft, not submission-ready or an accepted paper.
+
+## Integrity and attribution
+
+Original SafeVLA source: [maneetchatterjee/SafeVLA](https://github.com/maneetchatterjee/SafeVLA), inspected commit `5bf916b4eec84d13de8efd278060dd3c4ca1ca86`. The source snapshot and third-party notices preserve their own licenses. New code is MIT licensed. Menagerie assets are Apache-2.0; checkpoint and benchmark asset licenses require separate verification. No model weights are redistributed here.
+
+Counterfactual collision labels are privileged simulator instrumentation, not hardware observations. Human proxies and illustrative thresholds are not certified human-safety limits. The [completion ledger](docs/deliverables.md) explicitly lists unfinished work, including comprehensive external-benchmark evaluation, decisive ablations and physical validation.

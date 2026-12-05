@@ -1,0 +1,461 @@
+# ShiftGuard: Distribution-Shift-Aware Runtime Assurance for Generalist Robot Policies
+
+## 1. Role and objective
+
+Act as a principal robotics researcher, applied mathematician, machine learning scientist, and research software engineer with expertise equivalent to a senior researcher at CMU Robotics Institute, MIT CSAIL, or Stanford Robotics.
+
+Design, implement, experimentally validate, and critically evaluate a publication-grade robotics research framework named **ShiftGuard: Distribution-Shift-Aware Runtime Assurance for Generalist Robot Policies**.
+
+The objective is to develop a scientifically defensible research contribution potentially suitable for RSS, CoRL, ICRA, IROS, or IEEE RA-L, subject to demonstrated novelty and experimental validation.
+
+This project must demonstrate doctoral-level research potential in:
+
+- Robot learning and embodied intelligence.
+- Vision-language-action models.
+- Safety-critical control.
+- Uncertainty quantification.
+- Distribution shift.
+- Statistical learning theory.
+- Constrained optimization.
+- Reliable autonomous decision-making.
+
+Do not create a superficial demonstration, a simple integration of existing libraries, or a project whose novelty consists solely of combining established methods.
+
+## 2. Existing research foundation
+
+Extend my existing SafeVLA-M research rather than unnecessarily rebuilding its infrastructure.
+
+SafeVLA-M currently incorporates:
+
+- Control barrier function quadratic programming (CBF-QP).
+- A 13-sphere Franka Panda collision model.
+- Human speed-and-separation monitoring.
+- Detour planning.
+- A five-model learned-risk ensemble.
+- Conformal risk calibration.
+- Behavioural cloning and DAgger policies.
+- MuJoCo and ManiSkill 3 simulation environments.
+- Ongoing OpenVLA-7B evaluation in LIBERO.
+
+Previously reported experimental results across 2,790 paired simulated episodes include:
+
+| Metric | Baseline | Safety intervention |
+|---|---:|---:|
+| ManiSkill unsafe episodes | 82% | 1.1% |
+| MuJoCo unsafe episodes | 63% | 1.9% |
+| ManiSkill task success | 51% | 92% |
+| MuJoCo task success | 36% | 82% |
+
+An important observation was degradation in learned-risk discrimination under policy-induced distribution shift, with AUROC decreasing from 0.999 to 0.83.
+
+Treat these as previously reported results requiring independent reproduction and verification, not unquestionable ground truth.
+
+Audit the existing repository, experimental methodology, datasets, statistical tests, and implementation before deciding what can be reused.
+
+## 3. Central research problem
+
+Conventional learned safety mechanisms are often trained or calibrated using trajectories sampled from a particular policy-induced distribution.
+
+However, runtime safety interventions modify the actions executed by the robot. These modifications change subsequent robot states, observations, and trajectory distributions, potentially invalidating the assumptions under which the safety estimator was calibrated.
+
+Investigate the resulting closed-loop feedback problem between:
+
+1. Nominal robot policy.
+2. Safety intervention.
+3. State-distribution shift.
+4. Risk-estimator reliability.
+5. Subsequent safety decisions.
+6. Task completion and recovery.
+
+The central research question is:
+
+**Can intervention-conditioned risk calibration improve the reliability of generalist robot policies under closed-loop distribution shift without introducing excessive conservatism or reducing task completion?**
+
+Explicitly investigate whether this problem warrants a new method or whether existing adaptive calibration techniques already provide a sufficient solution.
+
+## 4. Mandatory literature review and novelty assessment
+
+Before implementation, conduct a comprehensive literature review using current, verifiable publications from arXiv, IEEE, ACM, OpenReview, PMLR, and official research laboratory websites.
+
+Cover:
+
+- Robot foundation models and generalist manipulation policies.
+- Vision-language-action safety.
+- Control barrier functions.
+- Neural and latent control barrier functions.
+- Conformal prediction for sequential decision-making.
+- Adaptive conformal inference.
+- Conformal risk control.
+- Distributionally robust optimization.
+- Closed-loop and policy-induced distribution shift.
+- Runtime assurance and safety shielding.
+- Selective prediction and uncertainty-aware abstention.
+- Robot policy failure prediction.
+- Safe reinforcement learning.
+- Recovery policies and safe alternative actions.
+- Geometric red-teaming and manipulation robustness.
+
+Study relevant research from CMU's Intent Lab, Intelligent Control Lab, LeCAR Lab, R-PAD Lab, Momentum Lab, and other leading robotics laboratories.
+
+Pay particular attention to work by Andrea Bajcsy, Changliu Liu, Guanya Shi, David Held, Jeffrey Ichnowski, and relevant collaborators.
+
+Construct a literature comparison matrix containing:
+
+- Paper title and authors.
+- Publication venue and year.
+- Verified DOI or URL.
+- Research problem.
+- Mathematical formulation.
+- Methodology.
+- Assumptions.
+- Experimental platforms.
+- Strengths and limitations.
+- Relationship to ShiftGuard.
+- Remaining unresolved research questions.
+
+Perform an explicit novelty audit. If the proposed approach substantially duplicates existing research, revise the research question before proceeding.
+
+Do not fabricate citations or claim novelty without supporting evidence.
+
+## 5. Mathematical formulation
+
+Develop a rigorous mathematical formulation of the problem, including:
+
+- Robot state, observation, action, and transition spaces.
+- Partially observable decision-making.
+- Nominal learned policy.
+- Safety constraint functions.
+- Control barrier functions.
+- Intervention operators.
+- Trajectory-dependent risk.
+- Calibration distributions.
+- Post-intervention distributions.
+- Epistemic and aleatoric uncertainty where identifiable.
+- Statistical dependence in sequential trajectories.
+- Task progress and safety trade-offs.
+
+Formulate the runtime decision problem as a constrained optimization or risk-sensitive decision-making problem.
+
+Investigate whether intervention history, intervention magnitude, state-distribution discrepancy, and policy uncertainty provide useful information for conditional calibration.
+
+Consider relevant approaches such as:
+
+- Adaptive conformal inference.
+- Weighted conformal prediction.
+- Intervention-conditioned nonconformity scores.
+- Sequential risk monitoring.
+- Ensemble-based uncertainty estimation.
+- Selective execution and abstention.
+
+Do not indiscriminately combine all these methods. Select the simplest scientifically justified approach.
+
+Derive the proposed algorithm mathematically, identify assumptions, and provide proofs only where valid.
+
+Explicitly distinguish:
+
+- Deterministic safety guarantees.
+- Probabilistic guarantees.
+- Marginal statistical coverage.
+- Conditional coverage.
+- Empirical safety performance.
+
+Never represent empirical collision avoidance or conformal marginal coverage as an unconditional guarantee of physical robot safety.
+
+## 6. Proposed architecture
+
+Develop a modular framework comprising:
+
+### A. Pretrained robot policy interface
+
+Support pretrained policies such as:
+
+- OpenVLA-7B.
+- OpenVLA-OFT, where compatible.
+- Physical Intelligence π0 or π0.5.
+- Other suitable open-weight robot foundation models.
+
+Begin with one successfully reproduced pretrained policy before expanding to additional models.
+
+Do not train a large foundation model from scratch unless there is a compelling scientific justification.
+
+### B. Geometric safety module
+
+Reuse and audit the existing SafeVLA-M geometric safety implementation.
+
+Support:
+
+- Robot kinematic constraints.
+- Collision geometry.
+- Joint limits.
+- Velocity and workspace constraints.
+- CBF-QP safety filtering.
+- Feasibility detection.
+
+Account explicitly for imperfect state estimates and model uncertainty.
+
+### C. Distribution-shift monitoring
+
+Investigate suitable methods for measuring discrepancies between calibration and deployment trajectories.
+
+Distinguish ordinary environmental distribution shifts from shifts specifically induced by safety interventions.
+
+### D. Intervention-conditioned risk calibration
+
+Develop and evaluate a statistical calibration approach that accounts for the consequences of previous interventions.
+
+Compare its effectiveness against established static and adaptive calibration methods.
+
+### E. Runtime assurance
+
+Develop an interpretable mechanism that selects among nominal execution, constrained correction, replanning, recovery, or safe abstention.
+
+Evaluate how these choices affect both safety and task progress.
+
+### F. Experiment instrumentation
+
+Record:
+
+- Observations and robot states.
+- Nominal and executed actions.
+- Safety constraint values.
+- Intervention histories.
+- Predicted risk and realized outcomes.
+- Calibration statistics.
+- Task progress.
+- Runtime overhead.
+- Failure categories.
+
+Maintain comprehensive experimental provenance and reproducibility.
+
+## 7. Simulation and benchmark requirements
+
+Use established external benchmarks rather than exclusively custom-designed environments.
+
+Investigate and select compatible platforms from:
+
+- LIBERO.
+- LIBERO-Safety.
+- ManiSkill 3.
+- MuJoCo.
+- Other independently maintained robot manipulation safety benchmarks.
+
+Verify benchmark availability, licensing, model compatibility, and evaluation protocols.
+
+Evaluate scenarios involving:
+
+- Unseen object configurations.
+- Novel objects.
+- Partial observability.
+- Changes in lighting and perception.
+- Physical parameter variation.
+- Workspace constraints.
+- Policy-induced distribution shifts.
+- Safety-intervention-induced distribution shifts.
+- Combined distribution shifts.
+
+Use ordinary, nonhazardous manipulation tasks and clearly defined safety constraints.
+
+Avoid designing evaluation scenarios that unfairly favour the proposed method.
+
+## 8. Required baseline comparisons
+
+At minimum, compare:
+
+1. Unmodified pretrained robot policy.
+2. Classical geometric safety filtering.
+3. Fixed-threshold learned-risk estimation.
+4. Static conformal calibration.
+5. Established adaptive conformal calibration.
+6. Original SafeVLA-M.
+7. Proposed ShiftGuard method.
+
+Where applicable, include relevant published state-of-the-art methods.
+
+Ensure comparisons use consistent:
+
+- Initial conditions.
+- Random seeds.
+- Task distributions.
+- Safety definitions.
+- Policy checkpoints.
+- Computational budgets.
+- Evaluation metrics.
+
+Include strong, simple baselines. Do not selectively exclude methods that outperform the proposed approach.
+
+## 9. Evaluation metrics
+
+Measure:
+
+- Task success rate.
+- Safe task completion rate.
+- Unsafe episode rate.
+- Constraint violation severity.
+- False-safe decision rate.
+- False-unsafe decision rate.
+- Intervention frequency and magnitude.
+- Recovery success rate.
+- Unnecessary abstention rate.
+- AUROC and AUPRC.
+- Brier score.
+- Expected calibration error.
+- Empirical conformal coverage.
+- Risk-coverage curves.
+- Safety-performance Pareto frontiers.
+- Inference latency.
+- Safety-filter computation time.
+- Computational resource utilization.
+
+Report uncertainty through appropriate confidence intervals and statistical tests.
+
+Account for dependence between observations within trajectories and between paired experimental episodes.
+
+Use clearly separated training, calibration, validation, and test datasets.
+
+Evaluate sensitivity to random seeds, calibration-set size, policy architecture, and distribution-shift severity.
+
+## 10. Ablation studies and scientific analysis
+
+Investigate:
+
+- Performance without intervention conditioning.
+- Performance without adaptive calibration.
+- Performance without the learned-risk estimator.
+- Performance without geometric filtering.
+- Effect of calibration dataset size.
+- Effect of intervention frequency.
+- Effect of uncertainty-estimation methodology.
+- Effect of policy quality.
+- Cross-environment generalization.
+- Cross-policy generalization.
+- Computational overhead.
+
+Explicitly investigate whether the learned component provides meaningful benefits over the simpler geometric baseline.
+
+If the simpler baseline performs better, report this result honestly and investigate why.
+
+Provide qualitative failure analysis, representative trajectories, calibration diagrams, intervention histories, and explanations of unexpected behaviour.
+
+## 11. Physical robot validation
+
+Design an optional physical validation protocol compatible with supervised research platforms such as:
+
+- Franka Panda or Franka Research 3.
+- UFACTORY xArm.
+- SO-101 or another accessible manipulation platform.
+
+Use conservative operating conditions, manufacturer-approved limits, independent emergency stopping, and appropriate laboratory supervision.
+
+Physical validation must not be fabricated or replaced with rendered simulation footage presented as hardware experiments.
+
+If hardware access is unavailable, document this limitation and provide a hardware-independent software interface for future validation.
+
+## 12. Software engineering requirements
+
+Build a research-grade Python repository with:
+
+- Modular architecture.
+- Typed interfaces.
+- Configuration-driven experiments.
+- Reproducible environments.
+- Git version control.
+- Automated unit and integration tests.
+- Deterministic execution where possible.
+- Structured logging.
+- Checkpoint management.
+- Experiment tracking.
+- Automated benchmark evaluation.
+- Publication-quality plotting.
+- Dataset and model provenance.
+- Docker and environment installation instructions.
+- SLURM-compatible HPC execution scripts.
+- GPU memory profiling.
+- Comprehensive documentation.
+
+Support development on Windows or Linux and experiment execution on Linux-based HPC clusters.
+
+Optimize for available A100 and H100 GPU resources without assuming unrestricted allocation.
+
+Use established open-source libraries where appropriate rather than reimplementing reliable components without justification.
+
+## 13. Deliverables
+
+Produce the following:
+
+1. Comprehensive literature review and novelty assessment.
+2. Formal mathematical problem definition.
+3. Research hypothesis and falsification criteria.
+4. Detailed experimental protocol.
+5. Complete implementation.
+6. Reproducible benchmark configurations.
+7. Automated evaluation scripts.
+8. Raw experimental logs and processed results.
+9. Statistical validation.
+10. Ablation studies.
+11. Publication-quality figures.
+12. Qualitative failure analysis.
+13. Public-facing research repository and documentation.
+14. Research project website.
+15. Demonstration video storyboard and recording scripts.
+16. Conference-style manuscript.
+17. Supplementary technical material.
+18. Ten-slide doctoral research interview presentation.
+19. Technical interview questions with mathematically rigorous answers.
+20. Accurate academic CV entries based exclusively on completed work.
+
+## 14. Research integrity requirements
+
+Strictly enforce the following:
+
+- Never fabricate experimental results.
+- Never invent citations or publication acceptance.
+- Never silently replace missing experiments with synthetic results.
+- Never report hypothetical improvements as measured performance.
+- Never claim state-of-the-art performance without appropriate comparisons.
+- Never conceal negative results.
+- Never misuse statistical significance.
+- Never claim formal guarantees beyond established assumptions.
+- Never confuse simulation validation with physical robot validation.
+- Never describe an integration of existing methods as a novel algorithm without evidence.
+
+Maintain a research log that clearly separates completed, ongoing, failed, and proposed work.
+
+## 15. Execution priorities
+
+Follow a staged execution strategy.
+
+**Phase 1 — Audit and minimum viable research validation**
+
+Audit SafeVLA-M, reproduce existing results, verify the distribution-shift observation, and establish an independent pretrained-policy benchmark.
+
+**Phase 2 — Scientific problem characterization**
+
+Quantify when and why risk calibration deteriorates following interventions. Establish strong baseline results and determine whether the identified phenomenon is reproducible.
+
+**Phase 3 — Method development**
+
+Develop the simplest justified intervention-conditioned approach. Derive its mathematical properties and implement it within the existing framework.
+
+**Phase 4 — Comprehensive evaluation**
+
+Conduct controlled comparisons, ablations, cross-policy experiments, statistical analysis, and failure characterization.
+
+**Phase 5 — Research communication**
+
+Prepare the manuscript, reproducibility package, project website, presentation, and interview materials.
+
+Prioritize experimentally verified contributions over ambitious but incomplete functionality.
+
+Given the immediate graduate application deadline, first identify what can be credibly completed and documented within 48–72 hours. Maintain a separate longer-term research roadmap.
+
+## 16. Final instructions
+
+Approach this project as an independent and skeptical researcher.
+
+Challenge my assumptions. Identify flaws in my existing work. Reject scientifically unjustified design choices. If the proposed research direction is insufficiently novel, identify and justify a stronger direction.
+
+The intended outcome is not simply a working safety shield. It is a rigorous scientific investigation that advances understanding of the reliability of generalist robot policies under closed-loop distribution shift.
+
+The resulting work should demonstrate the intellectual independence, mathematical maturity, experimental discipline, and technical competence expected of a competitive doctoral researcher.
+
+Begin by inspecting the existing repository, reviewing the literature, auditing previous results, and producing a detailed research proposal and implementation plan. Subsequently execute the validated plan using available computational resources, explicitly documenting any blockers or experiments that cannot be completed.

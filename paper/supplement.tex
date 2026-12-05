@@ -1,0 +1,33 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,hyperref}
+\title{ShiftGuard: Supplementary Technical Material}
+\author{Maneet Chatterjee}
+\date{6 December 2026 --- research in progress}
+\begin{document}\maketitle
+\section{Reproducibility contract}
+All new experiment claims require raw completed episode traces, a frozen configuration, checkpoint hashes, source revision, independent monitor and correct denominators. Archived table recomputation is not simulator reproduction. A custom-scene BC diagnostic is not pretrained-VLA validation. Passing tests is not evidence of reliable rare-event safety.
+\section{Finite-sample edge cases}
+Let $n$ unsafe eligible episode blocks have scores $B_1,\ldots,B_n$. For $k=\lceil(n+1)(1-\alpha)\rceil$, use the $k$th sorted score, including $+\infty$. With $n=1$ and $\alpha=0.1$, $k=2$ and the threshold must be infinite. Replacing it with the maximum finite score is invalid: for independent continuous identically distributed scores, the new score exceeds the single calibration score with probability $1/2$. Zero unsafe blocks supply no empirical FNR information; a default 0.5 threshold has no coverage justification.
+\section{Adaptive identity and projection}
+The unprojected recursion $a_{e+1}=a_e+\eta(\alpha-M_e)$ telescopes exactly. If instead $a_{e+1}=\Pi(a_e+\eta(\alpha-M_e))$, define $r_e=\Pi(a_e+\eta(\alpha-M_e))-[a_e+\eta(\alpha-M_e)]$. Then
+\[\frac1N\sum_eM_e-\alpha=\frac{a_1-a_{N+1}}{\eta N}+\frac1{\eta N}\sum_er_e.\]
+The projection term cannot simply be omitted. Moreover a bound on detector block errors is not a bound on collisions under corrected execution. Full labels and group-specific eligible episode ordering are explicit requirements.
+\section{Selective feedback and counterfactuals}
+For a proposed action $a$ and correction $u$, observe realized outcome $Y(u)$. The desired nominal detector target is $Y(a)$. Unless $u=a$ or a justified causal model relates the two, $Y(u)$ is not a valid substitute. Simulator clone instrumentation supplies $Y(a)$ only after choosing $u$; the policy must never access that current label. Hardware evaluation must freeze the calibrator or justify an intermittent-feedback estimator.
+\section{Independence and paired inference}
+A matched setting is task, condition, and initialization seed. All methods share that setting. The archived v4 has five methods over 270 settings; ManiSkill has four over 360. These yield 2,790 executions, not 2,790 independent pairs. Reusing a seed across scenes/tasks motivates seed-cluster bootstrap differences. Exact McNemar assumes independent matched pairs; it is reported descriptively. The small diagnostic has only three test-seed clusters and cannot support strong significance claims.
+\section{Guarantee hierarchy}
+\begin{enumerate}
+\item A numerical feasibility check verifies a specific optimization solution under supplied linear constraints.
+\item A continuous-time invariance theorem requires valid dynamics/barriers, feasibility, safe initialization and regularity.
+\item Marginal rank coverage requires exchangeability of fixed-generator blocks.
+\item Fixed-group coverage additionally requires precommitted groups and within-group eligibility assumptions.
+\item Closed-loop empirical collision avoidance is an observed simulator frequency with uncertainty.
+\item Physical robot safety certification is not established by any of the above alone.
+\end{enumerate}
+\section{Ablation and failure registry}
+Required controls include global ACI, static group calibration, geometry only, risk only, state-only groups, shuffled history, matched arbitration, calibration size, policy strength, correction frequency, delayed labels and cross-environment transfer. Record perception/grounding errors, optimizer failures, infeasible barriers, moving-obstacle containment failures, geometric misses, detector false-safes, sparse-bank stops, deadlocks, policy failures and unavailable labels. Retain raw/corrected simulator-artifact analyses.
+\section{Hardware scope}
+No physical validation was performed. Proposed trials require a supervised platform, manufacturer-approved conservative limits, independent emergency stopping, verified command frames/units, calibrated stopping distance, and no person in the active workspace during initial tests. Simulation human proxies and illustrative thresholds are not certified interaction limits.
+\end{document}

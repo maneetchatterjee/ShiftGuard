@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.venv312/
+*.egg-info/
+checkpoints/
+vendor/safevla/checkpoints/
+site/
+pytest-cache-files-*/
+outputs/source_*.tar.gz
+outputs/.sites-archive-*/
+outputs/pdf_qa/
+outputs/*.inspect.ndjson
+literature/primary/
+outputs/shiftguard_site.tar.gz

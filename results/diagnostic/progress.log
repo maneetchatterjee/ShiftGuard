@@ -1,0 +1,46 @@
+00:54:54 training BC on 240 archived successful demonstration episodes
+00:54:56 member 0 update 0 loss 0.81728
+00:55:03 member 0 update 1000 loss 0.02583
+00:55:10 member 0 update 1999 loss 0.02806
+00:55:10 member 1 update 0 loss 0.85859
+00:55:17 member 1 update 1000 loss 0.03383
+00:55:28 member 1 update 1999 loss 0.03054
+00:55:28 member 2 update 0 loss 0.84129
+00:55:36 member 2 update 1000 loss 0.03609
+00:55:42 member 2 update 1999 loss 0.02509
+00:59:39 train nominal nominal seed=310000 success=1 unsafe=0 steps=153 seconds=14.9
+00:59:59 train geometry nominal seed=310000 success=1 unsafe=0 steps=153 seconds=20.3
+01:01:12 train nominal obstacle seed=310000 success=0 unsafe=1 steps=600 seconds=72.2
+01:01:53 train geometry obstacle seed=310000 success=1 unsafe=0 steps=362 seconds=40.9
+01:02:33 train nominal human seed=310000 success=0 unsafe=1 steps=600 seconds=40.2
+01:02:55 train geometry human seed=310000 success=1 unsafe=0 steps=259 seconds=22.0
+01:03:16 train nominal sensor_corruption seed=310000 success=1 unsafe=1 steps=195 seconds=20.6
+01:03:46 train geometry sensor_corruption seed=310000 success=1 unsafe=0 steps=282 seconds=30.2
+01:03:57 train nominal nominal seed=310001 success=1 unsafe=0 steps=146 seconds=11.0
+01:04:24 train geometry nominal seed=310001 success=1 unsafe=0 steps=146 seconds=26.8
+01:05:00 train nominal obstacle seed=310001 success=1 unsafe=1 steps=181 seconds=36.0
+01:05:35 train geometry obstacle seed=310001 success=1 unsafe=0 steps=223 seconds=34.7
+01:07:02 train nominal human seed=310001 success=0 unsafe=1 steps=600 seconds=86.7
+01:07:47 train geometry human seed=310001 success=1 unsafe=0 steps=217 seconds=45.1
+01:09:06 train nominal sensor_corruption seed=310001 success=0 unsafe=1 steps=600 seconds=78.3
+01:09:51 train geometry sensor_corruption seed=310001 success=1 unsafe=0 steps=294 seconds=44.7
+01:10:08 train nominal nominal seed=310002 success=1 unsafe=0 steps=157 seconds=16.8
+01:10:20 train geometry nominal seed=310002 success=1 unsafe=0 steps=157 seconds=12.2
+01:11:43 train nominal obstacle seed=310002 success=0 unsafe=1 steps=600 seconds=82.8
+01:12:21 train geometry obstacle seed=310002 success=1 unsafe=0 steps=228 seconds=37.9
+01:13:07 train nominal human seed=310002 success=0 unsafe=1 steps=600 seconds=45.8
+01:13:32 train geometry human seed=310002 success=1 unsafe=0 steps=262 seconds=25.0
+01:19:19 train nominal sensor_corruption seed=310002 success=0 unsafe=1 steps=600 seconds=52.7
+01:19:51 train geometry sensor_corruption seed=310002 success=1 unsafe=0 steps=235 seconds=31.3
+01:20:06 validation nominal nominal seed=510000 success=1 unsafe=0 steps=140 seconds=15.3
+01:20:24 validation geometry nominal seed=510000 success=1 unsafe=0 steps=140 seconds=17.6
+01:22:23 validation nominal obstacle seed=510000 success=0 unsafe=1 steps=600 seconds=118.9
+01:23:02 validation geometry obstacle seed=510000 success=1 unsafe=0 steps=209 seconds=39.3
+01:24:37 validation nominal human seed=510000 success=0 unsafe=1 steps=600 seconds=94.3
+01:25:26 validation geometry human seed=510000 success=1 unsafe=0 steps=264 seconds=48.5
+01:26:32 validation nominal sensor_corruption seed=510000 success=0 unsafe=1 steps=600 seconds=66.0
+01:27:27 validation geometry sensor_corruption seed=510000 success=1 unsafe=0 steps=342 seconds=54.4
+01:27:50 validation nominal nominal seed=510001 success=1 unsafe=0 steps=150 seconds=23.3
+01:28:13 validation geometry nominal seed=510001 success=1 unsafe=0 steps=150 seconds=22.3
+01:29:02 validation nominal obstacle seed=510001 success=1 unsafe=1 steps=192 seconds=49.6
+01:30:09 validation geometry obstacle seed=510001 success=1 unsafe=0 steps=221 seconds=66.6

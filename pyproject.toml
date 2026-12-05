@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shiftguard"
+version = "0.1.0"
+description = "Auditable intervention-history calibration for robot runtime assurance"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.12,<2", "scikit-learn>=1.4,<2", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+robot = ["mujoco==3.3.5", "torch==2.8.0", "opencv-python-headless==4.12.0.88", "imageio==2.37.2", "imageio-ffmpeg==0.6.0"]
+
+[project.scripts]
+shiftguard = "shiftguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

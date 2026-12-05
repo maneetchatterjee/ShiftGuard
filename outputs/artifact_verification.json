@@ -1,0 +1,13 @@
+{
+  "vendor_hash_mismatches": [],
+  "presentation_slides": 10,
+  "local_website_resources": "pass",
+  "diagnostic": {
+    "completion_marker_present": false,
+    "recorded_gzip_traces": 30
+  },
+  "libero_reproduction": {
+    "completion_marker_present": true,
+    "recorded_gzip_traces": 2
+  }
+}

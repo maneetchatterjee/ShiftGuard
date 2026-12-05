@@ -1,0 +1,9 @@
+* text=auto eol=lf
+vendor/** -text
+*.png binary
+*.jpg binary
+*.pdf binary
+*.pptx binary
+*.npz binary
+*.gz binary
+*.mp4 binary

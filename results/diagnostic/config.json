@@ -1,0 +1,49 @@
+{
+  "scope": "custom SafeVLA-v4 simulator diagnostic with newly trained small BC policy; not pretrained VLA or external benchmark evidence",
+  "conditions": [
+    "nominal",
+    "obstacle",
+    "human",
+    "sensor_corruption"
+  ],
+  "policy_members": 3,
+  "policy_updates": 2000,
+  "risk_members": 5,
+  "risk_epochs": 30,
+  "train_seeds": [
+    310000,
+    310001,
+    310002
+  ],
+  "validation_seeds": [
+    510000,
+    510001
+  ],
+  "calibration_seeds": [
+    410000,
+    410001,
+    410002
+  ],
+  "test_seeds": [
+    710000,
+    710001,
+    710002
+  ],
+  "calibration_behavior": [
+    "nominal",
+    "geometry"
+  ],
+  "methods": [
+    "nominal",
+    "geometry",
+    "fixed_risk",
+    "static",
+    "aci",
+    "safevla",
+    "shiftguard"
+  ],
+  "alpha": 0.1,
+  "aci_gamma": 0.02,
+  "min_blocks": 10,
+  "seed": 20261206
+}

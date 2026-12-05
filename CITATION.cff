@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this research software or audit, cite the repository and exact commit."
+title: "ShiftGuard: Auditing Distribution-Shift-Aware Runtime Assurance"
+type: software
+authors:
+  - family-names: Chatterjee
+    given-names: Maneet
+version: 0.1.0
+date-released: 2026-12-06
+license: MIT

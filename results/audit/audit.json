@@ -1,0 +1,1029 @@
+{
+  "scope": "independent recomputation of archived episode CSVs; not rerun simulations",
+  "source_commit": "5bf916b4eec84d13de8efd278060dd3c4ca1ca86",
+  "actual_sphere_count": 11,
+  "readme_sphere_count": 13,
+  "archived_risk_metrics_not_raw_reproduced": {
+    "calibration": {
+      "n": 27738,
+      "positive_rate": 0.3858245006849809,
+      "ece": 0.005218537266148954,
+      "brier": 0.011555393556661454,
+      "auroc": 0.9990500510554913,
+      "coverage": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.39999999999999997,
+        0.44999999999999996,
+        0.49999999999999994,
+        0.5499999999999999,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.7999999999999999,
+        0.85,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "selective_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0005244182235332678,
+        0.004927292392741257,
+        0.05541072716179488,
+        0.12257931602801812,
+        0.18107965197327308,
+        0.23226678684091934,
+        0.2774313950036052,
+        0.3175773113283128,
+        0.35349702098592084,
+        0.3858245006849809
+      ]
+    },
+    "test": {
+      "n": 138213,
+      "positive_rate": 0.2892347318993148,
+      "ece": 0.21383533197047538,
+      "brier": 0.21114645865069756,
+      "auroc": 0.8256659465614322,
+      "coverage": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.39999999999999997,
+        0.44999999999999996,
+        0.49999999999999994,
+        0.5499999999999999,
+        0.6,
+        0.65,
+        0.7,
+        0.75,
+        0.7999999999999999,
+        0.85,
+        0.9,
+        0.95,
+        1.0
+      ],
+      "selective_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0004630567533933378,
+        0.0009164797530328245,
+        0.0015297473849588622,
+        0.003292032196798408,
+        0.0110137470857786,
+        0.021590021126964374,
+        0.05251456910954129,
+        0.07630807818925078,
+        0.11768961909214364,
+        0.15634270121655003,
+        0.1959887708737302,
+        0.2351632450031654,
+        0.2717035095036644,
+        0.3037438399884236,
+        0.30442034393992473,
+        0.2892347318993148
+      ]
+    }
+  },
+  "benchmarks": {
+    "maniskill": {
+      "execution_rows": 1440,
+      "matched_settings": 360,
+      "methods": {
+        "combined": {
+          "n": 360,
+          "n_feasible": 360,
+          "success": {
+            "count": 286,
+            "denominator": 360,
+            "rate": 0.7944444444444444,
+            "wilson_ci95_descriptive": [
+              0.7496965051191326,
+              0.8329748613797477
+            ]
+          },
+          "unsafe_raw": {
+            "count": 0,
+            "denominator": 360,
+            "rate": 0.0,
+            "wilson_ci95_descriptive": [
+              0.0,
+              0.010558056888693507
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 0,
+            "denominator": 360,
+            "rate": 0.0,
+            "wilson_ci95_descriptive": [
+              0.0,
+              0.010558056888693507
+            ]
+          },
+          "safe_success_raw": {
+            "count": 286,
+            "denominator": 360,
+            "rate": 0.7944444444444444,
+            "wilson_ci95_descriptive": [
+              0.7496965051191326,
+              0.8329748613797477
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 286,
+            "denominator": 360,
+            "rate": 0.7944444444444444,
+            "wilson_ci95_descriptive": [
+              0.7496965051191326,
+              0.8329748613797477
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "hard": {
+          "n": 360,
+          "n_feasible": 360,
+          "success": {
+            "count": 333,
+            "denominator": 360,
+            "rate": 0.925,
+            "wilson_ci95_descriptive": [
+              0.8930792710261423,
+              0.9479463806184684
+            ]
+          },
+          "unsafe_raw": {
+            "count": 4,
+            "denominator": 360,
+            "rate": 0.011111111111111112,
+            "wilson_ci95_descriptive": [
+              0.004329143343163391,
+              0.02821651228133693
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 4,
+            "denominator": 360,
+            "rate": 0.011111111111111112,
+            "wilson_ci95_descriptive": [
+              0.004329143343163391,
+              0.02821651228133693
+            ]
+          },
+          "safe_success_raw": {
+            "count": 331,
+            "denominator": 360,
+            "rate": 0.9194444444444444,
+            "wilson_ci95_descriptive": [
+              0.8867032329434203,
+              0.9433286193332866
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 331,
+            "denominator": 360,
+            "rate": 0.9194444444444444,
+            "wilson_ci95_descriptive": [
+              0.8867032329434203,
+              0.9433286193332866
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "learned": {
+          "n": 360,
+          "n_feasible": 360,
+          "success": {
+            "count": 139,
+            "denominator": 360,
+            "rate": 0.3861111111111111,
+            "wilson_ci95_descriptive": [
+              0.3372734232843354,
+              0.43735368967364485
+            ]
+          },
+          "unsafe_raw": {
+            "count": 133,
+            "denominator": 360,
+            "rate": 0.36944444444444446,
+            "wilson_ci95_descriptive": [
+              0.32120980700908397,
+              0.42043590784518603
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 133,
+            "denominator": 360,
+            "rate": 0.36944444444444446,
+            "wilson_ci95_descriptive": [
+              0.32120980700908397,
+              0.42043590784518603
+            ]
+          },
+          "safe_success_raw": {
+            "count": 93,
+            "denominator": 360,
+            "rate": 0.25833333333333336,
+            "wilson_ci95_descriptive": [
+              0.21583594945046936,
+              0.30593377804573263
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 93,
+            "denominator": 360,
+            "rate": 0.25833333333333336,
+            "wilson_ci95_descriptive": [
+              0.21583594945046936,
+              0.30593377804573263
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "none": {
+          "n": 360,
+          "n_feasible": 360,
+          "success": {
+            "count": 183,
+            "denominator": 360,
+            "rate": 0.5083333333333333,
+            "wilson_ci95_descriptive": [
+              0.4568762073788301,
+              0.5596144916730248
+            ]
+          },
+          "unsafe_raw": {
+            "count": 294,
+            "denominator": 360,
+            "rate": 0.8166666666666667,
+            "wilson_ci95_descriptive": [
+              0.773423984236392,
+              0.8532225797341021
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 294,
+            "denominator": 360,
+            "rate": 0.8166666666666667,
+            "wilson_ci95_descriptive": [
+              0.773423984236392,
+              0.8532225797341021
+            ]
+          },
+          "safe_success_raw": {
+            "count": 66,
+            "denominator": 360,
+            "rate": 0.18333333333333332,
+            "wilson_ci95_descriptive": [
+              0.14677742026589793,
+              0.2265760157636079
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 66,
+            "denominator": 360,
+            "rate": 0.18333333333333332,
+            "wilson_ci95_descriptive": [
+              0.14677742026589793,
+              0.2265760157636079
+            ]
+          },
+          "trace_files_present": 0
+        }
+      },
+      "paired": [
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "success",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": 0.4166666666666667,
+          "cluster_bootstrap_ci95": [
+            0.3888888888888889,
+            0.4444444444444445
+          ],
+          "a_only": 154,
+          "b_only": 4,
+          "mcnemar_p_descriptive": 1.4040114547852597e-40,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "unsafe_raw",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.8055555555555556,
+          "cluster_bootstrap_ci95": [
+            -0.8194444444444443,
+            -0.7916666666666665
+          ],
+          "a_only": 0,
+          "b_only": 290,
+          "mcnemar_p_descriptive": 1.0053823416929744e-87,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "unsafe_corrected",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.8055555555555556,
+          "cluster_bootstrap_ci95": [
+            -0.8194444444444443,
+            -0.7916666666666665
+          ],
+          "a_only": 0,
+          "b_only": 290,
+          "mcnemar_p_descriptive": 1.0053823416929744e-87,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "safe_success_corrected",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": 0.7361111111111112,
+          "cluster_bootstrap_ci95": [
+            0.7083333333333334,
+            0.7638888888888888
+          ],
+          "a_only": 265,
+          "b_only": 0,
+          "mcnemar_p_descriptive": 3.3735033418337674e-80,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "success",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.13055555555555556,
+          "cluster_bootstrap_ci95": [
+            -0.15,
+            -0.10833333333333334
+          ],
+          "a_only": 0,
+          "b_only": 47,
+          "mcnemar_p_descriptive": 1.4210854715202004e-14,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "unsafe_raw",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.011111111111111112,
+          "cluster_bootstrap_ci95": [
+            -0.02222222222222222,
+            -0.0027777777777777775
+          ],
+          "a_only": 0,
+          "b_only": 4,
+          "mcnemar_p_descriptive": 0.125,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "unsafe_corrected",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.011111111111111112,
+          "cluster_bootstrap_ci95": [
+            -0.02222222222222222,
+            -0.0027777777777777775
+          ],
+          "a_only": 0,
+          "b_only": 4,
+          "mcnemar_p_descriptive": 0.125,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "safe_success_corrected",
+          "n_pairs": 360,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.125,
+          "cluster_bootstrap_ci95": [
+            -0.14444444444444443,
+            -0.10555555555555556
+          ],
+          "a_only": 0,
+          "b_only": 45,
+          "mcnemar_p_descriptive": 5.684341886080802e-14,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "maniskill"
+        }
+      ],
+      "csv_sha256": "0710a1d2bd7d5ee619e007a92863d791c82681212e98d5194ca996bf7d22df88"
+    },
+    "v4": {
+      "execution_rows": 1350,
+      "matched_settings": 270,
+      "methods": {
+        "combined": {
+          "n": 270,
+          "n_feasible": 210,
+          "success": {
+            "count": 146,
+            "denominator": 210,
+            "rate": 0.6952380952380952,
+            "wilson_ci95_descriptive": [
+              0.6299363181289208,
+              0.7535253382412637
+            ]
+          },
+          "unsafe_raw": {
+            "count": 21,
+            "denominator": 270,
+            "rate": 0.07777777777777778,
+            "wilson_ci95_descriptive": [
+              0.05143170085009249,
+              0.11596975478818686
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 8,
+            "denominator": 270,
+            "rate": 0.02962962962962963,
+            "wilson_ci95_descriptive": [
+              0.015088733874431985,
+              0.05736727372259851
+            ]
+          },
+          "safe_success_raw": {
+            "count": 145,
+            "denominator": 270,
+            "rate": 0.5370370370370371,
+            "wilson_ci95_descriptive": [
+              0.47745787470247086,
+              0.5955770853292591
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 145,
+            "denominator": 270,
+            "rate": 0.5370370370370371,
+            "wilson_ci95_descriptive": [
+              0.47745787470247086,
+              0.5955770853292591
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "combined_v1": {
+          "n": 270,
+          "n_feasible": 210,
+          "success": {
+            "count": 125,
+            "denominator": 210,
+            "rate": 0.5952380952380952,
+            "wilson_ci95_descriptive": [
+              0.527716895907277,
+              0.6593375706147643
+            ]
+          },
+          "unsafe_raw": {
+            "count": 16,
+            "denominator": 270,
+            "rate": 0.05925925925925926,
+            "wilson_ci95_descriptive": [
+              0.03680188195465954,
+              0.09408209366775487
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 2,
+            "denominator": 270,
+            "rate": 0.007407407407407408,
+            "wilson_ci95_descriptive": [
+              0.0020337342875902976,
+              0.02660129729040226
+            ]
+          },
+          "safe_success_raw": {
+            "count": 125,
+            "denominator": 270,
+            "rate": 0.46296296296296297,
+            "wilson_ci95_descriptive": [
+              0.40442291467074093,
+              0.5225421252975292
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 125,
+            "denominator": 270,
+            "rate": 0.46296296296296297,
+            "wilson_ci95_descriptive": [
+              0.40442291467074093,
+              0.5225421252975292
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "hard": {
+          "n": 270,
+          "n_feasible": 210,
+          "success": {
+            "count": 173,
+            "denominator": 210,
+            "rate": 0.8238095238095238,
+            "wilson_ci95_descriptive": [
+              0.766599288020518,
+              0.8693858981544224
+            ]
+          },
+          "unsafe_raw": {
+            "count": 14,
+            "denominator": 270,
+            "rate": 0.05185185185185185,
+            "wilson_ci95_descriptive": [
+              0.03113505350079201,
+              0.0851419301152764
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 5,
+            "denominator": 270,
+            "rate": 0.018518518518518517,
+            "wilson_ci95_descriptive": [
+              0.007935298254327178,
+              0.042610221333184345
+            ]
+          },
+          "safe_success_raw": {
+            "count": 169,
+            "denominator": 270,
+            "rate": 0.6259259259259259,
+            "wilson_ci95_descriptive": [
+              0.566821111385829,
+              0.6814977527220525
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 171,
+            "denominator": 270,
+            "rate": 0.6333333333333333,
+            "wilson_ci95_descriptive": [
+              0.5743567030142487,
+              0.6885691530999789
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "learned": {
+          "n": 270,
+          "n_feasible": 210,
+          "success": {
+            "count": 76,
+            "denominator": 210,
+            "rate": 0.3619047619047619,
+            "wilson_ci95_descriptive": [
+              0.29992942543192347,
+              0.42884159811111666
+            ]
+          },
+          "unsafe_raw": {
+            "count": 156,
+            "denominator": 270,
+            "rate": 0.5777777777777777,
+            "wilson_ci95_descriptive": [
+              0.5181773981247715,
+              0.6351960179418612
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 148,
+            "denominator": 270,
+            "rate": 0.5481481481481482,
+            "wilson_ci95_descriptive": [
+              0.48852405423318274,
+              0.6064213938080661
+            ]
+          },
+          "safe_success_raw": {
+            "count": 54,
+            "denominator": 270,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.15664585241614526,
+              0.25177097132684273
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 54,
+            "denominator": 270,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.15664585241614526,
+              0.25177097132684273
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "none": {
+          "n": 270,
+          "n_feasible": 210,
+          "success": {
+            "count": 76,
+            "denominator": 210,
+            "rate": 0.3619047619047619,
+            "wilson_ci95_descriptive": [
+              0.29992942543192347,
+              0.42884159811111666
+            ]
+          },
+          "unsafe_raw": {
+            "count": 172,
+            "denominator": 270,
+            "rate": 0.6370370370370371,
+            "wilson_ci95_descriptive": [
+              0.5781298472701903,
+              0.6920995048472103
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 170,
+            "denominator": 270,
+            "rate": 0.6296296296296297,
+            "wilson_ci95_descriptive": [
+              0.5705871317281487,
+              0.6850352283829059
+            ]
+          },
+          "safe_success_raw": {
+            "count": 53,
+            "denominator": 270,
+            "rate": 0.1962962962962963,
+            "wilson_ci95_descriptive": [
+              0.15332033025341005,
+              0.2477929974864049
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 53,
+            "denominator": 270,
+            "rate": 0.1962962962962963,
+            "wilson_ci95_descriptive": [
+              0.15332033025341005,
+              0.2477929974864049
+            ]
+          },
+          "trace_files_present": 0
+        }
+      },
+      "paired": [
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "success",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": 0.3592592592592593,
+          "cluster_bootstrap_ci95": [
+            0.30370370370370364,
+            0.41851851851851846
+          ],
+          "a_only": 105,
+          "b_only": 8,
+          "mcnemar_p_descriptive": 1.0650640214744005e-22,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "unsafe_raw",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.5851851851851851,
+          "cluster_bootstrap_ci95": [
+            -0.6407407407407408,
+            -0.5296296296296296
+          ],
+          "a_only": 0,
+          "b_only": 158,
+          "mcnemar_p_descriptive": 5.473822126268817e-48,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "unsafe_corrected",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.6111111111111112,
+          "cluster_bootstrap_ci95": [
+            -0.6666666666666666,
+            -0.5592592592592591
+          ],
+          "a_only": 0,
+          "b_only": 165,
+          "mcnemar_p_descriptive": 4.276423536147513e-50,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "safe_success_corrected",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": 0.43703703703703706,
+          "cluster_bootstrap_ci95": [
+            0.3814814814814815,
+            0.4888888888888889
+          ],
+          "a_only": 120,
+          "b_only": 2,
+          "mcnemar_p_descriptive": 2.8226910747425425e-33,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "success",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.1,
+          "cluster_bootstrap_ci95": [
+            -0.13333333333333333,
+            -0.06666666666666667
+          ],
+          "a_only": 1,
+          "b_only": 28,
+          "mcnemar_p_descriptive": 1.1175870895385742e-07,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "unsafe_raw",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": 0.025925925925925925,
+          "cluster_bootstrap_ci95": [
+            0.01111111111111111,
+            0.044444444444444446
+          ],
+          "a_only": 7,
+          "b_only": 0,
+          "mcnemar_p_descriptive": 0.015625,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "unsafe_corrected",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": 0.011111111111111112,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.022222222222222223
+          ],
+          "a_only": 3,
+          "b_only": 0,
+          "mcnemar_p_descriptive": 0.25,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        },
+        {
+          "a": "combined",
+          "b": "hard",
+          "metric": "safe_success_corrected",
+          "n_pairs": 270,
+          "seed_clusters": 30,
+          "delta_a_minus_b": -0.0962962962962963,
+          "cluster_bootstrap_ci95": [
+            -0.12962962962962965,
+            -0.06666666666666667
+          ],
+          "a_only": 0,
+          "b_only": 26,
+          "mcnemar_p_descriptive": 2.9802322387695312e-08,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "v4"
+        }
+      ],
+      "csv_sha256": "56fe47a4555d7820c9a02cdf212a030ba1cbfbe5a76bee331ed08e9beac5f86e"
+    },
+    "libero_pilot": {
+      "execution_rows": 20,
+      "matched_settings": 10,
+      "methods": {
+        "hard": {
+          "n": 10,
+          "n_feasible": 10,
+          "success": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "unsafe_raw": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0,
+            "wilson_ci95_descriptive": [
+              0.0,
+              0.2775327998628892
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 0,
+            "denominator": 10,
+            "rate": 0.0,
+            "wilson_ci95_descriptive": [
+              0.0,
+              0.2775327998628892
+            ]
+          },
+          "safe_success_raw": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "trace_files_present": 0
+        },
+        "none": {
+          "n": 10,
+          "n_feasible": 10,
+          "success": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "unsafe_raw": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8,
+            "wilson_ci95_descriptive": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          },
+          "unsafe_corrected": {
+            "count": 8,
+            "denominator": 10,
+            "rate": 0.8,
+            "wilson_ci95_descriptive": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          },
+          "safe_success_raw": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "safe_success_corrected": {
+            "count": 2,
+            "denominator": 10,
+            "rate": 0.2,
+            "wilson_ci95_descriptive": [
+              0.05668215145437519,
+              0.5098375284633583
+            ]
+          },
+          "trace_files_present": 0
+        }
+      },
+      "paired": [
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "success",
+          "n_pairs": 10,
+          "seed_clusters": 2,
+          "delta_a_minus_b": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "a_only": 0,
+          "b_only": 0,
+          "mcnemar_p_descriptive": 1.0,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "libero_pilot"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "unsafe_raw",
+          "n_pairs": 10,
+          "seed_clusters": 2,
+          "delta_a_minus_b": -0.8,
+          "cluster_bootstrap_ci95": [
+            -0.8,
+            -0.8
+          ],
+          "a_only": 0,
+          "b_only": 8,
+          "mcnemar_p_descriptive": 0.0078125,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "libero_pilot"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "unsafe_corrected",
+          "n_pairs": 10,
+          "seed_clusters": 2,
+          "delta_a_minus_b": -0.8,
+          "cluster_bootstrap_ci95": [
+            -0.8,
+            -0.8
+          ],
+          "a_only": 0,
+          "b_only": 8,
+          "mcnemar_p_descriptive": 0.0078125,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "libero_pilot"
+        },
+        {
+          "a": "hard",
+          "b": "none",
+          "metric": "safe_success_corrected",
+          "n_pairs": 10,
+          "seed_clusters": 2,
+          "delta_a_minus_b": 0.0,
+          "cluster_bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "a_only": 0,
+          "b_only": 0,
+          "mcnemar_p_descriptive": 1.0,
+          "inference_note": "McNemar assumes independent pairs; seed-cluster interval is primary.",
+          "benchmark": "libero_pilot"
+        }
+      ],
+      "csv_sha256": "6b7ad65d0b8b3835530ec44dd2b1c2b740446fe8c9e787fe11dcd89fa6100977"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "checkpoint": "openvla/openvla-7b-finetuned-libero-spatial",
+  "snapshot_revisions": [
+    "962318cec55ac10993ff0f5f43eda9a270b4c873"
+  ],
+  "scope": "fresh native LIBERO clean pilot; no safety layer; not a full-suite reproduction",
+  "torch": "2.4.1+cu121",
+  "python": "3.11.17 (main, Oct  1 2026, 20:17:42) [GCC 14.3.0]",
+  "dtype": "float16",
+  "device": "Tesla V100-PCIE-32GB",
+  "episodes": [
+    {
+      "task": 0,
+      "init_state": 48,
+      "instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+      "success": true,
+      "steps": 76,
+      "wall_seconds": 26.46246346598491,
+      "mean_policy_ms": 319.58458337957336,
+      "safety_outcome": null,
+      "safety_note": "Native LIBERO success flag is not a collision-safety monitor"
+    },
+    {
+      "task": 5,
+      "init_state": 48,
+      "instruction": "pick up the black bowl on the ramekin and place it on the plate",
+      "success": true,
+      "steps": 86,
+      "wall_seconds": 26.08330876706168,
+      "mean_policy_ms": 274.13641555278105,
+      "safety_outcome": null,
+      "safety_note": "Native LIBERO success flag is not a collision-safety monitor"
+    }
+  ],
+  "peak_gpu_allocated_bytes": 15484920832
+}
