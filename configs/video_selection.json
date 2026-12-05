@@ -1,0 +1,8 @@
+{
+  "selection_rule": "lowest configured held-out seed, first three configured conditions, fixed methods; chosen before held-out results",
+  "seed": 710000,
+  "conditions": ["nominal", "obstacle", "human"],
+  "methods": ["nominal", "geometry", "shiftguard"],
+  "fps": 25,
+  "scope": "custom BC simulation diagnostic; logged pose replay, not physical validation or a native VLA comparison"
+}

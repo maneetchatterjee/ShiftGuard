@@ -1,0 +1,13 @@
+{
+  "scope": "predeclared exploratory offline predictive control; not causal or a runtime policy comparison",
+  "features": ["current_27_features", "current_27_features_plus_pre_action_history_level_and_previous_correction_magnitude"],
+  "model": "StandardScaler and LogisticRegression",
+  "C": 1.0,
+  "max_iter": 2000,
+  "class_weight": null,
+  "fit_split": "train",
+  "temperature_split": "validation",
+  "evaluate_split": "test",
+  "seed": 20261206,
+  "selection_note": "Specified before any held-out diagnostic episode was recorded. No hyperparameter search. Not a sufficient-state or matched-arbitration control."
+}
