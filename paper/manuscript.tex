@@ -17,7 +17,7 @@ Runtime safety interventions alter the actions and future observations of a robo
 \section{Introduction}
 Generalist robot policies offer a reusable mapping from visual observations and language to actions \cite{openvla,pi0,octo}. Runtime filtering is attractive because it can intervene without retraining a foundation model. Yet an intervention changes the subsequent trajectory, including the states used by the filter's learned detector. A detector may therefore participate in changing the distribution it judges.
 
-This observation is not by itself novel. Policy-induced shift has long motivated imitation-learning methods such as DAgger \cite{dagger}. Adaptive conformal inference \cite{aci}, Conformal Decision Theory \cite{cdt}, ConformalDAgger \cite{iqt}, and Conformal Policy Control \cite{cpc} cover substantial parts of the statistical and decision-making problem. Robot safety layers, including VLSA/AEGIS and uncertainty-aware latent filters, also rule out a generic integration claim \cite{vlsa,latent}.
+This observation is not by itself novel. Policy-induced shift has long motivated imitation-learning methods such as DAgger \cite{dagger}. Adaptive conformal inference \cite{aci}, Conformal Decision Theory \cite{cdt}, ConformalDAgger \cite{iqt}, and Conformal Policy Control \cite{cpc} cover substantial parts of the statistical and decision-making problem. VLSA/AEGIS explicitly reports safety-induced unfamiliar states and task failures; robot safety layers and uncertainty-aware latent filters also rule out a generic integration claim \cite{vlsa,latent}.
 
 Our immediate contribution is an evidence audit and a falsifiable experimental design. The candidate implementation is a hypothesis-testing instrument built from established components. A stronger contribution would require demonstrating that history explains residual deployment error beyond state information and global adaptive calibration, and that this improves the joint safety/task outcome over geometric filtering. Neither conclusion is assumed.
 
@@ -138,7 +138,7 @@ A new small three-member BC ensemble is trained for 2,000 updates per member fro
 The seven methods are nominal, checked geometry, fixed risk, pooled static block calibration, pooled ACI, original SafeVLA logic, and history-conditioned block ACI. New risk-gate methods share geometry and hold/abort logic; legacy combined SafeVLA uses different margin/slack arbitration. Matched-arbitration controls are therefore required before attributing a difference solely to calibration.
 
 \subsection{Pretrained-policy reproduction}
-The independent native LIBERO pilot uses the cached OpenVLA spatial checkpoint, tasks 0 and 5, init-state index 48, a 220-step horizon and 10 no-op settling steps. It preserves rotated agentview, native image preprocessing and gripper conventions. These development episodes are excluded from later confirmatory tests. Native task success is not an independent physical-safety endpoint. The pilot completion and outcomes are recorded separately in the raw run artifacts; this manuscript does not substitute an uncompleted pilot for benchmark evidence.
+The independent native LIBERO pilot uses the cached OpenVLA spatial checkpoint, tasks 0 and 5, init-state index 48, a 220-step horizon and 10 no-op settling steps. It preserves rotated agentview, native image preprocessing and gripper conventions. These development episodes are excluded from later confirmatory tests. Native task success is not an independent physical-safety endpoint. Both preselected native cases completed successfully, in 76 and 86 policy steps. Mean policy inference was 319.6 and 274.1 ms on a Tesla V100-32GB, respectively. Raw actions and decoded videos are preserved. Two development cases do not establish a generalized success rate, safety outcome, or ShiftGuard improvement.
 
 \subsection{Decisive controls and endpoints}
 Hold model, state randomization, action noise and perception fixed while varying environment and supervisor independently. Add state-only, shuffled-history, matched-arbitration, no-adaptation, no-learned-risk and no-geometry controls. Evaluate calibration-set size, correction budget, policy strength, cross-policy and cross-environment transfer. Recovery is task completion after intervention, reported descriptively rather than causally.
@@ -156,3 +156,4 @@ The repository preserves original source licenses, source hashes, split definiti
 \bibliographystyle{plain}
 \bibliography{references}
 \end{document}
+

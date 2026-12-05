@@ -161,20 +161,20 @@
     "problem": "policy-authored distribution change",
     "formulation": "risk-controlled policy selection via generalized CRC and likelihood ratios",
     "method": "reference/optimized policy construction",
-    "assumptions": "paper-specific stability and sampling assumptions",
+    "assumptions": "safe reference; exact weights; Lipschitz/stability correction",
     "platforms": "medical QA; active learning; black-box optimization",
     "strength": "direct policy-shift treatment",
-    "limitations": "robot sequence observability and density support need checking",
+    "limitations": "approximate weights and robot context/state shift prevent automatic theorem transfer",
     "relationship": "closest conceptual prior",
     "open_question": "Can its assumptions be met for closed-loop manipulation?",
-    "review_depth": "full HTML accessed; selected sections reviewed"
+    "review_depth": "Theorems 4.2/4.5; Appendices B.3/C.1 reviewed"
   },
   {
     "id": "cdt",
-    "title": "Conformal Decision Theory: Safe Autonomous Decisions Without Distributions",
+    "title": "Conformal Decision Theory: Safe Autonomous Decisions from Imperfect Predictions",
     "authors": "Jordan Lekeufack; Anastasios N. Angelopoulos; Andrea Bajcsy; Michael I. Jordan; Jitendra Malik",
     "venue_year": "official project, 2024-era work; venue not audited",
-    "url": "https://conformal-decision.github.io/",
+    "url": "https://arxiv.org/html/2310.05921v3",
     "problem": "decision risk rather than prediction sets",
     "formulation": "lambda_(t+1)=lambda_t+eta(epsilon-loss_t)",
     "method": "online decision calibration",
@@ -184,14 +184,14 @@
     "limitations": "risk definition and bounds must match application",
     "relationship": "major novelty overlap",
     "open_question": "Why calibrate detector scores instead of decisions?",
-    "review_depth": "official project algorithm and experiments"
+    "review_depth": "Definition 1/Theorem 1 and proof reviewed"
   },
   {
     "id": "iqt",
     "title": "Conformalized Interactive Imitation Learning: Handling Expert Shift and Intermittent Feedback",
     "authors": "Michelle Zhao; Henny Admoni; Reid Simmons; Aaditya Ramdas; Andrea Bajcsy",
     "venue_year": "ICLR 2025 (official profile)",
-    "url": "https://cmu-intentlab.github.io/conformalized-interactive-il/",
+    "url": "https://arxiv.org/html/2410.08852v2",
     "problem": "expert shift and sparse labels",
     "formulation": "intermittent quantile tracking",
     "method": "ConformalDAgger",
@@ -201,7 +201,7 @@
     "limitations": "different target from counterfactual collision labels",
     "relationship": "no first online intervention-calibration claim",
     "open_question": "Can rejected-action labels be observed or modeled?",
-    "review_depth": "official project methods"
+    "review_depth": "methods and Appendices C/D reviewed"
   },
   {
     "id": "wcp",
@@ -242,7 +242,7 @@
     "title": "SAFE: Multitask Failure Detection for Vision-Language-Action Models",
     "authors": "Qiao Gu; Yuanliang Ju; Shengxiang Sun; Igor Gilitschenski; Haruki Nishimura; Masha Itkina; Florian Shkurti",
     "venue_year": "NeurIPS 2025",
-    "url": "https://arxiv.org/abs/2506.09937",
+    "url": "https://arxiv.org/html/2506.09937v2",
     "problem": "unseen-task VLA failure detection",
     "formulation": "scalar failure score from internal policy features",
     "method": "supervised multitask detector with conformal stopping",
@@ -252,14 +252,14 @@
     "limitations": "failure prediction is not physical constraint enforcement",
     "relationship": "strong learned detector baseline",
     "open_question": "How does action correction alter internal-feature reliability?",
-    "review_depth": "primary abstract and official code README"
+    "review_depth": "Section 4.3; Appendices C.2/F.2 reviewed"
   },
   {
     "id": "fiper",
     "title": "Failure Prediction at Runtime for Generative Robot Policies",
     "authors": "Ralf Roemer; Adrian Kobras; Luca Worbis; Angela P. Schoellig",
     "venue_year": "NeurIPS 2025",
-    "url": "https://arxiv.org/abs/2510.09459",
+    "url": "https://arxiv.org/html/2510.09459v2",
     "problem": "runtime generative-policy failure",
     "formulation": "RND feature OOD and action-chunk entropy",
     "method": "conformal calibration on successes",
@@ -269,7 +269,7 @@
     "limitations": "cannot infer proposed method superiority",
     "relationship": "mandatory related failure monitor",
     "open_question": "Does action correction break success-only calibration?",
-    "review_depth": "primary abstract"
+    "review_depth": "methods; Appendices A.3/C.4/D reviewed"
   },
   {
     "id": "vlsa",
@@ -283,10 +283,10 @@
     "assumptions": "geometric/model and feasibility assumptions",
     "platforms": "SafeLIBERO manipulation",
     "strength": "direct VLA safety-layer prior",
-    "limitations": "does not by itself settle endogenous calibration",
-    "relationship": "eliminates generic architecture novelty",
+    "limitations": "reports safety-induced shift; end-effector/perception/translation limitations",
+    "relationship": "eliminates wrapper and safety-induced-state-shift novelty",
     "open_question": "Do uncertainty and recovery improve over CBF alone?",
-    "review_depth": "full HTML accessed; methods reviewed"
+    "review_depth": "methods, evaluation and limitations sections reviewed"
   },
   {
     "id": "multisafe",
@@ -303,7 +303,7 @@
     "limitations": "our geometric simulator does not test those hazards",
     "relationship": "separate calibration from information absence",
     "open_question": "Can history compensate only for memory rather than shift?",
-    "review_depth": "official project methods and limitations"
+    "review_depth": "methods and Appendices C/D reviewed and limitations"
   },
   {
     "id": "dagger",

@@ -483,7 +483,7 @@ Underfull \hbox (badness 2799) in paragraph at lines 154--155
 \TU/lmr/m/n/10 The repository preserves original source licenses,
  []
 
-(manuscript.bbl [4]
+[4] (manuscript.bbl
 Underfull \hbox (badness 3701) in paragraph at lines 10--14
 []\TU/lmr/m/n/10 Anastasios N. Angelopoulos, Stephen Bates,
  []
@@ -497,4 +497,4 @@ Underfull \hbox (badness 1502) in paragraph at lines 63--67
 Package rerunfilecheck Info: File `manuscript.out' has not changed.
 (rerunfilecheck)             Checksum: 4C6CE5FCE0E09A7CE472BC98835546B6;2446.
  )
-Output written on manuscript.xdv (5 pages, 220384 bytes).
+Output written on manuscript.xdv (5 pages, 222600 bytes).

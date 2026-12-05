@@ -14,7 +14,7 @@
 | Ablation studies | protocol/roadmap | Main ACI/static/geometry controls implemented; full ablation campaign pending |
 | Figures | results/figures | Archived audit figures complete; fresh figures require completed runs |
 | Failure analysis | audit.md; limitations.md; raw trace reasons | Documented source/statistical/perception failures; comprehensive trajectory analysis pending |
-| Public-facing repository | local git repository and README | GitHub publication pending final source/claim review |
+| Public-facing repository | https://github.com/maneetchatterjee/ShiftGuard | Published with explicit user approval; CI passed; private deployment archive excluded from branch history |
 | Project website | Sites deployed URL; site/dist | Owner-private; HTTP/assets checked, browser visual QA unavailable |
 | Video storyboard/scripts | video_storyboard.md; record_video.py; native pilot recording | Storyboard/script complete; candidate comparative video pending real selected trajectories |
 | Conference manuscript | outputs/manuscript.pdf; paper/manuscript.tex | Compiled/rendered research draft, not submission-ready |

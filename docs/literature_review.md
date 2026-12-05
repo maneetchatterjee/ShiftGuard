@@ -65,15 +65,15 @@ monotone risk threshold selection; (n Rhat(lambda)+B)/(n+1) <= alpha. Assumption
 
 ### Conformal Policy Control
 Drew Prinster; Clara Fannjiang; Ji Won Park; Kyunghyun Cho; Anqi Liu; Suchi Saria; Samuel Stanton. ICML 2026 (official code). [Primary source](https://arxiv.org/html/2603.02196v1).
-reference/optimized policy construction; risk-controlled policy selection via generalized CRC and likelihood ratios. Assumptions: paper-specific stability and sampling assumptions. Strength: direct policy-shift treatment. Limitation: robot sequence observability and density support need checking. ShiftGuard: closest conceptual prior. Open: Can its assumptions be met for closed-loop manipulation? Review: full HTML accessed; selected sections reviewed.
+reference/optimized policy construction; risk-controlled policy selection via generalized CRC and likelihood ratios. Assumptions: safe reference; exact weights; Lipschitz/stability correction. Strength: direct policy-shift treatment. Limitation: approximate weights and robot context/state shift prevent automatic theorem transfer. ShiftGuard: closest conceptual prior. Open: Can its assumptions be met for closed-loop manipulation? Review: Theorems 4.2/4.5; Appendices B.3/C.1 reviewed.
 
-### Conformal Decision Theory: Safe Autonomous Decisions Without Distributions
-Jordan Lekeufack; Anastasios N. Angelopoulos; Andrea Bajcsy; Michael I. Jordan; Jitendra Malik. official project, 2024-era work; venue not audited. [Primary source](https://conformal-decision.github.io/).
-online decision calibration; lambda_(t+1)=lambda_t+eta(epsilon-loss_t). Assumptions: feedback and controller responsiveness. Strength: direct risk feedback. Limitation: risk definition and bounds must match application. ShiftGuard: major novelty overlap. Open: Why calibrate detector scores instead of decisions? Review: official project algorithm and experiments.
+### Conformal Decision Theory: Safe Autonomous Decisions from Imperfect Predictions
+Jordan Lekeufack; Anastasios N. Angelopoulos; Andrea Bajcsy; Michael I. Jordan; Jitendra Malik. official project, 2024-era work; venue not audited. [Primary source](https://arxiv.org/html/2310.05921v3).
+online decision calibration; lambda_(t+1)=lambda_t+eta(epsilon-loss_t). Assumptions: feedback and controller responsiveness. Strength: direct risk feedback. Limitation: risk definition and bounds must match application. ShiftGuard: major novelty overlap. Open: Why calibrate detector scores instead of decisions? Review: Definition 1/Theorem 1 and proof reviewed.
 
 ### Conformalized Interactive Imitation Learning: Handling Expert Shift and Intermittent Feedback
-Michelle Zhao; Henny Admoni; Reid Simmons; Aaditya Ramdas; Andrea Bajcsy. ICLR 2025 (official profile). [Primary source](https://cmu-intentlab.github.io/conformalized-interactive-il/).
-ConformalDAgger; intermittent quantile tracking. Assumptions: probabilistic feedback model. Strength: handles intermittent expert feedback. Limitation: different target from counterfactual collision labels. ShiftGuard: no first online intervention-calibration claim. Open: Can rejected-action labels be observed or modeled? Review: official project methods.
+Michelle Zhao; Henny Admoni; Reid Simmons; Aaditya Ramdas; Andrea Bajcsy. ICLR 2025 (official profile). [Primary source](https://arxiv.org/html/2410.08852v2).
+ConformalDAgger; intermittent quantile tracking. Assumptions: probabilistic feedback model. Strength: handles intermittent expert feedback. Limitation: different target from counterfactual collision labels. ShiftGuard: no first online intervention-calibration claim. Open: Can rejected-action labels be observed or modeled? Review: methods and Appendices C/D reviewed.
 
 ### Conformal Prediction Under Covariate Shift
 Ryan J. Tibshirani; Rina Foygel Barber; Emmanuel Candes; Aaditya Ramdas. 2019 preprint. [Primary source](https://arxiv.org/abs/1904.06019).
@@ -84,20 +84,20 @@ Rina Foygel Barber; Emmanuel Candes; Aaditya Ramdas; Ryan J. Tibshirani. 2022 pr
 recency weighting and randomization; weighted quantiles and drift-sensitive coverage bounds. Assumptions: bounded distribution discrepancy for useful bounds. Strength: explicit drift cost. Limitation: not arbitrary conditional coverage. ShiftGuard: dependence/shift context. Open: What measurable discrepancy yields a nonvacuous robot bound? Review: abstract.
 
 ### SAFE: Multitask Failure Detection for Vision-Language-Action Models
-Qiao Gu; Yuanliang Ju; Shengxiang Sun; Igor Gilitschenski; Haruki Nishimura; Masha Itkina; Florian Shkurti. NeurIPS 2025. [Primary source](https://arxiv.org/abs/2506.09937).
-supervised multitask detector with conformal stopping; scalar failure score from internal policy features. Assumptions: labeled successful/failed rollouts. Strength: architecture breadth. Limitation: failure prediction is not physical constraint enforcement. ShiftGuard: strong learned detector baseline. Open: How does action correction alter internal-feature reliability? Review: primary abstract and official code README.
+Qiao Gu; Yuanliang Ju; Shengxiang Sun; Igor Gilitschenski; Haruki Nishimura; Masha Itkina; Florian Shkurti. NeurIPS 2025. [Primary source](https://arxiv.org/html/2506.09937v2).
+supervised multitask detector with conformal stopping; scalar failure score from internal policy features. Assumptions: labeled successful/failed rollouts. Strength: architecture breadth. Limitation: failure prediction is not physical constraint enforcement. ShiftGuard: strong learned detector baseline. Open: How does action correction alter internal-feature reliability? Review: Section 4.3; Appendices C.2/F.2 reviewed.
 
 ### Failure Prediction at Runtime for Generative Robot Policies
-Ralf Roemer; Adrian Kobras; Luca Worbis; Angela P. Schoellig. NeurIPS 2025. [Primary source](https://arxiv.org/abs/2510.09459).
-conformal calibration on successes; RND feature OOD and action-chunk entropy. Assumptions: successful reference rollouts. Strength: complementary score sources. Limitation: cannot infer proposed method superiority. ShiftGuard: mandatory related failure monitor. Open: Does action correction break success-only calibration? Review: primary abstract.
+Ralf Roemer; Adrian Kobras; Luca Worbis; Angela P. Schoellig. NeurIPS 2025. [Primary source](https://arxiv.org/html/2510.09459v2).
+conformal calibration on successes; RND feature OOD and action-chunk entropy. Assumptions: successful reference rollouts. Strength: complementary score sources. Limitation: cannot infer proposed method superiority. ShiftGuard: mandatory related failure monitor. Open: Does action correction break success-only calibration? Review: methods; Appendices A.3/C.4/D reviewed.
 
 ### VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer
 Songqiao Hu; Zeyi Liu; Shuang Liu; Jun Cen; Zihan Meng; Xiao He. 2025 preprint. [Primary source](https://arxiv.org/html/2512.11891v1).
-AEGIS semantic assessment and action filter; ellipsoidal collision CBF-QP. Assumptions: geometric/model and feasibility assumptions. Strength: direct VLA safety-layer prior. Limitation: does not by itself settle endogenous calibration. ShiftGuard: eliminates generic architecture novelty. Open: Do uncertainty and recovery improve over CBF alone? Review: full HTML accessed; methods reviewed.
+AEGIS semantic assessment and action filter; ellipsoidal collision CBF-QP. Assumptions: geometric/model and feasibility assumptions. Strength: direct VLA safety-layer prior. Limitation: reports safety-induced shift; end-effector/perception/translation limitations. ShiftGuard: eliminates wrapper and safety-induced-state-shift novelty. Open: Do uncertainty and recovery improve over CBF alone? Review: methods, evaluation and limitations sections reviewed.
 
 ### How Well Do Latent World Models Understand Partially Observable Safety Constraints?
 Matthew Kim; Kensuke Nakamura; Andrea Bajcsy. CoRL 2026 (official project). [Primary source](https://cmu-intentlab.github.io/multisafe/).
-multimodal supervision and conformal intervention calibration; estimation versus prediction gaps. Assumptions: safety information observable in added modalities. Strength: diagnoses observability failures. Limitation: our geometric simulator does not test those hazards. ShiftGuard: separate calibration from information absence. Open: Can history compensate only for memory rather than shift? Review: official project methods and limitations.
+multimodal supervision and conformal intervention calibration; estimation versus prediction gaps. Assumptions: safety information observable in added modalities. Strength: diagnoses observability failures. Limitation: our geometric simulator does not test those hazards. ShiftGuard: separate calibration from information absence. Open: Can history compensate only for memory rather than shift? Review: methods and Appendices C/D reviewed and limitations.
 
 ### A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning
 Stephane Ross; Geoffrey J. Gordon; J. Andrew Bagnell. AISTATS 2011. [Primary source](https://arxiv.org/abs/1011.0686).

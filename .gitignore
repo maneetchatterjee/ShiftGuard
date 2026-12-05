@@ -15,3 +15,5 @@ outputs/pdf_qa/
 outputs/*.inspect.ndjson
 literature/primary/
 outputs/shiftguard_site.tar.gz
+outputs/ShiftGuard_Research_Package.zip
+outputs/libero_baselines.tar.gz

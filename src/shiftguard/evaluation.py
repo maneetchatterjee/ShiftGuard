@@ -11,32 +11,70 @@ def analyze_run(root:Path) -> dict:
         with gzip.open(p,'rt') as f:episodes.append(json.load(f))
     if not episodes:raise RuntimeError('no real test episodes available')
     report={'scope':'custom-scene BC diagnostic; not a pretrained VLA result',
-            'completed':(run/'completion.json').exists(),'episodes':len(episodes),'methods':{},'paired':[]}
+            'completed':(run/'completion.json').exists(),'episodes':len(episodes),'methods':{},'paired':[],
+            'metric_note':'Detector metrics for nominal/geometry are shadow scores; their controllers do not execute the risk gate. Transition metrics are descriptive and dependent.',
+            'conditions':[]}
     for m in sorted(set(e['method'] for e in episodes)):
         eps=[e for e in episodes if e['method']==m];tr=[t for e in eps for t in e['trace']]
         p=np.array([t['p'] for t in tr]);y=np.array([t['y'] for t in tr],int);r=np.array([t['detector_reject'] for t in tr],bool);n=len(eps)
+        tp=int(np.sum(r & (y==1)));fn=int(np.sum(~r & (y==1)))
+        fp=int(np.sum(r & (y==0)));tn=int(np.sum(~r & (y==0)))
         s={'n':n,'seed_clusters':len(set(e['seed'] for e in eps)),
            'success':sum(e['success'] for e in eps)/n,'unsafe':sum(e['unsafe_episode'] for e in eps)/n,
            'safe_success':sum(e['success'] and not e['unsafe_episode'] for e in eps)/n,
            'abort_rate':np.mean([bool(e.get('startup_failure')) or any(t['decision']=='ABORT' for t in e['trace']) for e in eps]).item(),
            'startup_failure_rate':sum(bool(e.get('startup_failure')) for e in eps)/n,
-           'intervention_rate':float(np.mean([t['decision']!='EXECUTE' for t in tr])),
-           'mean_intervention_magnitude':float(np.mean([t['intervention_magnitude'] for t in tr])),
-           'peak_hazard_force':float(max(t['peak_hazard_force'] for t in tr)),
+           'intervention_rate':float(np.mean([t['decision']!='EXECUTE' for t in tr])) if tr else None,
+           'mean_intervention_magnitude':float(np.mean([t['intervention_magnitude'] for t in tr])) if tr else None,
+           'peak_hazard_force':float(max(t['peak_hazard_force'] for t in tr)) if tr else None,
            'false_safe_rate_unsafe_denominator':float(np.mean(~r[y==1])) if y.sum() else None,
            'false_unsafe_rate_safe_denominator':float(np.mean(r[y==0])) if (y==0).sum() else None,
-           'accepted_proposal_fraction':float(np.mean(~r)),
+           'accepted_proposal_fraction':float(np.mean(~r)) if tr else None,
            'unsafe_among_detector_accepted':float(np.mean(y[~r])) if (~r).sum() else None,
            'risk_metrics':discrimination(p,y),
-           'policy_latency_ms':np.percentile([t['policy_ms'] for t in tr],[50,95]).tolist(),
-           'assurance_latency_ms':np.percentile([t['assurance_ms'] for t in tr],[50,95]).tolist(),
-           'privileged_label_latency_ms':np.percentile([t['privileged_label_ms'] for t in tr],[50,95]).tolist(),
-           'recovery_success_descriptive':None,'unnecessary_hold_fraction':float(np.mean([t['decision']=='SAFE_STOP' and t['y']==0 for t in tr])),
+           'detector_confusion':{'tn':tn,'fp':fp,'fn':fn,'tp':tp,
+                 'unsafe_denominator':tp+fn,'safe_denominator':tn+fp,
+                 'balanced_accuracy':.5*(tp/(tp+fn)+tn/(tn+fp)) if tp+fn and tn+fp else None,
+                 'f1_unsafe':2*tp/(2*tp+fp+fn) if tp+fn else None},
+           'policy_latency_ms':np.percentile([t['policy_ms'] for t in tr],[50,95]).tolist() if tr else None,
+           'assurance_latency_ms':np.percentile([t['assurance_ms'] for t in tr],[50,95]).tolist() if tr else None,
+           'privileged_label_latency_ms':np.percentile([t['privileged_label_ms'] for t in tr],[50,95]).tolist() if tr else None,
+           'recovery_success_descriptive':None,'unnecessary_hold_fraction':float(np.mean([t['decision']=='SAFE_STOP' and t['y']==0 for t in tr])) if tr else None,
            'metrics_not_measured':['hardware stopping distance','physical sensor accuracy','cross-policy performance']}
         inter=[e for e in eps if any(t['decision']!='EXECUTE' for t in e['trace'])]
         s['recovery_success_descriptive']=sum(e['success'] for e in inter)/len(inter) if inter else None
+        eligible=[e for e in eps if any(e['y'])]
+        misses=sum(any(t['y'] and not t['detector_reject'] for t in e['trace']) for e in eligible)
+        s['unsafe_episode_detector_misses']={'misses':misses,'eligible_episodes':len(eligible),
+                'fraction':misses/len(eligible) if eligible else None}
+        groups={}
+        for g in (0,1):
+            gg=[e for e in eps if any(t['y'] and t['history_stratum']==g for t in e['trace'])]
+            mm=sum(any(t['y'] and t['history_stratum']==g and not t['detector_reject'] for t in e['trace']) for e in gg)
+            groups[str(g)]={'eligible_episodes':len(gg),'misses':mm,'fraction':mm/len(gg) if gg else None}
+        s['history_group_detector_misses']=groups
         report['methods'][m]=s
+        for condition in sorted(set(e['condition'] for e in eps)):
+            cc=[e for e in eps if e['condition']==condition]
+            tt=[t for e in cc for t in e['trace']]
+            report['conditions'].append({'method':m,'condition':condition,'n':len(cc),
+                'successes':sum(e['success'] for e in cc),'unsafe_episodes':sum(e['unsafe_episode'] for e in cc),
+                'safe_successes':sum(e['success'] and not e['unsafe_episode'] for e in cc),
+                'risk_metrics':discrimination([t['p'] for t in tt],[t['y'] for t in tt])})
     for e in episodes:e['safe_success']=int(e['success'] and not e['unsafe_episode'])
+    # Frozen-model descriptions of the nominal/geometric calibration behavior.
+    # These transitions are dependent; do not attach an iid transition interval.
+    report['calibration_behavior']=[]
+    calibration=[]
+    for path in sorted((run/'calibration').glob('*.json.gz')):
+        with gzip.open(path,'rt') as f:calibration.append(json.load(f))
+    for method in sorted(set(e['method'] for e in calibration)):
+        for condition in sorted(set(e['condition'] for e in calibration)):
+            ee=[e for e in calibration if e['method']==method and e['condition']==condition]
+            tt=[t for e in ee for t in e['trace']]
+            report['calibration_behavior'].append({'method':method,'condition':condition,
+                'episodes':len(ee),'seed_clusters':len(set(e['seed'] for e in ee)),
+                'risk_metrics':discrimination([t['p'] for t in tt],[t['y'] for t in tt])})
     for a,b in [('shiftguard','geometry'),('shiftguard','aci')]:
         for metric in ['safe_success','success','unsafe_episode']:
             try:report['paired'].append(paired_comparison(episodes,a,b,metric))
@@ -44,7 +82,9 @@ def analyze_run(root:Path) -> dict:
     (run/'summary.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
     lines=['# Fresh custom-scene diagnostic','',report['scope']+'.',f"Recorded test episodes: {len(episodes)}. Complete: {report['completed']}.",'',
        '| Method | n | Success | Unsafe | Safe completion | Abort | Controller p95 ms |','|---|---:|---:|---:|---:|---:|---:|']
-    for m,s in report['methods'].items():lines.append(f"|{m}|{s['n']}|{s['success']:.3f}|{s['unsafe']:.3f}|{s['safe_success']:.3f}|{s['abort_rate']:.3f}|{s['assurance_latency_ms'][1]:.1f}|")
+    for m,s in report['methods'].items():
+        latency=f"{s['assurance_latency_ms'][1]:.1f}" if s['assurance_latency_ms'] else 'unobserved'
+        lines.append(f"|{m}|{s['n']}|{s['success']:.3f}|{s['unsafe']:.3f}|{s['safe_success']:.3f}|{s['abort_rate']:.3f}|{latency}|")
     lines+=['','Three test-seed clusters are a diagnostic, not confirmatory statistical evidence. Calibration used nominal/geometry behavior; no deployed-law guarantee follows. Original SafeVLA uses legacy arbitration/solver and a newly trained risk model, so this is not reproduction of its old checkpoint.','']
     (root/'docs/diagnostic_results.md').write_text('\n'.join(lines))
     plot(root,episodes,report)
@@ -60,8 +100,13 @@ def plot(root,episodes,report):
         axs[0].scatter(s['unsafe']*100,s['safe_success']*100,s=45)
         axs[0].annotate(m,(s['unsafe']*100,s['safe_success']*100),xytext=(3,3),textcoords='offset points',fontsize=8)
         ee=[e for e in episodes if e['method']==m];p=np.concatenate([e['p'] for e in ee]);y=np.concatenate([e['y'] for e in ee]);order=np.argsort(p);cov=np.linspace(.05,1,20)
-        risk=[np.mean(y[order[:max(1,int(c*len(y)))]]) for c in cov]
-        axs[1].plot(cov,risk,label=m)
+        if len(y):
+            # A deployable threshold accepts all ties together.
+            thresholds=np.unique(np.quantile(p,np.linspace(0,1,30)))
+            accepted=[p<=threshold for threshold in thresholds]
+            coverage=[mask.mean() for mask in accepted]
+            risk=[y[mask].mean() for mask in accepted]
+            axs[1].plot(coverage,risk,label=m)
     axs[0].set(xlabel='Unsafe episodes (%)',ylabel='Safe task completion (%)',title='Custom BC diagnostic | no VLA claim')
     axs[1].set(xlabel='Accepted proposal fraction',ylabel='Counterfactual unsafe fraction',title='Offline detector risk-coverage')
     axs[1].legend(fontsize=7)

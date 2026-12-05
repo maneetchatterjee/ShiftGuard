@@ -29,6 +29,8 @@ Install external/LIBERO from the official repository and record its commit. Poin
 
 The diagnostic resumes completed episode traces and replays delayed ACI updates in their original order. Never change a configuration while reusing a result directory. The run stores config/checkpoint hashes and a completion marker. Delete or move only a deliberately selected run directory after resolving its absolute path and preserving research logs; the pipeline never silently erases failed results.
 
+Saved pose arrays contain float32 time, joint/object positions and mocap position for visualization. They are not complete MuJoCo integration-state checkpoints: velocities, solver warm starts and actuator state are not all retained. Replays use forward kinematics and logged events; they do not recompute contact forces or counterfactual labels. Exact experiment restart is from the seed/initialization and frozen policy, not an arbitrary video frame.
+
 The SLURM script is a template: no Slurm executable was found on the available Landau host. Set your actual account and partition, create logs/ before submission, and validate the GPU request with sbatch --test-only on the real cluster. The Dockerfile is provided but has not been built in this session; it does not establish a tested container image.
 
 Build manuscript PDFs with Tectonic from paper/: `tectonic --keep-logs --outdir ../outputs manuscript.tex` and the same command for supplement.tex. Presentation source generation uses the installed artifact-tool skill; scripts/create_deck_source.py writes into the required external scratch workspace. The static site is independently runnable with `python scripts/build_site.py` and `python -m http.server --directory site/dist`.

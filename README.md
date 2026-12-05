@@ -9,7 +9,8 @@ Status: research in progress. This repository contains a working research implem
 - Archived CSVs: 1,350 custom MuJoCo v4 executions + 1,440 ManiSkill executions = 2,790 method executions over 630 matched settings. A separate OpenVLA pilot contributes another 20 archived executions.
 - On archived ManiSkill, geometry succeeds on 333/360 episodes versus 286/360 for combined learned supervision; unsafe counts are 4/360 and 0/360. [Audit](docs/audit.md) retains negative results and paired seed-cluster analysis.
 - The source defines 11 collision spheres, not the 13 claimed in its README. Pooled transition calibration, temperature-split reuse and solver-result acceptance require correction.
-- The fresh local test suite passed 29 tests, including a new real MuJoCo adapter/gating integration and 13 inherited tests. See [test output](outputs/tests.xml). Software checks are not a benchmark efficacy result.
+- The fresh local test suite passed 30 tests, including a new real MuJoCo adapter/gating integration and 13 inherited tests. See [test output](outputs/tests.xml). Software checks are not a benchmark efficacy result.
+- A fresh native OpenVLA/LIBERO setup completed two preselected development cases in 76/86 steps. [Recorded outcomes and scope](docs/native_openvla_results.md). This is separate from the archived pilot and from candidate safety evaluation.
 
 Fresh experiments have their own completion markers in results/. Read [STATUS.md](STATUS.md) before using any claim.
 
@@ -17,7 +18,7 @@ Fresh experiments have their own completion markers in results/. Read [STATUS.md
 
 A frozen risk predictor is calibrated using episode-level worst unsafe-proposal scores in fixed groups defined by past interventions. Static, global ACI and history-conditioned ACI share the same corrected geometric layer. Sparse groups reject; quantiles retain the finite-sample infinity atom. The restricted rank proposition needs a fixed exchangeable rollout generator and does not automatically apply after the calibrator changes the supervisor. [Formulation and proof boundary](docs/formulation.md).
 
-This is an application of established statistical constructions. [Literature/novelty review](docs/literature_review.md) and [comparison matrix](docs/literature_matrix.csv) document close prior work and review depth. An exhaustive full-paper review is still required.
+This is an application of established statistical constructions. [Literature/novelty review](docs/literature_review.md), [closer prior assessment](docs/close_prior_review.md) and [comparison matrix](docs/literature_matrix.csv) document close prior work and review depth. VLSA already reports safety-induced unfamiliar states and task failure. An exhaustive full-paper review is still required.
 
 ## Run
 
@@ -61,3 +62,4 @@ The website deployment is verified; browser rendering QA was unavailable in this
 Original SafeVLA source: [maneetchatterjee/SafeVLA](https://github.com/maneetchatterjee/SafeVLA), inspected commit `5bf916b4eec84d13de8efd278060dd3c4ca1ca86`. The source snapshot and third-party notices preserve their own licenses. New code is MIT licensed. Menagerie assets are Apache-2.0; checkpoint and benchmark asset licenses require separate verification. No model weights are redistributed here.
 
 Counterfactual collision labels are privileged simulator instrumentation, not hardware observations. Human proxies and illustrative thresholds are not certified human-safety limits. The [completion ledger](docs/deliverables.md) explicitly lists unfinished work, including comprehensive external-benchmark evaluation, decisive ablations and physical validation.
+
