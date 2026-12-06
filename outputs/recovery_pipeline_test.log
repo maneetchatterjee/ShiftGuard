@@ -57,4 +57,3 @@ tests/test_recovery_pipeline.py::test_freeze_before_test_then_reject_changed_dev
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 
 1 passed, 14 warnings in 32.03s
-

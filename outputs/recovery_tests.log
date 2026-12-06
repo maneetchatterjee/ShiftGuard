@@ -57,4 +57,3 @@ tests/test_evaluation.py::test_all_startup_failures_produce_valid_report
 -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
 
 38 passed, 14 warnings in 35.06s
-
