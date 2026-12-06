@@ -5,7 +5,7 @@ if __name__ == '__main__':
     parser=argparse.ArgumentParser()
     parser.add_argument('--config',default=None)
     parser.add_argument('--splits',nargs='+',default=None)
-    parser.add_argument('--workers',type=int,default=3)
+    parser.add_argument('--workers',type=int,default=1)
     parser.add_argument('--limit',type=int,default=None)
     args=parser.parse_args()
     if args.splits and 'test' in args.splits:
