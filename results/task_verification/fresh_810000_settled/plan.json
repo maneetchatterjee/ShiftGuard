@@ -1,0 +1,14 @@
+{
+  "scope": "Six fresh diagnostic executions with independent grasp/lift/release/settling verification, not a performance benchmark.",
+  "seed": 810000,
+  "conditions": ["nominal", "obstacle"],
+  "method_order": ["nominal", "geometry", "shiftguard"],
+  "max_steps": 600,
+  "control_timestep_s": 0.04,
+  "task_check": "Finger contact on correct target while at least 0.05 m above its initial height for 3 consecutive control steps; subsequently released within 0.035 m of goal, center height 0.01 to 0.03 m, speed below 0.03 m/s, no finger contact, for 10 consecutive control steps.",
+  "termination": "Independent task check, original prolonged-hold abort, or 600 steps. Native simulator flag is recorded separately. Policy continues unchanged after native flag if additional settling observations are needed.",
+  "recording": "Two cameras rendered from live physics after each control step; 25 fps.",
+  "control_changes": "None. Original BC/risk checkpoints and original calibration bank; ShiftGuard alpha reset before each check, no cross-check adaptation.",
+  "pilot_note": "The first nominal baseline check already showed actual grasp/lift/release, but native termination left only 9 of 10 speed-qualified settled samples. Its raw/video records are preserved in ../fresh_810000. These checks complete the originally intended independent observation window. This is diagnostic verification, not untouched confirmatory inference.",
+  "retention": "All six results and videos retained, including failures."
+}

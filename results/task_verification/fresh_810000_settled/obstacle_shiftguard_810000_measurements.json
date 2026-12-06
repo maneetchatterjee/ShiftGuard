@@ -1,0 +1,6602 @@
+[
+  {
+    "step": 1,
+    "simulation_time": 0.04000000000000002,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987700358602328
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.7151400209367322e-17,
+      7.374582936985936e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 6.247212840093663e-07,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.0478905312039812e-05,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999980872528406,
+    "joint_position": [
+      0.07588637131727952,
+      -0.17536668441010025,
+      0.047266138834106824,
+      -2.129337178003096,
+      -0.028131359127241656,
+      1.927102373331743,
+      0.759501756543393
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 2,
+    "simulation_time": 0.08000000000000006,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877307877476366
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.182476820149518e-17,
+      4.3829216656054784e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 9.290127370963075e-07,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 5.104201296467095e-06,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.0799997973636191,
+    "joint_position": [
+      0.07588429053421653,
+      -0.1740464452403892,
+      0.04728978291843515,
+      -2.1308914385213154,
+      -0.028198172274999118,
+      1.9268262871626445,
+      0.7595018615153636
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 3,
+    "simulation_time": 0.12000000000000009,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877456096970638
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.111203857791153e-17,
+      4.747488595662683e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.077232231368186e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4862652955122616e-06,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999985193370272,
+    "joint_position": [
+      0.07588323185132578,
+      -0.1731900805423629,
+      0.047305446666321124,
+      -2.1319041958055718,
+      -0.028241890289208735,
+      1.9266484389369276,
+      0.7595018721251046
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 4,
+    "simulation_time": 0.16000000000000011,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877528295242246
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.889420107187006e-17,
+      3.790316085778052e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.1494305029759178e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.2110747199563432e-06,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999989495196967,
+    "joint_position": [
+      0.07588284653899093,
+      -0.17263580822255845,
+      0.04731596181098983,
+      -2.132563101052159,
+      -0.02827045902471024,
+      1.9265341716703333,
+      0.7595018373083995
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 5,
+    "simulation_time": 0.20000000000000015,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877563463523828
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.041387978808197e-17,
+      3.102238447355617e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.1845987845579553e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 5.899242630176749e-07,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.0799998903391806,
+    "joint_position": [
+      0.07588279064830045,
+      -0.17227706382250932,
+      0.04732301090148337,
+      -2.1329918101644396,
+      -0.028289130324875955,
+      1.9264607881091256,
+      0.7595017869605297
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 6,
+    "simulation_time": 0.24000000000000019,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877580594294245
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.8336386007492453e-17,
+      2.488370278970585e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2017295549747453e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.873574618063512e-07,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988813235927,
+    "joint_position": [
+      0.07588287902936824,
+      -0.17204487470613655,
+      0.047327729744808686,
+      -2.1332707634259043,
+      -0.028301334827799132,
+      1.9264136811922001,
+      0.7595017358281142
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 7,
+    "simulation_time": 0.2800000000000002,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877588938851973
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.366787518114972e-17,
+      3.205121525943467e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2100741127035741e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.3997456853003574e-07,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988781765592,
+    "joint_position": [
+      0.07588301666526609,
+      -0.17189460034367737,
+      0.04733088474220591,
+      -2.133452285410919,
+      -0.028309313471772984,
+      1.9263834557808859,
+      0.7595016903639338
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 8,
+    "simulation_time": 0.32000000000000023,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877593003566806
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.3486385371027896e-17,
+      2.077239524706444e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2141388275356546e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 6.818298508087016e-08,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988657761763,
+    "joint_position": [
+      0.07588315779958069,
+      -0.17179734615146272,
+      0.04733299181976672,
+      -2.133570414343773,
+      -0.02831453025294861,
+      1.92636407137416,
+      0.759501652686129
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 9,
+    "simulation_time": 0.36000000000000026,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877594983529496
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.341704889081288e-17,
+      2.6365208910198034e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.216118790225984e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.32126084819284e-08,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988572568292,
+    "joint_position": [
+      0.07588328287828694,
+      -0.17173440886778937,
+      0.04733439761914734,
+      -2.1336472942628024,
+      -0.028317941723363906,
+      1.9263516458301269,
+      0.7595016227942251
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 10,
+    "simulation_time": 0.4000000000000003,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877595947989015
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.162617335565108e-17,
+      1.9936471033974214e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2170832497451767e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6178193145858203e-08,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988521632126,
+    "joint_position": [
+      0.07588338571272588,
+      -0.17169368201706947,
+      0.04733533466658528,
+      -2.1336973322182757,
+      -0.02832017296620527,
+      1.9263436851604439,
+      0.7595015997736417
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 11,
+    "simulation_time": 0.44000000000000034,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596417786893
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.3307138024221445e-17,
+      1.904250523365789e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2175530476228602e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 7.880559550080805e-09,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.0799998851728006,
+    "joint_position": [
+      0.07588346647023268,
+      -0.17166732935525753,
+      0.047335958721816174,
+      -2.1337299021367264,
+      -0.028321632516164708,
+      1.9263385878316917,
+      0.7595015824226966
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 12,
+    "simulation_time": 0.48000000000000037,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596646630132
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.0294456255879855e-17,
+      2.3390984763450344e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2177818908623572e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.838699530070971e-09,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988485806156,
+    "joint_position": [
+      0.07588352795794984,
+      -0.17165027885661388,
+      0.04733637399220501,
+      -2.133751103548238,
+      -0.028322587417935412,
+      1.92633532585434,
+      0.7595015695568799
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 13,
+    "simulation_time": 0.5200000000000004,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596758101974
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.4592794670854734e-17,
+      2.9266108004992995e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2178933627045307e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8698689692653143e-09,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988501055641,
+    "joint_position": [
+      0.07588357374129334,
+      -0.17163924780268805,
+      0.04733665011710948,
+      -2.1337649056241776,
+      -0.028323212254687397,
+      1.926333239684332,
+      0.7595015601381799
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 14,
+    "simulation_time": 0.5600000000000004,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987759681240102
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.7760097965544804e-17,
+      3.077805368973629e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179476617489582e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 9.108320171902047e-10,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988541865112,
+    "joint_position": [
+      0.07588360726174864,
+      -0.1716321116716027,
+      0.047336833586864364,
+      -2.1337738914117184,
+      -0.0283236211792116,
+      1.9263319063691686,
+      0.7595015533137023
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 15,
+    "simulation_time": 0.6000000000000004,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596838850632
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.589921739671065e-17,
+      3.5050027194224356e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.217974111362291e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 4.43675321640785e-10,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988626859994,
+    "joint_position": [
+      0.07588363148256055,
+      -0.17162749559320686,
+      0.04733695540822517,
+      -2.1337797420137217,
+      -0.02832388884261162,
+      1.9263310548139836,
+      0.7595015484106116
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 16,
+    "simulation_time": 0.6400000000000005,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.0198775968517345
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.813989082976781e-17,
+      2.25880291238377e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.217986995229875e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1611882133119594e-10,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988702249125,
+    "joint_position": [
+      0.07588364879931277,
+      -0.17162450988898195,
+      0.047337036242714854,
+      -2.1337835516036794,
+      -0.028324064071039764,
+      1.9263305113502445,
+      0.75950154491281
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 17,
+    "simulation_time": 0.6800000000000005,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596858010365
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.9262785453594784e-17,
+      3.337407595744456e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179932710951191e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.0527362164556971e-10,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988756944856,
+    "joint_position": [
+      0.07588366107269134,
+      -0.17162257888860327,
+      0.047337089846715995,
+      -2.133786032392419,
+      -0.02832417880457022,
+      1.9263301647847264,
+      0.7595015424324653
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 18,
+    "simulation_time": 0.7200000000000005,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596861067402
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.5210599729241417e-17,
+      3.4659673490126317e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179963281323813e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 5.1279967653292155e-11,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988794054272,
+    "joint_position": [
+      0.07588366970844802,
+      -0.17162133012964262,
+      0.047337125371941555,
+      -2.1337876479997417,
+      -0.028324253940353827,
+      1.9263299439667603,
+      0.7595015406826612
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 19,
+    "simulation_time": 0.7600000000000006,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596862556517
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.5040399297946222e-17,
+      3.425302063117022e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179978172467687e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.497892186758e-11,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988818606438,
+    "joint_position": [
+      0.07588367574728179,
+      -0.17162052264504046,
+      0.04733714890219203,
+      -2.13378870024492,
+      -0.028324303152735496,
+      1.926329803396698,
+      0.7595015394537401
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 20,
+    "simulation_time": 0.8000000000000006,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987759686328188
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.9959343013992854e-17,
+      3.657882414727899e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179985426109818e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.2167549904297248e-11,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988834689042,
+    "joint_position": [
+      0.07588367994776203,
+      -0.1716200005519887,
+      0.04733716447892751,
+      -2.133789385628668,
+      -0.028324335391133753,
+      1.9263297139975675,
+      0.7595015385940187
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 21,
+    "simulation_time": 0.8400000000000006,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863635206
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.093069987622694e-17,
+      2.4408259733372273e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.21799889593599e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 5.926966298871576e-12,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988845180107,
+    "joint_position": [
+      0.07588368285607003,
+      -0.17161966301744364,
+      0.047337174785064454,
+      -2.1337898320932553,
+      -0.02832435651359021,
+      1.9263296572005337,
+      0.7595015379946543
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 22,
+    "simulation_time": 0.8800000000000007,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863807318
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.462795968782673e-17,
+      2.8437838741950874e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179990680483144e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.887217845964699e-12,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988852011067,
+    "joint_position": [
+      0.07588368486157535,
+      -0.1716194448229615,
+      0.047337181600500745,
+      -2.133790122948719,
+      -0.028324370355233396,
+      1.9263296211562322,
+      0.7595015375780815
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 23,
+    "simulation_time": 0.9200000000000007,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863891154
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.447157821560605e-17,
+      1.5077363008098972e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179991518840305e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.4062402832414856e-12,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988856454737,
+    "joint_position": [
+      0.07588368623958607,
+      -0.17161930378921508,
+      0.04733718610532474,
+      -2.1337903124469144,
+      -0.028324379427242457,
+      1.9263295983092283,
+      0.7595015372893468
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 24,
+    "simulation_time": 0.9600000000000007,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863931993
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.5805790356081856e-17,
+      7.00731520388026e-19,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179991927228906e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 6.850727133167152e-13,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988859343816,
+    "joint_position": [
+      0.07588368718342232,
+      -0.17161921263966504,
+      0.047337189081482677,
+      -2.1337904359196886,
+      -0.028324385374164113,
+      1.9263295838460917,
+      0.7595015370897124
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 25,
+    "simulation_time": 1.0000000000000007,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863951887
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.4549579021840054e-17,
+      -1.5995578881446402e-20,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992126166994e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.3365826050849474e-13,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988861221394,
+    "joint_position": [
+      0.07588368782803573,
+      -0.17161915373677156,
+      0.047337191046811285,
+      -2.133790516378993,
+      -0.02832438927317252,
+      1.9263295747030558,
+      0.7595015369519903
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 26,
+    "simulation_time": 1.0400000000000007,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863961573
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.366314071480254e-17,
+      4.498338819690354e-19,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992223033953e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.626239631623618e-13,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988862441165,
+    "joint_position": [
+      0.07588368826715516,
+      -0.17161911567686788,
+      0.0473371923440564,
+      -2.1337905688139536,
+      -0.028324391829930424,
+      1.9263295689319166,
+      0.7595015368571716
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 27,
+    "simulation_time": 1.0800000000000007,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863966295
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6971581802641708e-17,
+      2.1659575790667362e-19,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992270253126e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 7.933503269267887e-14,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988863233326,
+    "joint_position": [
+      0.0758836885655913,
+      -0.1716190910875789,
+      0.04733719319995587,
+      -2.1337906029887437,
+      -0.02832439350679801,
+      1.9263295652951296,
+      0.7595015367920112
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 28,
+    "simulation_time": 1.1200000000000008,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987759686396861
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.26370137153122e-17,
+      1.1772662615148538e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992293394337e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.847882813943994e-14,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988863747604,
+    "joint_position": [
+      0.07588368876798467,
+      -0.1716190752032199,
+      0.04733719376442878,
+      -2.1337906252644605,
+      -0.028324394606770657,
+      1.926329563007459,
+      0.7595015367473078
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 29,
+    "simulation_time": 1.1600000000000008,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987759686396972
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.9091647154563634e-17,
+      1.1984943860700686e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992304496567e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8776814113895793e-14,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864081362,
+    "joint_position": [
+      0.07588368890497697,
+      -0.17161906494346513,
+      0.04733719413655348,
+      -2.1337906397855475,
+      -0.02832439532844148,
+      1.9263295615712632,
+      0.7595015367166864
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 30,
+    "simulation_time": 1.2000000000000008,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970264
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.9187488240507456e-17,
+      1.4388301113875022e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.21799923099436e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 9.120102635308007e-15,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864297891,
+    "joint_position": [
+      0.07588368899753627,
+      -0.17161905831754978,
+      0.0473371943817781,
+      -2.1337906492524694,
+      -0.02832439580199681,
+      1.9263295606715736,
+      0.7595015366957405
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 31,
+    "simulation_time": 1.2400000000000009,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987759686397053
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.8038940150370874e-17,
+      1.4524376190626031e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992312615073e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 4.603727204135825e-15,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864438318,
+    "joint_position": [
+      0.07588368905997142,
+      -0.17161905403902186,
+      0.04733719454331603,
+      -2.1337906554249737,
+      -0.028324396112793783,
+      1.9263295601093204,
+      0.7595015366814319
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 32,
+    "simulation_time": 1.280000000000001,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987759686397066
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.7345037437331e-17,
+      2.233692531221602e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992313898769e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.965917809300262e-15,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864529352,
+    "joint_position": [
+      0.07588368910202246,
+      -0.17161905127666166,
+      0.047337194649687275,
+      -2.1337906594498977,
+      -0.028324396316806586,
+      1.9263295597588785,
+      0.7595015366716696
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 33,
+    "simulation_time": 1.320000000000001,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987759686397073
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.1761208839911865e-17,
+      2.698475765313939e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314592658e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 9.268307260103618e-16,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864588348,
+    "joint_position": [
+      0.07588368913030454,
+      -0.17161904949345566,
+      0.04733719471970656,
+      -2.133790662074709,
+      -0.028324396450747344,
+      1.926329559541102,
+      0.759501536665016
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 34,
+    "simulation_time": 1.360000000000001,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.7553716963858702e-17,
+      2.40424305603128e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.6687572366705737e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864626564,
+    "joint_position": [
+      0.07588368914930115,
+      -0.17161904834250788,
+      0.047337194765780834,
+      -2.133790663786629,
+      -0.02832439653869876,
+      1.9263295594062186,
+      0.7595015366604865
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 35,
+    "simulation_time": 1.400000000000001,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.6715217112830957e-17,
+      2.8094795567170063e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.100518845934298e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864651311,
+    "joint_position": [
+      0.07588368916204521,
+      -0.17161904759976196,
+      0.04733719479608836,
+      -2.1337906649032723,
+      -0.028324396596461493,
+      1.9263295593229903,
+      0.7595015366574058
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 36,
+    "simulation_time": 1.440000000000001,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.3073931720611128e-17,
+      3.5196625826879776e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.892797789755056e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864667329,
+    "joint_position": [
+      0.07588368917058491,
+      -0.17161904712052212,
+      0.047337194816017905,
+      -2.13379066563171,
+      -0.028324396634404125,
+      1.9263295592718555,
+      0.7595015366553124
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 37,
+    "simulation_time": 1.480000000000001,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1325907158216362e-17,
+      4.2322737164202346e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9422108622618376e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864677691,
+    "joint_position": [
+      0.07588368917630119,
+      -0.1716190468113567,
+      0.04733719482911883,
+      -2.1337906661069543,
+      -0.028324396659331806,
+      1.926329559240593,
+      0.759501536653891
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 38,
+    "simulation_time": 1.5200000000000011,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1473772703506262e-17,
+      3.7976868722408915e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7366937994911175e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864684393,
+    "joint_position": [
+      0.07588368918012366,
+      -0.17161904661194463,
+      0.04733719483772811,
+      -2.133790666417045,
+      -0.028324396675711714,
+      1.9263295592215888,
+      0.7595015366529269
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 39,
+    "simulation_time": 1.5600000000000012,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1328416228819964e-17,
+      2.8159053049504833e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8696298732129076e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864688726,
+    "joint_position": [
+      0.07588368918267731,
+      -0.17161904648334736,
+      0.04733719484338393,
+      -2.1337906666193973,
+      -0.02832439668647674,
+      1.9263295592101144,
+      0.7595015366522732
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 40,
+    "simulation_time": 1.6000000000000012,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.3240645709803278e-17,
+      1.964813985782552e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.0042406200740745e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864691526,
+    "joint_position": [
+      0.07588368918438178,
+      -0.17161904640043324,
+      0.04733719484709836,
+      -2.1337906667514592,
+      -0.02832439669355284,
+      1.926329559203241,
+      0.7595015366518304
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 41,
+    "simulation_time": 1.6400000000000012,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.6262343551620803e-17,
+      2.9716846729764546e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.0457791431073577e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.0799998886469333,
+    "joint_position": [
+      0.0758836891855185,
+      -0.17161904634698424,
+      0.04733719484953705,
+      -2.133790666837658,
+      -0.02832439669820492,
+      1.9263295591991636,
+      0.7595015366515306
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 42,
+    "simulation_time": 1.6800000000000013,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.8045587724952223e-17,
+      2.4063272897045398e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.710860659339222e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.079999888646945,
+    "joint_position": [
+      0.07588368918627594,
+      -0.1716190463125366,
+      0.04733719485113767,
+      -2.133790666893926,
+      -0.028324396701263885,
+      1.9263295591967733,
+      0.7595015366513279
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 43,
+    "simulation_time": 1.7200000000000013,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.2778716664364967e-17,
+      3.6927233628603354e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.405868684553264e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864695251,
+    "joint_position": [
+      0.07588368918678035,
+      -0.17161904629033997,
+      0.04733719485218795,
+      -2.1337906669306625,
+      -0.02832439670327565,
+      1.9263295591953933,
+      0.7595015366511908
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 44,
+    "simulation_time": 1.7600000000000013,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.5444847225273664e-17,
+      2.8624314409562922e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.107078770328244e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864695737,
+    "joint_position": [
+      0.07588368918711595,
+      -0.1716190462760406,
+      0.047337194852876886,
+      -2.133790666954649,
+      -0.028324396704598936,
+      1.9263295591946121,
+      0.7595015366510981
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 45,
+    "simulation_time": 1.8000000000000014,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.3033314466472825e-17,
+      3.0068033568259287e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8373919434692106e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696048,
+    "joint_position": [
+      0.07588368918733909,
+      -0.17161904626683092,
+      0.047337194853328685,
+      -2.1337906669703126,
+      -0.0283243967054695,
+      1.9263295591941814,
+      0.7595015366510355
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 46,
+    "simulation_time": 1.8400000000000014,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.8600816503970154e-17,
+      2.842536165497805e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.4704384765136932e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696247,
+    "joint_position": [
+      0.07588368918748736,
+      -0.17161904626090074,
+      0.047337194853624885,
+      -2.133790666980542,
+      -0.02832439670604233,
+      1.9263295591939524,
+      0.7595015366509932
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 47,
+    "simulation_time": 1.8800000000000014,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.8590727281168572e-17,
+      2.5664999733617798e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.798867691906861e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696378,
+    "joint_position": [
+      0.07588368918758584,
+      -0.1716190462570832,
+      0.047337194853819015,
+      -2.133790666987223,
+      -0.028324396706419314,
+      1.9263295591938379,
+      0.7595015366509646
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 48,
+    "simulation_time": 1.9200000000000015,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1610181824773346e-17,
+      3.0659609138258665e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.0353336251536933e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696463,
+    "joint_position": [
+      0.07588368918765118,
+      -0.17161904625462635,
+      0.04733719485394621,
+      -2.133790666991588,
+      -0.028324396706667452,
+      1.9263295591937861,
+      0.7595015366509454
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 49,
+    "simulation_time": 1.9600000000000015,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.7068883784370157e-17,
+      4.056193015844666e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.024098436594674e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696517,
+    "joint_position": [
+      0.07588368918769454,
+      -0.17161904625304555,
+      0.047337194854029555,
+      -2.13379066699444,
+      -0.028324396706830807,
+      1.9263295591937681,
+      0.7595015366509325
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 50,
+    "simulation_time": 2.0000000000000013,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.8952589192242136e-17,
+      3.3551095742260083e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.4906013436133873e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696546,
+    "joint_position": [
+      0.07588368918772331,
+      -0.17161904625202878,
+      0.047337194854084115,
+      -2.133790666996303,
+      -0.02832439670693837,
+      1.9263295591937668,
+      0.7595015366509238
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 51,
+    "simulation_time": 2.039999999999997,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.4524304474852433e-17,
+      4.128435978006297e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7369336751825993e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696572,
+    "joint_position": [
+      0.07588368918774234,
+      -0.17161904625137492,
+      0.047337194854119836,
+      -2.133790666997522,
+      -0.028324396707009206,
+      1.9263295591937728,
+      0.759501536650918
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 52,
+    "simulation_time": 2.0799999999999925,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.449573269411352e-17,
+      3.0228740251068402e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9584574332401226e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696582,
+    "joint_position": [
+      0.07588368918775497,
+      -0.17161904625095464,
+      0.047337194854143234,
+      -2.133790666998318,
+      -0.02832439670705586,
+      1.9263295591937817,
+      0.7595015366509138
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 53,
+    "simulation_time": 2.119999999999988,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.094924572753603e-17,
+      2.388200867581506e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6726588651169004e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696586,
+    "joint_position": [
+      0.07588368918776332,
+      -0.17161904625068458,
+      0.047337194854158535,
+      -2.1337906669988382,
+      -0.02832439670708659,
+      1.9263295591937906,
+      0.7595015366509116
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 54,
+    "simulation_time": 2.1599999999999837,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6722856438858786e-17,
+      2.30834768683998e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8774766033148053e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.0799998886469659,
+    "joint_position": [
+      0.07588368918776886,
+      -0.17161904625051103,
+      0.04733719485416856,
+      -2.133790666999179,
+      -0.028324396707106844,
+      1.9263295591937977,
+      0.7595015366509094
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 55,
+    "simulation_time": 2.1999999999999793,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.832517321673386e-17,
+      3.521776159682795e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4189656602975083e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696592,
+    "joint_position": [
+      0.0758836891877725,
+      -0.17161904625039964,
+      0.047337194854175105,
+      -2.1337906669994013,
+      -0.028324396707120187,
+      1.926329559193802,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 56,
+    "simulation_time": 2.239999999999975,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.218433773984341e-17,
+      1.758243676684013e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.67713665093037e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696594,
+    "joint_position": [
+      0.0758836891877749,
+      -0.17161904625032812,
+      0.047337194854179386,
+      -2.133790666999546,
+      -0.02832439670712898,
+      1.9263295591938066,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 57,
+    "simulation_time": 2.2799999999999705,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.007765102862431e-17,
+      2.44491320132126e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7244080933793894e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696594,
+    "joint_position": [
+      0.07588368918777649,
+      -0.17161904625028218,
+      0.04733719485418219,
+      -2.133790666999641,
+      -0.028324396707134773,
+      1.926329559193811,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 58,
+    "simulation_time": 2.319999999999966,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.132850676502466e-17,
+      2.4075436685942827e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8834089491490966e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696594,
+    "joint_position": [
+      0.07588368918777752,
+      -0.1716190462502528,
+      0.04733719485418402,
+      -2.133790666999703,
+      -0.0283243967071386,
+      1.9263295591938154,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 59,
+    "simulation_time": 2.3599999999999617,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.991555151524872e-17,
+      2.5052648952060898e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3330152874346786e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777821,
+      -0.1716190462502339,
+      0.04733719485418521,
+      -2.1337906669997437,
+      -0.028324396707141118,
+      1.9263295591938159,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 60,
+    "simulation_time": 2.3999999999999573,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.352420333681182e-17,
+      3.244982846609406e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.861917931079585e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777867,
+      -0.17161904625022179,
+      0.047337194854186,
+      -2.1337906669997704,
+      -0.028324396707142784,
+      1.9263295591938163,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 61,
+    "simulation_time": 2.439999999999953,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.2896478789656614e-17,
+      2.6589803211413795e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.708109326085539e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777895,
+      -0.171619046250214,
+      0.0473371948541865,
+      -2.133790666999788,
+      -0.02832439670714388,
+      1.9263295591938165,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 62,
+    "simulation_time": 2.4799999999999485,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.2139376180162286e-17,
+      3.4520224848590244e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4252870881870697e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777923,
+      -0.17161904625020907,
+      0.04733719485418683,
+      -2.133790666999798,
+      -0.0283243967071446,
+      1.9263295591938168,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 63,
+    "simulation_time": 2.519999999999944,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.391040018603397e-17,
+      2.5222843121429566e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.013126274231835e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502059,
+      0.04733719485418704,
+      -2.133790666999807,
+      -0.028324396707145084,
+      1.9263295591938168,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 64,
+    "simulation_time": 2.5599999999999397,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.112316232966759e-17,
+      2.4154740397288212e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.010563347152748e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.17161904625020388,
+      0.04733719485418718,
+      -2.133790666999811,
+      -0.028324396707145396,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 65,
+    "simulation_time": 2.5999999999999353,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.4226146992858663e-17,
+      3.554876303070386e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.563148021745436e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.17161904625020266,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145597,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 66,
+    "simulation_time": 2.639999999999931,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.594684646642615e-17,
+      3.876849884928659e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4700337759911768e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502019,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145736,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 67,
+    "simulation_time": 2.6799999999999264,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.0719330453674395e-17,
+      2.3221404010245346e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.68605824160714e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.17161904625020136,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145812,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 68,
+    "simulation_time": 2.719999999999922,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.7846143435816747e-17,
+      2.068398281150851e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7443135458358116e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.02832439670714588,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 69,
+    "simulation_time": 2.7599999999999176,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.4402969806692545e-17,
+      3.368956092962793e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6368530089319732e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 70,
+    "simulation_time": 2.7999999999999132,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.8260565275303972e-17,
+      1.6633044934665727e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9586141123016924e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 71,
+    "simulation_time": 2.839999999999909,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6096684938404758e-17,
+      2.3303031629036302e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.0845684891798852e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 72,
+    "simulation_time": 2.8799999999999044,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.587119744556499e-17,
+      2.9783244324011618e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.0578651246522294e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 73,
+    "simulation_time": 2.9199999999999,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.968742750539938e-17,
+      2.009333091595064e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.406197788390725e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 74,
+    "simulation_time": 2.9599999999998956,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.5082158795313924e-17,
+      2.3391730943168526e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.606541077354085e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 75,
+    "simulation_time": 2.999999999999891,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.879730285314041e-17,
+      2.3784849521300765e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2669633151834008e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 76,
+    "simulation_time": 3.039999999999887,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.0374778796544013e-17,
+      2.7958026979317806e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4169395965218428e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 77,
+    "simulation_time": 3.0799999999998824,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.3105339555706346e-17,
+      3.136987255925387e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4957411600969524e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 78,
+    "simulation_time": 3.119999999999878,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.908075784341874e-17,
+      2.3254342705331347e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.439283830435813e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 79,
+    "simulation_time": 3.1599999999998736,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.1041269508321816e-17,
+      3.686832383156863e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.597138541205524e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 80,
+    "simulation_time": 3.199999999999869,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.5264203731763767e-17,
+      2.8543471963674536e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2622650492630575e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 81,
+    "simulation_time": 3.2399999999998648,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.606435704259226e-17,
+      4.362214447469348e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.5412653623652804e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 82,
+    "simulation_time": 3.2799999999998604,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.7710770915210027e-17,
+      3.1302406925444205e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.885428020187179e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 83,
+    "simulation_time": 3.319999999999856,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.3404803408445017e-17,
+      2.000704143181974e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6537111095695355e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 84,
+    "simulation_time": 3.3599999999998515,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.7575843457042095e-17,
+      3.2334971386932974e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1435845311942382e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 85,
+    "simulation_time": 3.399999999999847,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.110067522181505e-17,
+      3.2924997911451087e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.7512708309005142e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 86,
+    "simulation_time": 3.4399999999998427,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.100639730209492e-17,
+      3.1760152072813117e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.396854350287891e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 87,
+    "simulation_time": 3.4799999999998383,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.946034545726538e-17,
+      3.3055155862683314e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3404496052810593e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 88,
+    "simulation_time": 3.519999999999834,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.4873186911463792e-17,
+      3.506293783013133e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9693535974682552e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 89,
+    "simulation_time": 3.5599999999998295,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1100358887498693e-17,
+      2.5238517092521416e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8384208786724288e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 90,
+    "simulation_time": 3.599999999999825,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.0950527602768134e-17,
+      1.759708329145237e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.4541201965028952e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 91,
+    "simulation_time": 3.6399999999998207,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.7341599217365432e-17,
+      2.3156921026204087e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9404434497307412e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 92,
+    "simulation_time": 3.6799999999998163,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.811027022131123e-17,
+      3.1949604054478714e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2420055716525896e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 93,
+    "simulation_time": 3.719999999999812,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.6430165787645476e-17,
+      2.0055930885948697e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2862763318675098e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 94,
+    "simulation_time": 3.7599999999998075,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.9104052829590284e-17,
+      2.4939528533966162e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4725366794981175e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 95,
+    "simulation_time": 3.799999999999803,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.9992561307627046e-17,
+      3.1978106879160333e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2839405049230675e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 96,
+    "simulation_time": 3.8399999999997987,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.024908791945603e-17,
+      1.8156977811287354e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8799069441679358e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 97,
+    "simulation_time": 3.8799999999997943,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.7649754191892104e-17,
+      2.1311916351996036e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.5938465622676033e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 98,
+    "simulation_time": 3.91999999999979,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.27248173009356e-17,
+      3.608996923474439e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.308152653743267e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 99,
+    "simulation_time": 3.9599999999997855,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1917745865612464e-17,
+      2.9649204631507886e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.848030183746158e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 100,
+    "simulation_time": 3.999999999999781,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1251295724110673e-17,
+      3.583466197472329e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.020492764091469e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 101,
+    "simulation_time": 4.039999999999777,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.189863833856173e-17,
+      3.779444619031866e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7780345390545672e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 102,
+    "simulation_time": 4.079999999999773,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.9524113888409048e-17,
+      2.7461635467529534e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6758811251895453e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 103,
+    "simulation_time": 4.119999999999768,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.3475722287475268e-17,
+      2.6056217418275817e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9095037939209814e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 104,
+    "simulation_time": 4.159999999999764,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.4337152571987612e-17,
+      2.434525364788813e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1164515888910986e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 105,
+    "simulation_time": 4.1999999999997595,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.8909302040543035e-17,
+      1.27016560568333e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9441095472423563e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 106,
+    "simulation_time": 4.239999999999755,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.9765025082127683e-17,
+      2.2145464895833326e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.87170822324575e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 107,
+    "simulation_time": 4.279999999999751,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.191522663006215e-17,
+      3.0768891944690537e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3754283740881606e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 108,
+    "simulation_time": 4.319999999999746,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.506506544097559e-17,
+      3.062819137094308e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4529698445893847e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 109,
+    "simulation_time": 4.359999999999742,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.178242198090054e-17,
+      2.859275271649992e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.5595112178854024e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 110,
+    "simulation_time": 4.3999999999997375,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.2744837447430214e-17,
+      2.64080169661368e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.6323748211512454e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 111,
+    "simulation_time": 4.439999999999733,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.8302999713805014e-17,
+      3.2865049098091017e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1600083425687374e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 112,
+    "simulation_time": 4.479999999999729,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.85743582155226e-17,
+      2.2927229503787213e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8550052389570598e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 113,
+    "simulation_time": 4.519999999999724,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.233676476468949e-17,
+      3.5561598119087635e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4065670546594676e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 114,
+    "simulation_time": 4.55999999999972,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.99119776082317e-17,
+      3.4049855908050297e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.0117351167021563e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 115,
+    "simulation_time": 4.599999999999715,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.22482998442278e-17,
+      2.018106265928055e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.0079064662395898e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 116,
+    "simulation_time": 4.639999999999711,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.906053319734634e-17,
+      2.8585170142673453e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.276947959968257e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 117,
+    "simulation_time": 4.679999999999707,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.405576365862109e-17,
+      3.4062516657859847e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.5769514712683393e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 118,
+    "simulation_time": 4.719999999999702,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.988738883713424e-17,
+      2.0843671255349832e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2831733439520573e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 119,
+    "simulation_time": 4.759999999999698,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.135966121673308e-17,
+      3.182688679981568e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.495822825560082e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 120,
+    "simulation_time": 4.799999999999693,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.951633454364956e-17,
+      3.54355212391509e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4656271041330525e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 121,
+    "simulation_time": 4.839999999999689,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1330426958491445e-17,
+      2.323038986986939e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9941813995057844e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 122,
+    "simulation_time": 4.879999999999685,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.3744214964357149e-17,
+      1.8674797248117566e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7849869727711715e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 123,
+    "simulation_time": 4.91999999999968,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.0235404180849213e-17,
+      2.192767364832803e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9012722561168675e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 124,
+    "simulation_time": 4.959999999999676,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.950810159502959e-17,
+      2.5446741246123197e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7700483334858897e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 125,
+    "simulation_time": 4.999999999999671,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.5100219559064586e-17,
+      2.850042943611665e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.164951077885511e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 126,
+    "simulation_time": 5.039999999999667,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.075628086918701e-17,
+      3.483133828206278e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3152832424910687e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 127,
+    "simulation_time": 5.079999999999663,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.494715995162083e-17,
+      2.8281837719438285e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9816522806509783e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 128,
+    "simulation_time": 5.119999999999658,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.9981920869665348e-17,
+      2.0178563944382162e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7354059081858887e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 129,
+    "simulation_time": 5.159999999999654,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.490200115313439e-17,
+      2.1144487036411647e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.5163230381488284e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 130,
+    "simulation_time": 5.199999999999649,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.9114937396084783e-17,
+      3.350886409403834e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2059032910076636e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 131,
+    "simulation_time": 5.239999999999645,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.8297594395021866e-17,
+      2.9630295045320007e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2236952263340547e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 132,
+    "simulation_time": 5.2799999999996405,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.3096123666694125e-17,
+      3.8793502285750936e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.284832279552367e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 133,
+    "simulation_time": 5.319999999999636,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.0687623707321716e-17,
+      2.4141910882946115e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6792770649059923e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 134,
+    "simulation_time": 5.359999999999632,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.4669767379365037e-17,
+      2.7873251526244945e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.851226808071643e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 135,
+    "simulation_time": 5.399999999999627,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.319662832318062e-17,
+      2.813914421423443e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.990671131788406e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 136,
+    "simulation_time": 5.439999999999623,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.6490579171623976e-17,
+      3.640601024300135e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.524365874665164e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 137,
+    "simulation_time": 5.4799999999996185,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6099128794209264e-17,
+      1.675516097559979e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8689442784749904e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 138,
+    "simulation_time": 5.519999999999614,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.74533740371936e-17,
+      2.663265335221234e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1035024296267538e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 139,
+    "simulation_time": 5.55999999999961,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.2740669718186806e-17,
+      3.3347727959989485e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3894849877163406e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 140,
+    "simulation_time": 5.599999999999605,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.8841714416122143e-17,
+      2.8433300991037798e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6270470862428393e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 141,
+    "simulation_time": 5.639999999999601,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.0544691370322643e-17,
+      1.6622498541100143e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.049952404737044e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 142,
+    "simulation_time": 5.6799999999995965,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.9070953494059143e-17,
+      2.4039820197090006e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6188846345692614e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 143,
+    "simulation_time": 5.719999999999592,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.944457878899282e-17,
+      2.9875986126552527e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.230790935376441e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 144,
+    "simulation_time": 5.759999999999588,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.1204803530732057e-17,
+      3.0583951910875092e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.552170498544192e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 145,
+    "simulation_time": 5.799999999999583,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.2809126952610038e-17,
+      2.486377928816577e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2282618836113303e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 146,
+    "simulation_time": 5.839999999999579,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.739708167728259e-17,
+      1.7522946155314667e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.741416091629324e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 147,
+    "simulation_time": 5.8799999999995745,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.42423337971736e-17,
+      1.9490215861308786e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7781949329634603e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 148,
+    "simulation_time": 5.91999999999957,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.651904241121371e-17,
+      3.0865572427099706e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1162655785134827e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 149,
+    "simulation_time": 5.959999999999566,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.272351955623212e-17,
+      3.5741852985827535e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4455868583937645e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 150,
+    "simulation_time": 5.999999999999561,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.985096143127497e-17,
+      2.6692308905162925e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.416860173294024e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 151,
+    "simulation_time": 6.039999999999557,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.9203601280821066e-17,
+      2.732235427753126e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2509656420137297e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 152,
+    "simulation_time": 6.079999999999552,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.737796335928426e-17,
+      1.54968990637401e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.225891203446788e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 153,
+    "simulation_time": 6.119999999999548,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.123975775524436e-17,
+      2.716073344864989e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4185685810870092e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 154,
+    "simulation_time": 6.159999999999544,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.2206565377286744e-17,
+      2.6112263808842337e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.6734282005867212e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 155,
+    "simulation_time": 6.199999999999539,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.786923068329275e-17,
+      3.387552893772461e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4616533992452586e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 156,
+    "simulation_time": 6.239999999999535,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.187919465440349e-17,
+      2.5901880783945612e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.948530666757261e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 157,
+    "simulation_time": 6.27999999999953,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.690820886039904e-17,
+      2.9045948889324996e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1318643244559585e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 158,
+    "simulation_time": 6.319999999999526,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.779309836574428e-17,
+      3.291249185105465e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.159810274580687e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 159,
+    "simulation_time": 6.359999999999522,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1719931492445613e-17,
+      2.3403170121763827e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.073679993781251e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 160,
+    "simulation_time": 6.399999999999517,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6101516847848976e-17,
+      2.2613838444188334e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.709305430090185e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 161,
+    "simulation_time": 6.439999999999513,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.9321499021592815e-17,
+      3.3499452136618955e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1923760955411233e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 162,
+    "simulation_time": 6.479999999999508,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.0193769383101286e-17,
+      3.4910108879285844e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3338307862961808e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 163,
+    "simulation_time": 6.519999999999504,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.265620354200575e-17,
+      3.2650612983072893e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4409829962114766e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 164,
+    "simulation_time": 6.5599999999995,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.27086693352594e-17,
+      2.9854824687731942e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 3.295898159844382e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 165,
+    "simulation_time": 6.599999999999495,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.292335968050494e-17,
+      2.787507435068876e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.5189442749081454e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 166,
+    "simulation_time": 6.639999999999491,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.862902896972265e-17,
+      1.5899151620008835e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2196156088184935e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 167,
+    "simulation_time": 6.679999999999486,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.82549070195179e-17,
+      9.333490707712142e-19,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.53446116609815e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 168,
+    "simulation_time": 6.719999999999482,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.947899886136838e-17,
+      1.5184314874482978e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3200013944435324e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 169,
+    "simulation_time": 6.7599999999994775,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.897527961118025e-17,
+      2.383459734812792e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2899799616063125e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 170,
+    "simulation_time": 6.799999999999473,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.906011042005806e-17,
+      2.9454188602268423e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.3152472362617922e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 171,
+    "simulation_time": 6.839999999999469,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.09924365382432e-17,
+      2.981982113947072e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.338702872289418e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 172,
+    "simulation_time": 6.879999999999464,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.934500560443806e-17,
+      3.144577563226418e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2488775096383008e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 173,
+    "simulation_time": 6.91999999999946,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.116836728291319e-17,
+      3.4407721231454313e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.374871751096792e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 174,
+    "simulation_time": 6.9599999999994555,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.2037229148750775e-17,
+      1.848571149592758e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7161005592164117e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 175,
+    "simulation_time": 6.999999999999451,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.3104482754157997e-17,
+      2.8113538866046527e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.84758931524948e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 176,
+    "simulation_time": 7.039999999999447,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.468471910272068e-17,
+      2.8818264414029194e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9566983769505893e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 177,
+    "simulation_time": 7.079999999999442,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.4346090311117446e-17,
+      2.8722223041914966e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.1601856000566586e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 178,
+    "simulation_time": 7.119999999999438,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.1065970446731623e-17,
+      1.8112302396091645e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.6575485693322243e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 179,
+    "simulation_time": 7.1599999999994335,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.056976141553805e-17,
+      2.63800137969272e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.932531934298641e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 180,
+    "simulation_time": 7.199999999999429,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6808533360796275e-17,
+      2.2592674455268854e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.721662075900281e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 181,
+    "simulation_time": 7.239999999999425,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.337561484737909e-17,
+      3.700501253538498e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.8189790662699585e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 182,
+    "simulation_time": 7.27999999999942,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6836526244695057e-17,
+      3.212561322732039e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.001967542445224e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 183,
+    "simulation_time": 7.319999999999416,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.079897727747277e-17,
+      2.593988364819166e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.7217198866612317e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 184,
+    "simulation_time": 7.3599999999994115,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.9570788550286606e-17,
+      2.8532807730123948e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.464107058451171e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 185,
+    "simulation_time": 7.399999999999407,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.859637248116675e-17,
+      2.880480724813608e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.2486012840105817e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 186,
+    "simulation_time": 7.439999999999403,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.7414795944231837e-17,
+      3.109198389133412e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.374258827645995e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 187,
+    "simulation_time": 7.479999999999398,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.6038884851138983e-17,
+      3.948682882240146e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.0061205901248924e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 188,
+    "simulation_time": 7.519999999999394,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      2.3786163369046306e-17,
+      2.9317235573107075e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.9762785475113088e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 189,
+    "simulation_time": 7.559999999999389,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      1.881838167502029e-17,
+      1.963010255615532e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8984780554932966e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 190,
+    "simulation_time": 7.599999999999385,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.128910714315096e-17,
+      2.589229650158336e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 1.8928288320599636e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 191,
+    "simulation_time": 7.639999999999381,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.068421283706641e-17,
+      3.0255590756038748e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.493667459036677e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 192,
+    "simulation_time": 7.679999999999376,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.848934138811736e-17,
+      1.84226786707603e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4168376878492724e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 193,
+    "simulation_time": 7.719999999999372,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.8207562853911097e-17,
+      2.1281871048977837e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.218699965374296e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 194,
+    "simulation_time": 7.759999999999367,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.375064887912958e-17,
+      2.5497686525681478e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.856524802113335e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 195,
+    "simulation_time": 7.799999999999363,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.3710374556831354e-17,
+      3.119223969189413e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.755542238757825e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 196,
+    "simulation_time": 7.839999999999359,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.184191788899034e-17,
+      2.7826314577427e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4559803079149516e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 197,
+    "simulation_time": 7.879999999999354,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.0742668422012e-17,
+      3.4370289084931e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.4300374078599633e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 198,
+    "simulation_time": 7.91999999999935,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      3.9001731827744454e-17,
+      2.333468388002844e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.243350296020822e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 199,
+    "simulation_time": 7.959999999999345,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.074070646724355e-17,
+      2.634751863191748e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.53081256966852e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  },
+  {
+    "step": 200,
+    "simulation_time": 7.999999999999341,
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.019877596863970757
+    ],
+    "target_quaternion": [
+      0.9962373801020092,
+      4.2254863974892265e-17,
+      3.123852316952914e-18,
+      0.08666650153020321
+    ],
+    "target_lift_m": 1.2179992314870214e-06,
+    "target_goal_error_m": 0.45294193591098053,
+    "target_speed_m_s": 2.6828590063864137e-17,
+    "finger_contact_count": 0,
+    "gripper_width_m": 0.07999988864696596,
+    "joint_position": [
+      0.07588368918777925,
+      -0.1716190462502009,
+      0.04733719485418731,
+      -2.133790666999811,
+      -0.028324396707145923,
+      1.926329559193817,
+      0.7595015366509084
+    ],
+    "grasp_lift_seen": false,
+    "released_settled_on_goal": false,
+    "simulator_success": false,
+    "strict_task_success": false
+  }
+]

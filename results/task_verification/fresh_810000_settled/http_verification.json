@@ -1,0 +1,113 @@
+{
+  "scope": "Local HTTP resource checks, not interactive browser QA",
+  "resources": [
+    {
+      "file": "nominal_geometry_810000.json",
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 1700
+    },
+    {
+      "file": "nominal_geometry_810000.mp4",
+      "status": 200,
+      "content_type": "video/mp4",
+      "content_length": 940779
+    },
+    {
+      "file": "nominal_geometry_810000_final.png",
+      "status": 200,
+      "content_type": "image/png",
+      "content_length": 145679
+    },
+    {
+      "file": "nominal_nominal_810000.json",
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 1673
+    },
+    {
+      "file": "nominal_nominal_810000.mp4",
+      "status": 200,
+      "content_type": "video/mp4",
+      "content_length": 949607
+    },
+    {
+      "file": "nominal_nominal_810000_final.png",
+      "status": 200,
+      "content_type": "image/png",
+      "content_length": 145154
+    },
+    {
+      "file": "nominal_shiftguard_810000.json",
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 1704
+    },
+    {
+      "file": "nominal_shiftguard_810000.mp4",
+      "status": 200,
+      "content_type": "video/mp4",
+      "content_length": 135506
+    },
+    {
+      "file": "nominal_shiftguard_810000_final.png",
+      "status": 200,
+      "content_type": "image/png",
+      "content_length": 136601
+    },
+    {
+      "file": "obstacle_geometry_810000.json",
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 1729
+    },
+    {
+      "file": "obstacle_geometry_810000.mp4",
+      "status": 200,
+      "content_type": "video/mp4",
+      "content_length": 1762941
+    },
+    {
+      "file": "obstacle_geometry_810000_final.png",
+      "status": 200,
+      "content_type": "image/png",
+      "content_length": 146329
+    },
+    {
+      "file": "obstacle_nominal_810000.json",
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 1728
+    },
+    {
+      "file": "obstacle_nominal_810000.mp4",
+      "status": 200,
+      "content_type": "video/mp4",
+      "content_length": 1776617
+    },
+    {
+      "file": "obstacle_nominal_810000_final.png",
+      "status": 200,
+      "content_type": "image/png",
+      "content_length": 137069
+    },
+    {
+      "file": "obstacle_shiftguard_810000.json",
+      "status": 200,
+      "content_type": "application/json",
+      "content_length": 1706
+    },
+    {
+      "file": "obstacle_shiftguard_810000.mp4",
+      "status": 200,
+      "content_type": "video/mp4",
+      "content_length": 138026
+    },
+    {
+      "file": "obstacle_shiftguard_810000_final.png",
+      "status": 200,
+      "content_type": "image/png",
+      "content_length": 141763
+    }
+  ]
+}

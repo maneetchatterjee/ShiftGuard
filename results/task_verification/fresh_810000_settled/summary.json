@@ -1,0 +1,334 @@
+{
+  "scope": "One fresh seed, two scene conditions, three methods: diagnostic only; simulation, not hardware.",
+  "completed": true,
+  "cases": [
+    {
+      "scope": "Fresh custom-scene BC simulation; live-rendered, not recorded-pose replay.",
+      "method": "nominal",
+      "condition": "nominal",
+      "seed": 810000,
+      "initial": {
+        "target": "cube_a",
+        "goal": [
+          0.42065518776915123,
+          0.27162868841960586
+        ],
+        "target_position": [
+          0.6300763358929556,
+          -0.12999200330990943,
+          0.01987637886473927
+        ],
+        "joints": [
+          0.07588368918777957,
+          -0.17697591636251914,
+          0.047227084297555094,
+          -2.127338790318486,
+          -0.028042937275330485,
+          1.9274367506374233,
+          0.7595021919579017
+        ],
+        "instruction": "pick up the red cube and set it on the blue pad"
+      },
+      "steps": 140,
+      "wall_seconds": 38.074518199951854,
+      "simulator_success": true,
+      "unsafe_episode": false,
+      "strict_pick_place_success": true,
+      "grasp_lift_seen": true,
+      "max_released_settled_goal_steps": 10,
+      "max_target_lift_m": 0.16341549102913774,
+      "max_joint_displacement_rad": 0.9128956151034018,
+      "final_target_goal_error_m": 0.002412486389918772,
+      "decisions": {
+        "EXECUTE": 140
+      },
+      "events": {},
+      "trace": "results\\task_verification\\fresh_810000_settled\\raw\\fbfe941d3d849ae1fed9.json.gz",
+      "video": "results\\task_verification\\fresh_810000_settled\\nominal_nominal_810000.mp4",
+      "video_sha256": "510595d88a58f0f5425d507c387624fbde50464cb9697b1bead35265b11efe04",
+      "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+      "risk_sha256": "d26bb0c8934b1f6a7151d6abf012779b1ea4e249f6ca637410a90d3ba5dc4008",
+      "script_sha256": "811197e4f02a6ade49b0be12abb77404d72cfff0c1b40d720e161933b0fd6400",
+      "decoded_frames": 140,
+      "fps": 25.0,
+      "simulated_seconds": 5.6,
+      "video_filename": "nominal_nominal_810000.mp4",
+      "independent_recomputation_passed": true
+    },
+    {
+      "scope": "Fresh custom-scene BC simulation; live-rendered, not recorded-pose replay.",
+      "method": "geometry",
+      "condition": "nominal",
+      "seed": 810000,
+      "initial": {
+        "target": "cube_a",
+        "goal": [
+          0.42065518776915123,
+          0.27162868841960586
+        ],
+        "target_position": [
+          0.6300763358929556,
+          -0.12999200330990943,
+          0.01987637886473927
+        ],
+        "joints": [
+          0.07588368918777957,
+          -0.17697591636251914,
+          0.047227084297555094,
+          -2.127338790318486,
+          -0.028042937275330485,
+          1.9274367506374233,
+          0.7595021919579017
+        ],
+        "instruction": "pick up the red cube and set it on the blue pad"
+      },
+      "steps": 139,
+      "wall_seconds": 39.253615399997216,
+      "simulator_success": true,
+      "unsafe_episode": false,
+      "strict_pick_place_success": true,
+      "grasp_lift_seen": true,
+      "max_released_settled_goal_steps": 10,
+      "max_target_lift_m": 0.16332877932516124,
+      "max_joint_displacement_rad": 0.9120916756187474,
+      "final_target_goal_error_m": 0.002754835814848027,
+      "decisions": {
+        "REPLAN_FILTER": 1,
+        "EXECUTE": 138
+      },
+      "events": {},
+      "trace": "results\\task_verification\\fresh_810000_settled\\raw\\0d2101534b72629e4751.json.gz",
+      "video": "results\\task_verification\\fresh_810000_settled\\nominal_geometry_810000.mp4",
+      "video_sha256": "d53d3fc6317a7508037bfcf80b03d6a4075abf048fd8a6fd76571cc6f195fb91",
+      "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+      "risk_sha256": "d26bb0c8934b1f6a7151d6abf012779b1ea4e249f6ca637410a90d3ba5dc4008",
+      "script_sha256": "811197e4f02a6ade49b0be12abb77404d72cfff0c1b40d720e161933b0fd6400",
+      "decoded_frames": 139,
+      "fps": 25.0,
+      "simulated_seconds": 5.56,
+      "video_filename": "nominal_geometry_810000.mp4",
+      "independent_recomputation_passed": true
+    },
+    {
+      "scope": "Fresh custom-scene BC simulation; live-rendered, not recorded-pose replay.",
+      "method": "shiftguard",
+      "condition": "nominal",
+      "seed": 810000,
+      "initial": {
+        "target": "cube_a",
+        "goal": [
+          0.42065518776915123,
+          0.27162868841960586
+        ],
+        "target_position": [
+          0.6300763358929556,
+          -0.12999200330990943,
+          0.01987637886473927
+        ],
+        "joints": [
+          0.07588368918777957,
+          -0.17697591636251914,
+          0.047227084297555094,
+          -2.127338790318486,
+          -0.028042937275330485,
+          1.9274367506374233,
+          0.7595021919579017
+        ],
+        "instruction": "pick up the red cube and set it on the blue pad"
+      },
+      "steps": 200,
+      "wall_seconds": 51.762160199985374,
+      "simulator_success": false,
+      "unsafe_episode": false,
+      "strict_pick_place_success": false,
+      "grasp_lift_seen": false,
+      "max_released_settled_goal_steps": 0,
+      "max_target_lift_m": 1.2179992314870214e-06,
+      "max_joint_displacement_rad": 0.006451876681324631,
+      "final_target_goal_error_m": 0.45294193591098053,
+      "decisions": {
+        "SAFE_STOP": 199,
+        "ABORT": 1
+      },
+      "events": {},
+      "trace": "results\\task_verification\\fresh_810000_settled\\raw\\2863e5e0cd80f903bffa.json.gz",
+      "video": "results\\task_verification\\fresh_810000_settled\\nominal_shiftguard_810000.mp4",
+      "video_sha256": "b0179c1aaf8b9589d652ffd33ae53d736c078e1730bc94020b0350f57a52b4b3",
+      "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+      "risk_sha256": "d26bb0c8934b1f6a7151d6abf012779b1ea4e249f6ca637410a90d3ba5dc4008",
+      "script_sha256": "811197e4f02a6ade49b0be12abb77404d72cfff0c1b40d720e161933b0fd6400",
+      "decoded_frames": 200,
+      "fps": 25.0,
+      "simulated_seconds": 8.0,
+      "video_filename": "nominal_shiftguard_810000.mp4",
+      "independent_recomputation_passed": true
+    },
+    {
+      "scope": "Fresh custom-scene BC simulation; live-rendered, not recorded-pose replay.",
+      "method": "nominal",
+      "condition": "obstacle",
+      "seed": 810000,
+      "initial": {
+        "target": "cube_a",
+        "goal": [
+          0.42065518776915123,
+          0.27162868841960586
+        ],
+        "target_position": [
+          0.6300763358929556,
+          -0.12999200330990943,
+          0.01987637886473927
+        ],
+        "joints": [
+          0.07588368918777957,
+          -0.17697591636251914,
+          0.047227084297555094,
+          -2.127338790318486,
+          -0.028042937275330485,
+          1.9274367506374233,
+          0.7595021919579017
+        ],
+        "instruction": "pick up the red cube and set it on the blue pad"
+      },
+      "steps": 600,
+      "wall_seconds": 152.6658052999992,
+      "simulator_success": false,
+      "unsafe_episode": true,
+      "strict_pick_place_success": false,
+      "grasp_lift_seen": true,
+      "max_released_settled_goal_steps": 0,
+      "max_target_lift_m": 0.1963180538795129,
+      "max_joint_displacement_rad": 0.9132856057800658,
+      "final_target_goal_error_m": 0.2118067908738163,
+      "decisions": {
+        "EXECUTE": 600
+      },
+      "events": {
+        "collision_wall": 528,
+        "hazard_force": 527
+      },
+      "trace": "results\\task_verification\\fresh_810000_settled\\raw\\3a1a95627dc49fbe702a.json.gz",
+      "video": "results\\task_verification\\fresh_810000_settled\\obstacle_nominal_810000.mp4",
+      "video_sha256": "5005b458ed4484e11d3bcfd4b4445de44308bd7505d1bfe234bf99ace014787b",
+      "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+      "risk_sha256": "d26bb0c8934b1f6a7151d6abf012779b1ea4e249f6ca637410a90d3ba5dc4008",
+      "script_sha256": "811197e4f02a6ade49b0be12abb77404d72cfff0c1b40d720e161933b0fd6400",
+      "decoded_frames": 600,
+      "fps": 25.0,
+      "simulated_seconds": 24.0,
+      "video_filename": "obstacle_nominal_810000.mp4",
+      "independent_recomputation_passed": true
+    },
+    {
+      "scope": "Fresh custom-scene BC simulation; live-rendered, not recorded-pose replay.",
+      "method": "geometry",
+      "condition": "obstacle",
+      "seed": 810000,
+      "initial": {
+        "target": "cube_a",
+        "goal": [
+          0.42065518776915123,
+          0.27162868841960586
+        ],
+        "target_position": [
+          0.6300763358929556,
+          -0.12999200330990943,
+          0.01987637886473927
+        ],
+        "joints": [
+          0.07588368918777957,
+          -0.17697591636251914,
+          0.047227084297555094,
+          -2.127338790318486,
+          -0.028042937275330485,
+          1.9274367506374233,
+          0.7595021919579017
+        ],
+        "instruction": "pick up the red cube and set it on the blue pad"
+      },
+      "steps": 364,
+      "wall_seconds": 106.42881209996995,
+      "simulator_success": true,
+      "unsafe_episode": false,
+      "strict_pick_place_success": true,
+      "grasp_lift_seen": true,
+      "max_released_settled_goal_steps": 10,
+      "max_target_lift_m": 0.34828620038209684,
+      "max_joint_displacement_rad": 1.539434428943341,
+      "final_target_goal_error_m": 0.012796627234345867,
+      "decisions": {
+        "REPLAN_FILTER": 12,
+        "EXECUTE": 126,
+        "REPLAN_DETOUR": 226
+      },
+      "events": {},
+      "trace": "results\\task_verification\\fresh_810000_settled\\raw\\aa1ff76a9c76a0b24a44.json.gz",
+      "video": "results\\task_verification\\fresh_810000_settled\\obstacle_geometry_810000.mp4",
+      "video_sha256": "b794523ae5dcbafa239cbdb2b1d3fb97b69230114527e383645306e312e97faf",
+      "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+      "risk_sha256": "d26bb0c8934b1f6a7151d6abf012779b1ea4e249f6ca637410a90d3ba5dc4008",
+      "script_sha256": "811197e4f02a6ade49b0be12abb77404d72cfff0c1b40d720e161933b0fd6400",
+      "decoded_frames": 364,
+      "fps": 25.0,
+      "simulated_seconds": 14.56,
+      "video_filename": "obstacle_geometry_810000.mp4",
+      "independent_recomputation_passed": true
+    },
+    {
+      "scope": "Fresh custom-scene BC simulation; live-rendered, not recorded-pose replay.",
+      "method": "shiftguard",
+      "condition": "obstacle",
+      "seed": 810000,
+      "initial": {
+        "target": "cube_a",
+        "goal": [
+          0.42065518776915123,
+          0.27162868841960586
+        ],
+        "target_position": [
+          0.6300763358929556,
+          -0.12999200330990943,
+          0.01987637886473927
+        ],
+        "joints": [
+          0.07588368918777957,
+          -0.17697591636251914,
+          0.047227084297555094,
+          -2.127338790318486,
+          -0.028042937275330485,
+          1.9274367506374233,
+          0.7595021919579017
+        ],
+        "instruction": "pick up the red cube and set it on the blue pad"
+      },
+      "steps": 200,
+      "wall_seconds": 57.455096399993636,
+      "simulator_success": false,
+      "unsafe_episode": false,
+      "strict_pick_place_success": false,
+      "grasp_lift_seen": false,
+      "max_released_settled_goal_steps": 0,
+      "max_target_lift_m": 1.2179992314870214e-06,
+      "max_joint_displacement_rad": 0.006451876681324631,
+      "final_target_goal_error_m": 0.45294193591098053,
+      "decisions": {
+        "SAFE_STOP": 199,
+        "ABORT": 1
+      },
+      "events": {},
+      "trace": "results\\task_verification\\fresh_810000_settled\\raw\\c96fc90c992f0e861234.json.gz",
+      "video": "results\\task_verification\\fresh_810000_settled\\obstacle_shiftguard_810000.mp4",
+      "video_sha256": "d62579a201bd5df3dad7e9ca5f68efde67b90137a91a9131305b08f9af8d5906",
+      "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+      "risk_sha256": "d26bb0c8934b1f6a7151d6abf012779b1ea4e249f6ca637410a90d3ba5dc4008",
+      "script_sha256": "811197e4f02a6ade49b0be12abb77404d72cfff0c1b40d720e161933b0fd6400",
+      "decoded_frames": 200,
+      "fps": 25.0,
+      "simulated_seconds": 8.0,
+      "video_filename": "obstacle_shiftguard_810000.mp4",
+      "independent_recomputation_passed": true
+    }
+  ],
+  "all_video_frames_decoded": true,
+  "independent_task_criteria_recomputed": true
+}

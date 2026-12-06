@@ -17,6 +17,8 @@ Fresh experiments have their own completion markers in results/. Read [STATUS.md
 
 Start with the [delivery guide](docs/DELIVERY.md) for the completed artifacts, negative results, retrieval blocker and remaining scientific gates.
 
+**Direct task check:** six fresh live-recorded simulator executions confirm that the base policy completes a clear-scene pick-and-place and geometric replanning completes the checked wall-obstacle task. ShiftGuard stops and aborts both checked cases. [Outcomes, videos and independent grasp/lift/release checks](docs/task_verification.md). These one-seed checks are separate from the earlier diagnostic and do not establish general performance.
+
 ## Method and scope
 
 A frozen risk predictor is calibrated using episode-level worst unsafe-proposal scores in fixed groups defined by past interventions. Static, global ACI and history-conditioned ACI share the same corrected geometric layer. Sparse groups reject; quantiles retain the finite-sample infinity atom. The restricted rank proposition needs a fixed exchangeable rollout generator and does not automatically apply after the calibrator changes the supervisor. [Formulation and proof boundary](docs/formulation.md).

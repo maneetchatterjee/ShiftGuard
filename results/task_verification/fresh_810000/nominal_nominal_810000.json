@@ -1,0 +1,37 @@
+{
+  "scope": "Fresh physics rollout; recovered reporting after relative-path error. No physics rerun.",
+  "method": "nominal",
+  "condition": "nominal",
+  "seed": 810000,
+  "initial": {
+    "target": "cube_a",
+    "goal": [
+      0.42065518776915123,
+      0.27162868841960586
+    ],
+    "joints": [
+      0.0722908606668302,
+      -0.16659528435137597,
+      0.04398140881165885,
+      -2.1276386419754623,
+      -0.027513966408517877,
+      1.9354876612507532,
+      0.7603448848978164
+    ],
+    "instruction": "pick up the red cube and set it on the blue pad"
+  },
+  "steps": 139,
+  "wall_seconds": 39.29449800000293,
+  "simulator_success": true,
+  "unsafe_episode": false,
+  "strict_pick_place_success": false,
+  "grasp_lift_seen": true,
+  "max_target_lift_m": 0.16341549102913774,
+  "final_target_goal_error_m": 0.002412526470520264,
+  "decisions": {
+    "EXECUTE": 139
+  },
+  "events": {},
+  "trace": "results\\task_verification\\fresh_810000\\raw\\fbfe941d3d849ae1fed9.json.gz",
+  "video": "results\\task_verification\\fresh_810000\\nominal_nominal_810000.mp4"
+}

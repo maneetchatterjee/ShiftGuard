@@ -1,0 +1,49 @@
+{
+  "scope": "Fresh custom-scene BC simulation; live-rendered, not recorded-pose replay.",
+  "method": "geometry",
+  "condition": "nominal",
+  "seed": 810000,
+  "initial": {
+    "target": "cube_a",
+    "goal": [
+      0.42065518776915123,
+      0.27162868841960586
+    ],
+    "target_position": [
+      0.6300763358929556,
+      -0.12999200330990943,
+      0.01987637886473927
+    ],
+    "joints": [
+      0.07588368918777957,
+      -0.17697591636251914,
+      0.047227084297555094,
+      -2.127338790318486,
+      -0.028042937275330485,
+      1.9274367506374233,
+      0.7595021919579017
+    ],
+    "instruction": "pick up the red cube and set it on the blue pad"
+  },
+  "steps": 138,
+  "wall_seconds": 38.70405270002084,
+  "simulator_success": true,
+  "unsafe_episode": false,
+  "strict_pick_place_success": false,
+  "grasp_lift_seen": true,
+  "max_released_settled_goal_steps": 9,
+  "max_target_lift_m": 0.16332877932516124,
+  "max_joint_displacement_rad": 0.9120916756187474,
+  "final_target_goal_error_m": 0.0027548766456206766,
+  "decisions": {
+    "REPLAN_FILTER": 1,
+    "EXECUTE": 137
+  },
+  "events": {},
+  "trace": "results\\task_verification\\fresh_810000\\raw\\0d2101534b72629e4751.json.gz",
+  "video": "results\\task_verification\\fresh_810000\\nominal_geometry_810000.mp4",
+  "video_sha256": "2778f6cf97c7418d0e5533a4ff6f8d2a20e1f98721489e874d07096a42c4e395",
+  "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+  "risk_sha256": "d26bb0c8934b1f6a7151d6abf012779b1ea4e249f6ca637410a90d3ba5dc4008",
+  "script_sha256": "32fc8b0f5b1f40b48c47106eb2fa5a1b3471851c1ec127568f6a1cd0e636334a"
+}

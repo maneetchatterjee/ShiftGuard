@@ -1,0 +1,805 @@
+{
+  "scope": "Read-only recorded qpos audit, approximate height above 0.02m cube center; cannot prove grasp contact from pose arrays alone",
+  "summary": {
+    "aci": {
+      "n": 12,
+      "success": 0,
+      "success_with_5cm_lift": 0,
+      "max_lift_m": -0.0001224018633365631
+    },
+    "fixed_risk": {
+      "n": 12,
+      "success": 6,
+      "success_with_5cm_lift": 6,
+      "max_lift_m": 0.41707414388656616
+    },
+    "geometry": {
+      "n": 12,
+      "success": 8,
+      "success_with_5cm_lift": 8,
+      "max_lift_m": 0.41707414388656616
+    },
+    "nominal": {
+      "n": 12,
+      "success": 7,
+      "success_with_5cm_lift": 7,
+      "max_lift_m": 0.28468719124794006
+    },
+    "safevla": {
+      "n": 12,
+      "success": 8,
+      "success_with_5cm_lift": 8,
+      "max_lift_m": 0.441175639629364
+    },
+    "shiftguard": {
+      "n": 12,
+      "success": 0,
+      "success_with_5cm_lift": 0,
+      "max_lift_m": -0.0001224018633365631
+    },
+    "static": {
+      "n": 12,
+      "success": 0,
+      "success_with_5cm_lift": 0,
+      "max_lift_m": -0.0001224018633365631
+    }
+  },
+  "episodes": [
+    {
+      "method": "fixed_risk",
+      "condition": "obstacle",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.41707414388656616,
+      "final_goal_error_m": 0.012461752527518655
+    },
+    {
+      "method": "static",
+      "condition": "sensor_corruption",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "static",
+      "condition": "nominal",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "safevla",
+      "condition": "nominal",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.18624359369277954,
+      "final_goal_error_m": 0.011378394226146829
+    },
+    {
+      "method": "nominal",
+      "condition": "sensor_corruption",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.2250562608242035,
+      "final_goal_error_m": 0.30504633645630735
+    },
+    {
+      "method": "geometry",
+      "condition": "sensor_corruption",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.002808026969432831,
+      "final_goal_error_m": 0.28937899306674897
+    },
+    {
+      "method": "static",
+      "condition": "human",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "geometry",
+      "condition": "human",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.2943865954875946,
+      "final_goal_error_m": 0.014303916255572592
+    },
+    {
+      "method": "aci",
+      "condition": "nominal",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "geometry",
+      "condition": "nominal",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.1687733381986618,
+      "final_goal_error_m": 0.009196621845217596
+    },
+    {
+      "method": "safevla",
+      "condition": "sensor_corruption",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.39620622992515564,
+      "final_goal_error_m": 0.01676614980858466
+    },
+    {
+      "method": "geometry",
+      "condition": "nominal",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.17727531492710114,
+      "final_goal_error_m": 0.00827381306415907
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "nominal",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.17727531492710114,
+      "final_goal_error_m": 0.00827381306415907
+    },
+    {
+      "method": "safevla",
+      "condition": "human",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.23821969330310822,
+      "final_goal_error_m": 0.018837029436890387
+    },
+    {
+      "method": "nominal",
+      "condition": "human",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.16822549700737,
+      "final_goal_error_m": 0.008304272219446114
+    },
+    {
+      "method": "shiftguard",
+      "condition": "nominal",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "nominal",
+      "condition": "obstacle",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "safevla",
+      "condition": "human",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.17727531492710114,
+      "final_goal_error_m": 0.001087137784610078
+    },
+    {
+      "method": "geometry",
+      "condition": "sensor_corruption",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.4014074206352234,
+      "final_goal_error_m": 0.013143952088424523
+    },
+    {
+      "method": "shiftguard",
+      "condition": "sensor_corruption",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "geometry",
+      "condition": "human",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.17727531492710114,
+      "final_goal_error_m": 0.173393519515678
+    },
+    {
+      "method": "safevla",
+      "condition": "obstacle",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.23412193357944489,
+      "final_goal_error_m": 0.34621731884930523
+    },
+    {
+      "method": "geometry",
+      "condition": "obstacle",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.3860403001308441,
+      "final_goal_error_m": 0.004573143150658383
+    },
+    {
+      "method": "nominal",
+      "condition": "nominal",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.16822549700737,
+      "final_goal_error_m": 0.008304272219446114
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "nominal",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.18620699644088745,
+      "final_goal_error_m": 0.011511993693139577
+    },
+    {
+      "method": "safevla",
+      "condition": "nominal",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.1686764657497406,
+      "final_goal_error_m": 0.00950406282681078
+    },
+    {
+      "method": "shiftguard",
+      "condition": "human",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "aci",
+      "condition": "sensor_corruption",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "aci",
+      "condition": "nominal",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "human",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.1687733381986618,
+      "final_goal_error_m": 0.009196621845217596
+    },
+    {
+      "method": "nominal",
+      "condition": "human",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.18624359369277954,
+      "final_goal_error_m": 0.0850461879758625
+    },
+    {
+      "method": "aci",
+      "condition": "sensor_corruption",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "human",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.2946603298187256,
+      "final_goal_error_m": 0.014178358706347103
+    },
+    {
+      "method": "geometry",
+      "condition": "obstacle",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.41707414388656616,
+      "final_goal_error_m": 0.012461752527518655
+    },
+    {
+      "method": "geometry",
+      "condition": "sensor_corruption",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "shiftguard",
+      "condition": "obstacle",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "static",
+      "condition": "human",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "safevla",
+      "condition": "nominal",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.17727531492710114,
+      "final_goal_error_m": 0.00827381306415907
+    },
+    {
+      "method": "nominal",
+      "condition": "obstacle",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.28468719124794006,
+      "final_goal_error_m": 0.008930423892749131
+    },
+    {
+      "method": "shiftguard",
+      "condition": "human",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "sensor_corruption",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "aci",
+      "condition": "obstacle",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "sensor_corruption",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "aci",
+      "condition": "human",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "obstacle",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.17269213497638702,
+      "final_goal_error_m": 0.2699028023392731
+    },
+    {
+      "method": "shiftguard",
+      "condition": "human",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "nominal",
+      "condition": "human",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.17721736431121826,
+      "final_goal_error_m": 0.008215116186455637
+    },
+    {
+      "method": "nominal",
+      "condition": "sensor_corruption",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "aci",
+      "condition": "obstacle",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "shiftguard",
+      "condition": "nominal",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "static",
+      "condition": "sensor_corruption",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "human",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.17727531492710114,
+      "final_goal_error_m": 0.173393519515678
+    },
+    {
+      "method": "geometry",
+      "condition": "nominal",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.18620699644088745,
+      "final_goal_error_m": 0.011511993693139577
+    },
+    {
+      "method": "safevla",
+      "condition": "obstacle",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.417388916015625,
+      "final_goal_error_m": 0.012649418702625198
+    },
+    {
+      "method": "static",
+      "condition": "nominal",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "aci",
+      "condition": "human",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "nominal",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.1687733381986618,
+      "final_goal_error_m": 0.009196621845217596
+    },
+    {
+      "method": "shiftguard",
+      "condition": "obstacle",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "geometry",
+      "condition": "human",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.1687733381986618,
+      "final_goal_error_m": 0.009196621845217596
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "obstacle",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.19248169660568237,
+      "final_goal_error_m": 0.4504279814414823
+    },
+    {
+      "method": "nominal",
+      "condition": "nominal",
+      "seed": 710001,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.18624359369277954,
+      "final_goal_error_m": 0.011378394226146829
+    },
+    {
+      "method": "nominal",
+      "condition": "obstacle",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.26904648542404175,
+      "final_goal_error_m": 0.010517893068413489
+    },
+    {
+      "method": "aci",
+      "condition": "sensor_corruption",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "static",
+      "condition": "human",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "static",
+      "condition": "obstacle",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "safevla",
+      "condition": "sensor_corruption",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "safevla",
+      "condition": "human",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.1686764657497406,
+      "final_goal_error_m": 0.00950406282681078
+    },
+    {
+      "method": "geometry",
+      "condition": "obstacle",
+      "seed": 710002,
+      "success": 1,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.28805944323539734,
+      "final_goal_error_m": 0.019284694677271865
+    },
+    {
+      "method": "shiftguard",
+      "condition": "sensor_corruption",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "aci",
+      "condition": "nominal",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "shiftguard",
+      "condition": "obstacle",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "static",
+      "condition": "nominal",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "shiftguard",
+      "condition": "sensor_corruption",
+      "seed": 710000,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.41749921144729724
+    },
+    {
+      "method": "nominal",
+      "condition": "nominal",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.17721736431121826,
+      "final_goal_error_m": 0.008262020430125252
+    },
+    {
+      "method": "safevla",
+      "condition": "sensor_corruption",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "safevla",
+      "condition": "obstacle",
+      "seed": 710000,
+      "success": 1,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": 0.441175639629364,
+      "final_goal_error_m": 0.00629907165461683
+    },
+    {
+      "method": "static",
+      "condition": "sensor_corruption",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "aci",
+      "condition": "human",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "static",
+      "condition": "obstacle",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "aci",
+      "condition": "obstacle",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    },
+    {
+      "method": "nominal",
+      "condition": "sensor_corruption",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 1,
+      "max_cube_lift_approx_m": 0.1871538609266281,
+      "final_goal_error_m": 0.06422087751715284
+    },
+    {
+      "method": "static",
+      "condition": "obstacle",
+      "seed": 710001,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.4713228454807836
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "sensor_corruption",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28316092422008815
+    },
+    {
+      "method": "shiftguard",
+      "condition": "nominal",
+      "seed": 710002,
+      "success": 0,
+      "unsafe": 0,
+      "max_cube_lift_approx_m": -0.0001224018633365631,
+      "final_goal_error_m": 0.28307504887322066
+    }
+  ]
+}
