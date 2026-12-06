@@ -1,0 +1,17 @@
+{
+  "config_sha256": "04b6cf775fd8375b73bf1f53362194360156518fe409f8df6f9190da223b11aa",
+  "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+  "source_sha256": {
+    "src/shiftguard/recovery/common.py": "ce0343fbc1f2d8c2c4328a7b502c9bcce001ebd5bd15496703a2788130a8247f",
+    "src/shiftguard/recovery/task.py": "22600aa6ea567bd032fa04f1533fea20108508c4923149bdc0185cd4f73b7690",
+    "src/shiftguard/recovery/features.py": "a9b330e1709ae747b86d2f10af603a42af310e7820d8bcf95a37595e46c96b6d",
+    "src/shiftguard/recovery/collect.py": "bd1f8b10b7e77abbe2408040a10f18a41a0962163d5decc0e950fd0835a04732",
+    "src/shiftguard/recovery_snapshots.py": "3b160c593184fe52fe0f32c7c65a149f7fffc81694e9833bc6156ee11d9e5b00",
+    "src/shiftguard/experiments.py": "d7d0e6b899a522f29ad47762faccec10c3ba15c921d184b41a3432770e36cc38",
+    "src/shiftguard/runtime.py": "9bd2ce4f883c151e70e866a0bdd6ba27fe9f35f4ce2fd87579dda69e31b54941",
+    "src/shiftguard/safety.py": "851d55ea69a29018a2231675fd980b5c695605bb78d9bcc2b98840d55ada3e9d",
+    "vendor/safevla/src/safevla/env.py": "1e28ee0c6bcfe92e29f71fb3f95f0185beb397e4285314f52cc7d545a2a3893e",
+    "vendor/safevla/src/safevla/perception.py": "920fbc5577e80f996ebf38b835862b3e5931892da3fa99460b618c78ea2a4baf",
+    "vendor/safevla/bench/safebench/layer.py": "385cf16b8f6302c811f0cb0bb01b2a84758a1913f584a4089ef7204391a582dc"
+  }
+}

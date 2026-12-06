@@ -2,7 +2,17 @@
 
 **An evidence-audited investigation of distribution shift in robot runtime assurance.**
 
-Status: research in progress. This repository contains a working research implementation, a recomputation of archived SafeVLA simulation statistics, mathematical assumptions, and experiment/communication artifacts. It does **not** establish a novel algorithm, comprehensive pretrained-VLA benchmark gains, or physical robot safety.
+Status: the custom-BC recovery study is complete; its learned selector did not beat geometry. This repository contains a working simulation prototype, a negative recovery experiment, and an audit of archived SafeVLA results. It does **not** establish a novel algorithm, comprehensive pretrained-VLA benchmark gains, or physical robot safety.
+
+## Latest result: learned recovery did not improve the baseline
+
+On 192 planned recovery cases from eight held-out layout seeds, the predictive selector and geometry each achieved **144 safe completions (75%)**, six unsafe cases, and **329.91 mean total control steps**. The direct selector also matched geometry. Even the outcome-aware branch oracle achieved only 144 safe completions: these available options provide no measured safe-completion headroom on this test set. The oracle was faster; the learned selectors did not capture that benefit.
+
+This is one pick-and-place task family with a custom behavior-cloning policy, not a generalist VLA result. The 192 cases share prefixes, anchors and delays; they are not 192 independent robot trials. Read the [completed results and denominators](docs/recovery_results.md) and [candid research assessment](docs/research_assessment.md).
+
+[Results and all eight fresh execution videos](results/recovery_tetra_v1/) · [Obstacle execution video](results/recovery_tetra_v1/live/910000_obstacle_predictive_delay8.mp4) · [Failed human-condition video](results/recovery_tetra_v1/live/910000_human_predictive_delay8.mp4) · [Protocol](docs/recovery_study.md)
+
+The video selector chose geometry in all four demonstration conditions. Both methods complete nominal, obstacle and sensor-corruption cases and fail the human-condition task. These demonstrations verify functioning simulation execution; they do not show a learned advantage. Download the repository and open `results/recovery_tetra_v1/report.html` for the interactive evidence viewer; GitHub displays the HTML source.
 
 ## Verified evidence
 
@@ -19,7 +29,7 @@ Start with the [delivery guide](docs/DELIVERY.md) for the completed artifacts, n
 
 **Direct task check:** six fresh live-recorded simulator executions confirm that the base policy completes a clear-scene pick-and-place and geometric replanning completes the checked wall-obstacle task. ShiftGuard stops and aborts both checked cases. [Outcomes, videos and independent grasp/lift/release checks](docs/task_verification.md). These one-seed checks are separate from the earlier diagnostic and do not establish general performance.
 
-**Recovery build in progress:** [safe recovery and return to autonomy](docs/recovery_study.md) now has an implemented option-value ensemble, compact protected-state predictor, strict task verifier, exact simulator branching, model freeze and asynchronous live executor. Development collection is running; the learned method has no final performance result yet. The [local evidence viewer](results/recovery_v1/report.html) shows saved progress and will include the held-out comparison and fresh videos as the pipeline finishes. The [research direction and close prior work](docs/next_project.md) explain the wider programme and its unresolved novelty.
+**Recovery study completed:** the [new implementation](docs/recovery_study.md) includes an option-value ensemble, compact predictor, strict task verifier, exact simulator branching, model freeze and asynchronous live executor. The separate Linux CPU study completed development, untouched test collection and eight fresh videos. Its [negative result](docs/recovery_results.md) supersedes the incomplete Windows development run; outcomes are not pooled. The [research direction](docs/next_project.md) remains a proposal for a larger, unvalidated programme.
 
 ## Method and scope
 
@@ -64,7 +74,7 @@ Windows commands, exact environment records, Docker and HPC scope are in [reprod
 
 [60-second recorded-state comparison](outputs/ShiftGuard_Diagnostic.mp4) · [Current research decision](docs/research_decision.md) · [External retrieval status](docs/remote_reproduction_status.md)
 
-The website deployment is verified; browser rendering QA was unavailable in this session. Deck slides and manuscript pages were rendered and inspected. The manuscript is a research draft, not submission-ready or an accepted paper.
+The website deployment is verified; browser rendering QA was unavailable in this session. Deck slides and manuscript pages were rendered and inspected. These manuscript, deck and website artifacts predate the completed recovery study and do not report its results. The manuscript is a research draft, not submission-ready or an accepted paper. Use the current results document for research claims.
 
 ## Integrity and attribution
 

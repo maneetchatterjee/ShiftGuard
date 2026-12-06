@@ -1,0 +1,41 @@
+{
+  "environment": {
+    "python": "3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]",
+    "platform": "Linux-5.15.0-198-generic-x86_64-with-glibc2.35",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "torch": "2.8.0+cpu",
+    "mujoco": "3.3.5",
+    "opencv": "4.12.0",
+    "cuda_available": false,
+    "rendering": "OSMesa, LP_NUM_THREADS=1",
+    "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+    "source_bundle_sha256": "c4d188309671f7cbeaa7db6785826b75a43de03d1899b76e91e7db480f58a97b"
+  },
+  "execution": "CPU only; eight spawn workers; OSMesa software rendering",
+  "runtime_tests": {
+    "tests": "36",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0",
+    "time": "18.128"
+  },
+  "runtime_tests_scope": "36 runtime tests; two archived-count tests excluded from the transferred runtime bundle. Full Windows repository passed 38 tests.",
+  "integrity_checks": {
+    "frozen_development_data": true,
+    "frozen_collection_source": true,
+    "frozen_model_source": true,
+    "frozen_config": true,
+    "returned_selector_checkpoint": true,
+    "raw_test_rows_and_summary": true,
+    "all_eight_videos_redecoded_locally": true
+  },
+  "public_exclusions": [
+    "Model weights",
+    "Credentials",
+    "Private deployment location and logs",
+    "Virtual environments"
+  ],
+  "presentation_note": "Report generator links now use this run validation record instead of unrelated Windows logs; frozen collection, training, inference and evaluation source is unchanged.",
+  "publication_note": "Host name, process ID and private editable-install location omitted from environment/status metadata. Frozen raw research data and result hashes unchanged."
+}

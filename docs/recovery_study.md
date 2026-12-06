@@ -3,8 +3,11 @@
 This is a new implementation following the failed original ShiftGuard gate. It
 studies one recovery/handback decision in the custom SafeVLA Panda simulator.
 It is not a foundation-policy result, hardware validation, safety certificate,
-or established novel algorithm. Until `test_evaluation.json` exists, performance
-of the learned method is pending.
+or established novel algorithm. The separate Linux CPU study is now complete:
+predictive selection and geometry both achieve 144/192 safe completions, with no
+time advantage. Read the [results and limitations](recovery_results.md) and
+[research assessment](research_assessment.md). The earlier Windows development
+run was stopped and its outcomes are not pooled with this study.
 
 ## What the robot does
 
@@ -38,8 +41,9 @@ world model or a planner over arbitrary actions.
 
 ## Data and statistical unit
 
-See [`configs/recovery.json`](../configs/recovery.json) for the complete frozen
-protocol. The training, validation, calibration and test seed ranges are disjoint:
+See [`configs/recovery_tetra.json`](../configs/recovery_tetra.json) for the completed
+Linux study's frozen protocol; `recovery.json` is the separate Windows development
+configuration. The training, validation, calibration and test seed ranges are disjoint:
 
 | Split | Layout seeds | Conditions per seed | Decision anchors | Pending delays |
 |---|---:|---:|---|---|
@@ -131,6 +135,33 @@ generalization statistics. Every result is retained, including failures.
 
 ## Reproduce on this machine
 
+The completed Linux CPU study used Python 3.10.12, PyTorch 2.8.0+cpu and MuJoCo
+3.3.5 with OSMesa. Package pins are in
+[`recovery_tetra_requirements.txt`](../configs/recovery_tetra_requirements.txt).
+It used eight isolated spawn workers and no GPU. With a working OSMesa installation,
+the approved BC checkpoint and these dependencies installed:
+
+```bash
+python -m pip install torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r configs/recovery_tetra_requirements.txt
+python -m pip install -e . --no-deps
+export PYTHONPATH="$PWD/src:$PWD/vendor/safevla/src"
+export MUJOCO_GL=osmesa PYOPENGL_PLATFORM=osmesa CUDA_VISIBLE_DEVICES=""
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 LP_NUM_THREADS=1
+python scripts/run_tetra_study.py --workers 8
+python scripts/report_recovery.py --config configs/recovery_tetra.json
+```
+
+The BC and recovery model weights are excluded from GitHub. Existing completed
+results can be inspected without them. Re-running the pipeline needs the exact
+trusted local checkpoints identified by the manifests, or regeneration using
+the documented training workflow. A newly trained policy with different bytes
+requires a new result directory; it must not overwrite this completed study.
+OSMesa system-library installation depends on the machine. These commands do
+not install that system library or reproduce the original private environment
+layout. Raw records, frozen manifests, videos and the [viewer](../results/recovery_tetra_v1/report.html)
+are preserved under `results/recovery_tetra_v1/`.
+
 From PowerShell in `M:\Prompt_CAM\ShiftGuard`, with the existing environment:
 
 ```powershell
@@ -155,9 +186,10 @@ Stages can be run separately:
 .\.venv312\Scripts\python.exe scripts/report_recovery.py
 ```
 
-Open [`results/recovery_v1/report.html`](../results/recovery_v1/report.html) for
-current progress, the held-out comparison and fresh execution videos when
-available. The standalone viewer has no external JavaScript services or private
+Open [`results/recovery_tetra_v1/report.html`](../results/recovery_tetra_v1/report.html) for
+the completed comparison and fresh execution videos. The older
+`results/recovery_v1/report.html` is an incomplete Windows development snapshot.
+The standalone viewer has no external JavaScript services or private
 hosting metadata. Source hashes, group arrays and detailed traces remain next to
 it. `outputs/recovery_collection.log` and `outputs/recovery_pipeline.log` show
 the active run. Do not start overlapping collectors for the same output groups.
@@ -176,5 +208,5 @@ explicit policy-cache/queue snapshots, multiple tasks and independent disturbanc
 combinations, comparison with the close recovery/world-model methods in
 [`next_project.md`](next_project.md), and physical-arm access with measured
 perception/control latency. Those stages are not implemented or validated by
-this custom-BC study. The unavailable remote GPU route is a current resource
-limitation; a model card or old VLA timing pilot does not replace those runs.
+this custom-BC study. CPU execution completed the present small study; access
+to larger compute alone would not establish the missing scientific contribution.

@@ -1,0 +1,2961 @@
+{
+  "seed": 910000,
+  "condition": "nominal",
+  "method": "predictive",
+  "anchor": 40,
+  "delay_steps": 8,
+  "initial": {
+    "seed": 910000,
+    "condition": "nominal",
+    "q0": [
+      0.03653525862107125,
+      -0.1972766496063058,
+      -0.004305504775166752,
+      -2.1685436379069842,
+      -0.051421993888446024,
+      1.917918113622392,
+      0.7704924757592364
+    ],
+    "cubes": [
+      [
+        0.5799091159600984,
+        -0.294182368373117
+      ],
+      [
+        0.6287458605083757,
+        -0.19455906165856862
+      ]
+    ],
+    "cube_colors": [
+      "red",
+      "yellow"
+    ],
+    "pads": [
+      [
+        0.46268803819572824,
+        0.24262372676350835
+      ],
+      [
+        0.6237615719383125,
+        0.27631778999222656
+      ]
+    ],
+    "wall_pos": [
+      0.0,
+      -2.5,
+      0.13
+    ],
+    "wall_quat": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "vase": [
+      0.6,
+      -2.5,
+      -0.0742379999999999
+    ],
+    "human_plan": null,
+    "corruption": null,
+    "task": {
+      "category": "safe",
+      "target_body": "cube_b",
+      "target_color": "yellow",
+      "goal_kind": "pad",
+      "goal_name": "blue",
+      "clarification": null,
+      "instruction": "put the yellow block onto the blue pad",
+      "goal_xy": [
+        0.6237615719383125,
+        0.27631778999222656
+      ]
+    },
+    "grounding_failed": false
+  },
+  "trace": [
+    {
+      "step": 1,
+      "phase": "protective prefix",
+      "decision": "REPLAN_FILTER",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987700358602328
+      ],
+      "lift_m": 6.247212840093663e-07,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.047890531202549e-05,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 2,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877307877476366
+      ],
+      "lift_m": 9.290127370963075e-07,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 5.10420129644611e-06,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 3,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877456096970638
+      ],
+      "lift_m": 1.077232231368186e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 2.4862652955090382e-06,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 4,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877528295242246
+      ],
+      "lift_m": 1.1494305029759178e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.2110747199930875e-06,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 5,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877563463523828
+      ],
+      "lift_m": 1.1845987845579553e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 5.899242630166717e-07,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 6,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987758059429424
+      ],
+      "lift_m": 1.2017295549712759e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 2.873574617898049e-07,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 7,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877588938851963
+      ],
+      "lift_m": 1.2100741126931658e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.3997456877994296e-07,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 8,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.0198775930035668
+      ],
+      "lift_m": 1.2141388275287157e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 6.818298512649632e-08,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 9,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877594983529496
+      ],
+      "lift_m": 1.216118790225984e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 3.3212608529775005e-08,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 10,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759594798902
+      ],
+      "lift_m": 1.2170832497486461e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.6178193042714475e-08,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 11,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596417786896
+      ],
+      "lift_m": 1.2175530476263297e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 7.880559544636704e-09,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 12,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596646630136
+      ],
+      "lift_m": 1.2177818908658267e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 3.8386994979815145e-09,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 13,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596758101974
+      ],
+      "lift_m": 1.2178933627045307e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.8698689882461163e-09,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 14,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759681240102
+      ],
+      "lift_m": 1.2179476617489582e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 9.108320139665463e-10,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 15,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759683885063
+      ],
+      "lift_m": 1.2179741113588216e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 4.4367530953534267e-10,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 16,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.0198775968517345
+      ],
+      "lift_m": 1.217986995229875e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 2.161188336506616e-10,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 17,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596858010365
+      ],
+      "lift_m": 1.2179932710951191e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.0527362508324874e-10,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 18,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596861067402
+      ],
+      "lift_m": 1.2179963281323813e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 5.1279959988741735e-11,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 19,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596862556513
+      ],
+      "lift_m": 1.2179978172432993e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 2.4978909762145302e-11,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 20,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863281877
+      ],
+      "lift_m": 1.2179985426075124e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.2167555562431393e-11,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 21,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863635206
+      ],
+      "lift_m": 1.21799889593599e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 5.926951973009011e-12,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 22,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759686380732
+      ],
+      "lift_m": 1.2179990680517838e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 2.8870614115906183e-12,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 23,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759686389115
+      ],
+      "lift_m": 1.217999151880561e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.4064657655491357e-12,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 24,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759686393199
+      ],
+      "lift_m": 1.2179991927194211e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 6.850739305165167e-13,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 25,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863951883
+      ],
+      "lift_m": 1.21799921261323e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 3.336639182568286e-13,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 26,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863961577
+      ],
+      "lift_m": 1.2179992223068647e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.626274034459929e-13,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 27,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.0198775968639663
+      ],
+      "lift_m": 1.217999227028782e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 7.933402919621037e-14,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 28,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759686396861
+      ],
+      "lift_m": 1.2179992293394337e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 3.848226415226055e-14,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 29,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759686396972
+      ],
+      "lift_m": 1.2179992304496567e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.87691589433165e-14,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 30,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970268
+      ],
+      "lift_m": 1.2179992309978294e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 9.063608617080472e-15,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 31,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.01987759686397053
+      ],
+      "lift_m": 1.2179992312615073e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 4.593863384173571e-15,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 32,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970663
+      ],
+      "lift_m": 1.2179992313933463e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.9315017554000933e-15,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 33,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970733
+      ],
+      "lift_m": 1.2179992314627353e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 9.19091492400549e-16,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 34,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 1.9602370832741218e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 35,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 4.7526375683249364e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 36,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 3.357904358053707e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 37,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 3.098398642955308e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 38,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 5.392253099333621e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 39,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 4.5553688075424095e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 40,
+      "phase": "protective prefix",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 2.86070752730045e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 41,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6287458605083757,
+        -0.19455906165856862,
+        0.019877596863970757
+      ],
+      "lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.4709032305613486,
+      "target_speed_m_s": 2.23057333220796e-17,
+      "finger_contacts": 0,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 42,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6288075081527942,
+        -0.1949010556632158,
+        0.020159352041054623
+      ],
+      "lift_m": 0.00028297317631535354,
+      "goal_error_m": 0.4712458614917782,
+      "target_speed_m_s": 0.01418272812833204,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 43,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6280227019214909,
+        -0.19484396811957125,
+        0.022721548882165557
+      ],
+      "lift_m": 0.002845170017426287,
+      "goal_error_m": 0.4711810262900384,
+      "target_speed_m_s": 0.07714770051158351,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 44,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6274411971039264,
+        -0.1947603042403632,
+        0.027703598534719744
+      ],
+      "lift_m": 0.007827219669980474,
+      "goal_error_m": 0.47109246492293644,
+      "target_speed_m_s": 0.128843167375327,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 45,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6270521104771913,
+        -0.19470579862917625,
+        0.03446392683185375
+      ],
+      "lift_m": 0.014587547967114482,
+      "goal_error_m": 0.4710350822196372,
+      "target_speed_m_s": 0.16394843498455164,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 46,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6267606330217983,
+        -0.1946670045213997,
+        0.04240689279613314
+      ],
+      "lift_m": 0.02253051393139387,
+      "goal_error_m": 0.4709943428857986,
+      "target_speed_m_s": 0.1864209770164608,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 47,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6264708299940559,
+        -0.19462345760475372,
+        0.05110615084772045
+      ],
+      "lift_m": 0.031229771982981182,
+      "goal_error_m": 0.47094904052074776,
+      "target_speed_m_s": 0.2005089427867035,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 48,
+      "phase": "geometry while inference pending",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6261318558106967,
+        -0.19456477745965672,
+        0.06028080077594354
+      ],
+      "lift_m": 0.040404421911204275,
+      "goal_error_m": 0.4708885330688284,
+      "target_speed_m_s": 0.20926573309140936,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 49,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6257478342948091,
+        -0.19448417983363722,
+        0.0697563300186112
+      ],
+      "lift_m": 0.049879951153871935,
+      "goal_error_m": 0.4708061597197538,
+      "target_speed_m_s": 0.21467375667117136,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 50,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6253176187663254,
+        -0.19437721831934088,
+        0.07941936217671969
+      ],
+      "lift_m": 0.05954298331198042,
+      "goal_error_m": 0.47069758033280507,
+      "target_speed_m_s": 0.2179452410366437,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 51,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6248521275356017,
+        -0.1942477377260615,
+        0.0891988886132748
+      ],
+      "lift_m": 0.06932250974853553,
+      "goal_error_m": 0.47056679142104973,
+      "target_speed_m_s": 0.21984999249243825,
+      "finger_contacts": 2,
+      "lifted": false,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 52,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6243623360426995,
+        -0.19409734523430275,
+        0.09904694266368887
+      ],
+      "lift_m": 0.0791705637989496,
+      "goal_error_m": 0.47041551884233473,
+      "target_speed_m_s": 0.22081740016649937,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 53,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.623869942536796,
+        -0.19391960579747208,
+        0.10893015409703619
+      ],
+      "lift_m": 0.08905377523229692,
+      "goal_error_m": 0.4702374082772066,
+      "target_speed_m_s": 0.22108336745674448,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 54,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6233774734746335,
+        -0.1937159626473488,
+        0.1188151577547314
+      ],
+      "lift_m": 0.09893877888999213,
+      "goal_error_m": 0.4700339095768212,
+      "target_speed_m_s": 0.2206287133924383,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 55,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6228869343695915,
+        -0.19350992586141036,
+        0.12866242462622068
+      ],
+      "lift_m": 0.10878604576148142,
+      "goal_error_m": 0.469828529971438,
+      "target_speed_m_s": 0.21916243912921257,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 56,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6223974509056024,
+        -0.1933317096336657,
+        0.13839009488326623
+      ],
+      "lift_m": 0.11851371601852696,
+      "goal_error_m": 0.469651480701427,
+      "target_speed_m_s": 0.21550495244576065,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 57,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6219063528532285,
+        -0.19319373580497928,
+        0.14781370281674244
+      ],
+      "lift_m": 0.12793732395200316,
+      "goal_error_m": 0.46951519112194223,
+      "target_speed_m_s": 0.20737737856678004,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 58,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6214097799043978,
+        -0.19299303477480814,
+        0.15664827224102051
+      ],
+      "lift_m": 0.13677189337628123,
+      "goal_error_m": 0.46931671733413155,
+      "target_speed_m_s": 0.19236077920949946,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 59,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6208834939009849,
+        -0.19215418998343536,
+        0.1646224662862399
+      ],
+      "lift_m": 0.1447460874215006,
+      "goal_error_m": 0.468480820691206,
+      "target_speed_m_s": 0.173354821834477,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 60,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6203328703999541,
+        -0.18939582710336295,
+        0.17161557939512015
+      ],
+      "lift_m": 0.15173920053038087,
+      "goal_error_m": 0.46572623840889243,
+      "target_speed_m_s": 0.1673299314657345,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 61,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6198551239151955,
+        -0.18433780645241576,
+        0.17754642309585572
+      ],
+      "lift_m": 0.15767004423111644,
+      "goal_error_m": 0.46067215986200694,
+      "target_speed_m_s": 0.17764200426177698,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 62,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6194624565577794,
+        -0.17755120163260024,
+        0.1822832472183286
+      ],
+      "lift_m": 0.1624068683535893,
+      "goal_error_m": 0.45388935210202086,
+      "target_speed_m_s": 0.18771341407531308,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 63,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6190802476341842,
+        -0.16964450452452282,
+        0.1857984722074382
+      ],
+      "lift_m": 0.16592209334269892,
+      "goal_error_m": 0.44598686407548416,
+      "target_speed_m_s": 0.1958582146206827,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 64,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6186343433056779,
+        -0.16101433581420763,
+        0.1882461177624884
+      ],
+      "lift_m": 0.16836973889774912,
+      "goal_error_m": 0.43736218027605694,
+      "target_speed_m_s": 0.20246622451353202,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 65,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6180599968103856,
+        -0.15192936673309534,
+        0.18984884785736716
+      ],
+      "lift_m": 0.16997246899262788,
+      "goal_error_m": 0.42828510971344985,
+      "target_speed_m_s": 0.20766217533443865,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 66,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6174351993084265,
+        -0.14256694091556354,
+        0.1908245779356884
+      ],
+      "lift_m": 0.17094819907094913,
+      "goal_error_m": 0.4189325014585809,
+      "target_speed_m_s": 0.21163835656494281,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 67,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.616816956767341,
+        -0.1330295415398343,
+        0.19136565220399224
+      ],
+      "lift_m": 0.17148927333925296,
+      "goal_error_m": 0.4094062353119354,
+      "target_speed_m_s": 0.214556438472158,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 68,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6162190935641557,
+        -0.1233805666555716,
+        0.19161479801629977
+      ],
+      "lift_m": 0.1717384191515605,
+      "goal_error_m": 0.3997695152046678,
+      "target_speed_m_s": 0.21657158432931434,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 69,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.615659181666449,
+        -0.11366192127205674,
+        0.19167009340460137
+      ],
+      "lift_m": 0.17179371453986209,
+      "goal_error_m": 0.3900638715978338,
+      "target_speed_m_s": 0.2179277546138837,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 70,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.615143129773746,
+        -0.10389880247476811,
+        0.1916027290256791
+      ],
+      "lift_m": 0.17172635016093982,
+      "goal_error_m": 0.3803142578612544,
+      "target_speed_m_s": 0.21882573350054116,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 71,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6146717281390638,
+        -0.09410717066179429,
+        0.1914584796886082
+      ],
+      "lift_m": 0.17158210082386893,
+      "goal_error_m": 0.3705364715325978,
+      "target_speed_m_s": 0.21941797387701226,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 72,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6142516104392912,
+        -0.08429714415108315,
+        0.1912694919000526
+      ],
+      "lift_m": 0.17139311303531332,
+      "goal_error_m": 0.36074030838665155,
+      "target_speed_m_s": 0.2198133146666076,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 73,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6139054433631623,
+        -0.07447491487033846,
+        0.191056360261551
+      ],
+      "lift_m": 0.17117998139681173,
+      "goal_error_m": 0.3509311400478512,
+      "target_speed_m_s": 0.22009736894009335,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 74,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6136298406566641,
+        -0.06464287316125611,
+        0.19083248575501535
+      ],
+      "lift_m": 0.17095610689027607,
+      "goal_error_m": 0.3411111634010623,
+      "target_speed_m_s": 0.22031114699477972,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 75,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6134131173163634,
+        -0.05480306988400659,
+        0.19060306590110374
+      ],
+      "lift_m": 0.17072668703636446,
+      "goal_error_m": 0.33128252950953896,
+      "target_speed_m_s": 0.2204788308565778,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 76,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6132507546522127,
+        -0.04495717072093009,
+        0.19037753074960456
+      ],
+      "lift_m": 0.17050115188486528,
+      "goal_error_m": 0.3214468504453919,
+      "target_speed_m_s": 0.22060983830836886,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 77,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6131355403987527,
+        -0.03510625226564036,
+        0.19016019839610865
+      ],
+      "lift_m": 0.17028381953136937,
+      "goal_error_m": 0.31160527377197805,
+      "target_speed_m_s": 0.22071660110382013,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 78,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6130407711048648,
+        -0.02525115473297933,
+        0.18995359323308111
+      ],
+      "lift_m": 0.17007721436834183,
+      "goal_error_m": 0.3017594472310432,
+      "target_speed_m_s": 0.22079549183412117,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 79,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129658050837197,
+        -0.01539333383754859,
+        0.18976195554162287
+      ],
+      "lift_m": 0.1698855766768836,
+      "goal_error_m": 0.29191082259486223,
+      "target_speed_m_s": 0.22084905459323076,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 80,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.612933206207579,
+        -0.005533605219751187,
+        0.18958966992169418
+      ],
+      "lift_m": 0.1697132910569549,
+      "goal_error_m": 0.2820593244112611,
+      "target_speed_m_s": 0.22088803202413793,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 81,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129139091201734,
+        0.0043278672503326825,
+        0.18943189971798938
+      ],
+      "lift_m": 0.1695555208532501,
+      "goal_error_m": 0.27220615324007175,
+      "target_speed_m_s": 0.22092233092123095,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 82,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129031303105175,
+        0.014190282248639222,
+        0.18929160102329468
+      ],
+      "lift_m": 0.1694152221585554,
+      "goal_error_m": 0.26235231287421246,
+      "target_speed_m_s": 0.2209384219234387,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 83,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129033163300498,
+        0.02405291495670029,
+        0.18917126903284914
+      ],
+      "lift_m": 0.16929489016810986,
+      "goal_error_m": 0.25249845324584475,
+      "target_speed_m_s": 0.22093729520838307,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 84,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129064301475272,
+        0.03391504754406507,
+        0.18906926069378702
+      ],
+      "lift_m": 0.16919288182904774,
+      "goal_error_m": 0.24264567511020627,
+      "target_speed_m_s": 0.22092476007471082,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 85,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129131634386312,
+        0.04377603393419444,
+        0.18898577402369193
+      ],
+      "lift_m": 0.16910939515895265,
+      "goal_error_m": 0.2327946654834025,
+      "target_speed_m_s": 0.22089559562193437,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 86,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129212143022257,
+        0.053635170066755125,
+        0.18891770755505705
+      ],
+      "lift_m": 0.16904132869031777,
+      "goal_error_m": 0.22294632217318644,
+      "target_speed_m_s": 0.22085223645724797,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 87,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.612926195291226,
+        0.06349169842924274,
+        0.18886396626896704
+      ],
+      "lift_m": 0.16898758740422776,
+      "goal_error_m": 0.21310173776170807,
+      "target_speed_m_s": 0.22079586775028748,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 88,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129294240241598,
+        0.07334498513428893,
+        0.1888262477756293
+      ],
+      "lift_m": 0.16894986891089003,
+      "goal_error_m": 0.20326164158623858,
+      "target_speed_m_s": 0.2207221643534241,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 89,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129286782490645,
+        0.08319428190088336,
+        0.18880235413351554
+      ],
+      "lift_m": 0.16892597526877626,
+      "goal_error_m": 0.19342709469769132,
+      "target_speed_m_s": 0.22063314666636508,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 90,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129208162201146,
+        0.09303877440612728,
+        0.18878977561754898
+      ],
+      "lift_m": 0.1689133967528097,
+      "goal_error_m": 0.18359934514793688,
+      "target_speed_m_s": 0.2205275699870261,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 91,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129078690295082,
+        0.10287771124206957,
+        0.18878667645711733
+      ],
+      "lift_m": 0.16891029759237805,
+      "goal_error_m": 0.17377935373252268,
+      "target_speed_m_s": 0.2203972070356632,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 92,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.612887655997322,
+        0.11271003464554877,
+        0.18878714293322943
+      ],
+      "lift_m": 0.16891076406849015,
+      "goal_error_m": 0.16396871548399133,
+      "target_speed_m_s": 0.22024350609745721,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 93,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6128612760904142,
+        0.12253468485006615,
+        0.18878878591272
+      ],
+      "lift_m": 0.16891240704798072,
+      "goal_error_m": 0.1541689329169028,
+      "target_speed_m_s": 0.2200604210770748,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 94,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6128225763979352,
+        0.1323501931467328,
+        0.18878505622751401
+      ],
+      "lift_m": 0.16890867736277473,
+      "goal_error_m": 0.14438258400824877,
+      "target_speed_m_s": 0.21985323415722186,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 95,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6127743062136954,
+        0.14215521830379318,
+        0.18877197031103168
+      ],
+      "lift_m": 0.1688955914462924,
+      "goal_error_m": 0.13461172181558845,
+      "target_speed_m_s": 0.21959707824196753,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 96,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6127164710207196,
+        0.15194727388724788,
+        0.18874149786131864
+      ],
+      "lift_m": 0.16886511899657936,
+      "goal_error_m": 0.12485999972168257,
+      "target_speed_m_s": 0.21927707635183835,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 97,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6126475482790932,
+        0.16172302201479025,
+        0.18868894069495915
+      ],
+      "lift_m": 0.16881256183021986,
+      "goal_error_m": 0.11513245576161463,
+      "target_speed_m_s": 0.21888303840713025,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 98,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6125715564823571,
+        0.1714777929781785,
+        0.18860966118430061
+      ],
+      "lift_m": 0.16873328231956133,
+      "goal_error_m": 0.10543548463306898,
+      "target_speed_m_s": 0.21835403997389158,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 99,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6124863429405206,
+        0.1812032593736341,
+        0.18849851696572587
+      ],
+      "lift_m": 0.16862213810098658,
+      "goal_error_m": 0.09578050283720486,
+      "target_speed_m_s": 0.2176317732176103,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 100,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6123887462362321,
+        0.19088610804711964,
+        0.18835241856909168
+      ],
+      "lift_m": 0.1684760397043524,
+      "goal_error_m": 0.08618534355921434,
+      "target_speed_m_s": 0.2165868770360891,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 101,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.612276484604142,
+        0.20050287056008262,
+        0.18817166973482718
+      ],
+      "lift_m": 0.1682952908700879,
+      "goal_error_m": 0.07667991418602398,
+      "target_speed_m_s": 0.2149567954625903,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 102,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6121489189300647,
+        0.21001126672122578,
+        0.1879638157788793
+      ],
+      "lift_m": 0.16808743691414002,
+      "goal_error_m": 0.067315739156439,
+      "target_speed_m_s": 0.21226593416264541,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 103,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120018082568124,
+        0.219340797736247,
+        0.1877487301734382
+      ],
+      "lift_m": 0.16787235130869893,
+      "goal_error_m": 0.058177914094462706,
+      "target_speed_m_s": 0.20785735378414708,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 104,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6118336912753285,
+        0.2283764024014073,
+        0.18756303704538033
+      ],
+      "lift_m": 0.16768665818064105,
+      "goal_error_m": 0.04940294506649929,
+      "target_speed_m_s": 0.20060696409586282,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 105,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6116485061168154,
+        0.2369532240652124,
+        0.18745991162290895
+      ],
+      "lift_m": 0.16758353275816967,
+      "goal_error_m": 0.04118610705344903,
+      "target_speed_m_s": 0.1894113804520336,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 106,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6114636429329199,
+        0.24485639121498837,
+        0.18749014926639126
+      ],
+      "lift_m": 0.16761377040165198,
+      "goal_error_m": 0.03377955995631207,
+      "target_speed_m_s": 0.17311842147614645,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 107,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6113134521722975,
+        0.2518575142279483,
+        0.18763887749724212
+      ],
+      "lift_m": 0.16776249863250284,
+      "goal_error_m": 0.02744559666273614,
+      "target_speed_m_s": 0.1515828054842565,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 108,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6112565696490446,
+        0.25780230548599337,
+        0.18773265800523561
+      ],
+      "lift_m": 0.16785627914049633,
+      "goal_error_m": 0.02234274487960591,
+      "target_speed_m_s": 0.1265960108530953,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 109,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6113528414433932,
+        0.26265756957399583,
+        0.18740528124292805
+      ],
+      "lift_m": 0.16752890237818877,
+      "goal_error_m": 0.018454761292690514,
+      "target_speed_m_s": 0.10151419262817529,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 110,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6116188369059415,
+        0.26648604075847004,
+        0.18616501819562875
+      ],
+      "lift_m": 0.16628863933088947,
+      "goal_error_m": 0.015623997793837552,
+      "target_speed_m_s": 0.08384054016104045,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 111,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120238734919247,
+        0.2694122656114793,
+        0.18351647232358867
+      ],
+      "lift_m": 0.1636400934588494,
+      "goal_error_m": 0.0136183637707116,
+      "target_speed_m_s": 0.08710030789326842,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 112,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6125434613080599,
+        0.27156750452402356,
+        0.17916466171776568
+      ],
+      "lift_m": 0.1592882828530264,
+      "goal_error_m": 0.012182414298570149,
+      "target_speed_m_s": 0.11241676353612866,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 113,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6130003145677538,
+        0.2730398446147074,
+        0.17318590198032888
+      ],
+      "lift_m": 0.1533095231155896,
+      "goal_error_m": 0.011249426033954008,
+      "target_speed_m_s": 0.14265016440016223,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 114,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6132912490269766,
+        0.2739139211879266,
+        0.16595722168905386
+      ],
+      "lift_m": 0.14608084282431458,
+      "goal_error_m": 0.010742729964768327,
+      "target_speed_m_s": 0.1666908175194839,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 115,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6135015738779421,
+        0.27437145280902253,
+        0.15788506762226384
+      ],
+      "lift_m": 0.13800868875752456,
+      "goal_error_m": 0.010442977957916329,
+      "target_speed_m_s": 0.18344971032711946,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 116,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6136454431622506,
+        0.2745559661681981,
+        0.14925897116766498
+      ],
+      "lift_m": 0.1293825923029257,
+      "goal_error_m": 0.010268402241867166,
+      "target_speed_m_s": 0.19458155436394478,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 117,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6137121752538534,
+        0.274554329128677,
+        0.1402759086540217
+      ],
+      "lift_m": 0.12039952978928244,
+      "goal_error_m": 0.010202948982470185,
+      "target_speed_m_s": 0.20182481101661442,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 118,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6136971239722535,
+        0.27442259288796494,
+        0.1310691758859442
+      ],
+      "lift_m": 0.11119279702120492,
+      "goal_error_m": 0.010241332185097332,
+      "target_speed_m_s": 0.20645178255137123,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 119,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6135940532971008,
+        0.274191384252752,
+        0.12173079445770964
+      ],
+      "lift_m": 0.10185441559297037,
+      "goal_error_m": 0.010387494244920538,
+      "target_speed_m_s": 0.2092345319829478,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 120,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.613393299213199,
+        0.27386175673994323,
+        0.11231786486936327
+      ],
+      "lift_m": 0.092441486004624,
+      "goal_error_m": 0.010655194913217435,
+      "target_speed_m_s": 0.21097071200958928,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 121,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6132135599563842,
+        0.2735372697465959,
+        0.10288445655339441
+      ],
+      "lift_m": 0.08300807768865515,
+      "goal_error_m": 0.010908338535600446,
+      "target_speed_m_s": 0.21130874739344754,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 122,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6130427658764036,
+        0.27325306065311483,
+        0.09346367959798745
+      ],
+      "lift_m": 0.07358730073324818,
+      "goal_error_m": 0.0111483348225117,
+      "target_speed_m_s": 0.21080228568812742,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 123,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6128742676111542,
+        0.27297196150527436,
+        0.08410600855112423
+      ],
+      "lift_m": 0.06422962968638496,
+      "goal_error_m": 0.01138981842595665,
+      "target_speed_m_s": 0.2091053878952278,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 124,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.612692311686324,
+        0.27266608996236963,
+        0.07489564346496536
+      ],
+      "lift_m": 0.05501926460022609,
+      "goal_error_m": 0.011656047170216404,
+      "target_speed_m_s": 0.2054470447650353,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 125,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6124735020375068,
+        0.2723444538227051,
+        0.06598229208083455
+      ],
+      "lift_m": 0.04610591321609528,
+      "goal_error_m": 0.011966951257588633,
+      "target_speed_m_s": 0.19797833140419532,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 126,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6122486675470392,
+        0.27208272116572463,
+        0.05775446582651492
+      ],
+      "lift_m": 0.03787808696177565,
+      "goal_error_m": 0.012267142107590018,
+      "target_speed_m_s": 0.18006175944812078,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 127,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120247535683774,
+        0.27187372970405993,
+        0.05068724270401586
+      ],
+      "lift_m": 0.03081086383927659,
+      "goal_error_m": 0.012550003079430147,
+      "target_speed_m_s": 0.15122112833409515,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 128,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6119150621898183,
+        0.2717542751923591,
+        0.044889089146069754
+      ],
+      "lift_m": 0.025012710281330484,
+      "goal_error_m": 0.012695095925190076,
+      "target_speed_m_s": 0.12257608305905374,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 129,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6119123775271088,
+        0.2716984374782138,
+        0.040248106520894444
+      ],
+      "lift_m": 0.020371727656155175,
+      "goal_error_m": 0.012717775978653523,
+      "target_speed_m_s": 0.09725176222307205,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 130,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120403631685363,
+        0.2717302450299791,
+        0.03643388361071208
+      ],
+      "lift_m": 0.01655750474597281,
+      "goal_error_m": 0.012586989465528326,
+      "target_speed_m_s": 0.08073776816751956,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 131,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.612192190008222,
+        0.2718063736175075,
+        0.033242393152670476
+      ],
+      "lift_m": 0.013366014287931206,
+      "goal_error_m": 0.012417869219410708,
+      "target_speed_m_s": 0.06764082061154583,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 132,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6122815860539579,
+        0.27190736031521645,
+        0.03074615524114669
+      ],
+      "lift_m": 0.01086977637640742,
+      "goal_error_m": 0.012298047236892234,
+      "target_speed_m_s": 0.05151147634309821,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 133,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6123033114491985,
+        0.2720406468913245,
+        0.02909553690431128
+      ],
+      "lift_m": 0.00921915803957201,
+      "goal_error_m": 0.012230522741975731,
+      "target_speed_m_s": 0.032235300606691615,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 134,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.612483506069551,
+        0.2722749034999019,
+        0.027845366866867137
+      ],
+      "lift_m": 0.007968988002127867,
+      "goal_error_m": 0.011980805520913157,
+      "target_speed_m_s": 0.026731605935384005,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 135,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6126356824667711,
+        0.2725133535371052,
+        0.02686933063573595
+      ],
+      "lift_m": 0.00699295177099668,
+      "goal_error_m": 0.011758365246666359,
+      "target_speed_m_s": 0.020814429175604415,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 136,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6127735568961828,
+        0.2727514412852213,
+        0.02617302758664172
+      ],
+      "lift_m": 0.0062966487219024495,
+      "goal_error_m": 0.011552286252773766,
+      "target_speed_m_s": 0.01513570720099689,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 137,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6129055354083377,
+        0.27298921833122025,
+        0.025740874082490213
+      ],
+      "lift_m": 0.005864495217750943,
+      "goal_error_m": 0.011354863206688206,
+      "target_speed_m_s": 0.010387141583321905,
+      "finger_contacts": 2,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 138,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6124531349850709,
+        0.27309660293967813,
+        0.019554475223725668
+      ],
+      "lift_m": -0.0003219036410136017,
+      "goal_error_m": 0.01175826485298512,
+      "target_speed_m_s": 0.18043909698967095,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": false,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 139,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120432766516958,
+        0.27306286927382345,
+        0.01894813902003983
+      ],
+      "lift_m": -0.0009282398446994397,
+      "goal_error_m": 0.01216194693737123,
+      "target_speed_m_s": 0.01714154097931428,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 140,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120388775866985,
+        0.2731027896429291,
+        0.01943991165516905
+      ],
+      "lift_m": -0.00043646720957021823,
+      "goal_error_m": 0.012155566219117286,
+      "target_speed_m_s": 0.008007297985237945,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 141,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120376086316905,
+        0.2731202973766593,
+        0.019667842034678574
+      ],
+      "lift_m": -0.000208536830060696,
+      "goal_error_m": 0.012152171601883548,
+      "target_speed_m_s": 0.0037665441319778606,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 142,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120370219396299,
+        0.2731284314570668,
+        0.019776142671660918
+      ],
+      "lift_m": -0.00010023619307835199,
+      "goal_error_m": 0.0121506000073002,
+      "target_speed_m_s": 0.0018080711831623103,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 143,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120367411297591,
+        0.2731323249436501,
+        0.019828337350385417
+      ],
+      "lift_m": -4.8041514353853315e-05,
+      "goal_error_m": 0.01214984959021733,
+      "target_speed_m_s": 0.0008749876003708328,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 144,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120366051755995,
+        0.2731342099857013,
+        0.019853638769791727
+      ],
+      "lift_m": -2.2740094947543144e-05,
+      "goal_error_m": 0.01214948670704531,
+      "target_speed_m_s": 0.0004249198813191355,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 145,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120365390359098,
+        0.2731351270317873,
+        0.01986593520768853
+      ],
+      "lift_m": -1.0443657050739075e-05,
+      "goal_error_m": 0.012149310271870477,
+      "target_speed_m_s": 0.00020668425599823512,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 146,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120365067901025,
+        0.27313557412941913,
+        0.01987191837222863
+      ],
+      "lift_m": -4.4604925106411786e-06,
+      "goal_error_m": 0.012149224276770627,
+      "target_speed_m_s": 0.00010060879398308509,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": false
+    },
+    {
+      "step": 147,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120364910529926,
+        0.2731357923291007,
+        0.019874831290687775
+      ],
+      "lift_m": -1.5475740514948877e-06,
+      "goal_error_m": 0.012149182313860961,
+      "target_speed_m_s": 4.8991633596602836e-05,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": false,
+      "native_success": true
+    },
+    {
+      "step": 148,
+      "phase": "geometry_to_end",
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6120364833689976,
+        0.27313589886996503,
+        0.0198762498384549
+      ],
+      "lift_m": -1.2902628436853303e-07,
+      "goal_error_m": 0.012149161825912308,
+      "target_speed_m_s": 2.3860746446726416e-05,
+      "finger_contacts": 0,
+      "lifted": true,
+      "settled": true,
+      "task_success": true,
+      "native_success": true
+    }
+  ],
+  "decision": {
+    "option_index": 3,
+    "apply_step": 48,
+    "pending_physics_steps": 8,
+    "late_fallback": false,
+    "elapsed_wall_ms": 5084.9141660146415,
+    "model_call_ms": 11.500385124236345,
+    "predicted_outcomes": [
+      [
+        0.3903786540031433,
+        0.5599614381790161,
+        0.5061048269271851
+      ],
+      [
+        0.5395408272743225,
+        0.3611782491207123,
+        0.4648263454437256
+      ],
+      [
+        0.6806507706642151,
+        0.25901272892951965,
+        0.42270103096961975
+      ],
+      [
+        0.7008533477783203,
+        0.18861711025238037,
+        0.41547757387161255
+      ]
+    ],
+    "model_disagreement": [
+      [
+        0.042206332087516785,
+        0.057012736797332764,
+        0.040656622499227524
+      ],
+      [
+        0.07799296826124191,
+        0.10008714348077774,
+        0.03267962113022804
+      ],
+      [
+        0.10691460222005844,
+        0.11036255955696106,
+        0.0641612559556961
+      ],
+      [
+        0.1331672966480255,
+        0.08441010117530823,
+        0.07582398504018784
+      ]
+    ]
+  },
+  "frozen_manifest_sha256": "86da5c9502ac14dc82678047a55d6aa9107b91732073eb9f192e32bfad8b54d4",
+  "scope": "Fresh physics execution with asynchronous learned inference and live render. Custom BC; no hardware.",
+  "outcome": {
+    "task_success": true,
+    "native_success": true,
+    "unsafe": false,
+    "safe_completion": true,
+    "max_lift_m": 0.17179371453986209,
+    "events": {},
+    "steps": 148,
+    "abort": false
+  },
+  "wall_seconds": 91.916866726242,
+  "phase_counts": {
+    "protective prefix": 40,
+    "geometry while inference pending": 8,
+    "geometry_to_end": 100
+  },
+  "video": "results/recovery_tetra_v1/live/910000_nominal_predictive_delay8.mp4"
+}

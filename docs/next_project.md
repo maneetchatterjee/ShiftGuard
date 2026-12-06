@@ -1,6 +1,6 @@
 # ShiftGuard: safe recovery and return to autonomy
 
-Research redesign, 6 December 2026. This is the proposed next project, not a claim that the new method has been trained, validated, or shown to be novel. Preserve the failed original gate and its results as development evidence.
+Research redesign, 6 December 2026. The first custom-BC implementation and Linux CPU study are now complete. The learned selector did not improve on geometry: both achieved 144/192 safe completions with identical mean execution time. Even the option-aware oracle had no safe-completion gain. See [completed results](recovery_results.md) and [research assessment](research_assessment.md). The wider programme below remains a proposal, with no established novelty or external-policy/hardware validation. Preserve both negative studies as evidence.
 
 ## The research objective
 

@@ -33,8 +33,7 @@ def build_report(config_path=None):
     links = [('Viewer data','report_data.json'),('Collection hashes','collection_manifest.json'),
              ('Training and calibration','training.json'),('Frozen method','frozen_model.json'),
              ('All test cases','test_evaluation.json'),('Protocol and commands','../../docs/recovery_study.md'),
-             ('Collection log','../../outputs/recovery_collection.log'),
-             ('Pipeline log','../../outputs/recovery_pipeline.log')]
+             ('Run environment and checks','run_validation.json')]
     artifacts = [dict(label=label,href=href,available=(base/href).exists()) for label,href in links]
     pipeline_path = base/'pipeline_status.json'
     pipeline = json.loads(pipeline_path.read_text()) if pipeline_path.exists() else None

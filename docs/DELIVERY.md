@@ -2,9 +2,11 @@
 
 6 December 2026. The software/audit package and initial diagnostic are delivered. The entire publication-grade research programme is not complete, and the current gate failed its utility objective.
 
+The subsequent custom-BC recovery study is also complete. Its learned selectors match geometry at 144/192 safe completions with no execution-time benefit. [Current results](recovery_results.md), [all eight fresh execution videos and raw records](../results/recovery_tetra_v1/), and the [research assessment](research_assessment.md) supersede the earlier progress claims. The manuscript, deck, archived release ZIP and website listed below predate this study; use the current documents for claims.
+
 ## Verified outcome
 
-- Thirty tests pass, including real MuJoCo checks.
+- Thirty-eight Windows tests and thirty-six Linux runtime tests pass, including real MuJoCo checks. The Linux bundle excludes the two archived-count tests; these pass in the full Windows repository.
 - The archived audit recomputes 2,790 method executions over 630 matched settings.
 - The new custom run completes 24 training, 16 temperature-validation, 24 calibration and 84 held-out executions. On the twelve held-out settings, geometry records seven safe completions; ShiftGuard records zero and aborts every task. Static block calibration and pooled ACI also abort all twelve.
 - Predeclared state/history probes show mixed predictive association, without establishing a control improvement or a causal history effect. Read research_decision.md before using project claims.

@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "scope": "Custom-BC learned recovery/handback study. No foundation-policy, hardware or novel-algorithm claim.",
+  "result_dir": "results/recovery_tetra_v1",
+  "checkpoint_dir": "checkpoints/recovery_tetra_v1",
+  "policy_checkpoint": "checkpoints/diagnostic/policy.pt",
+  "splits": {
+    "train": {
+      "start": 870000,
+      "count": 12
+    },
+    "validation": {
+      "start": 880000,
+      "count": 4
+    },
+    "calibration": {
+      "start": 890000,
+      "count": 4
+    },
+    "test": {
+      "start": 900000,
+      "count": 8
+    }
+  },
+  "conditions": [
+    "nominal",
+    "obstacle",
+    "human",
+    "sensor_corruption"
+  ],
+  "anchors": [
+    40,
+    120
+  ],
+  "delays": {
+    "train": [
+      0
+    ],
+    "validation": [
+      0,
+      8
+    ],
+    "calibration": [
+      0
+    ],
+    "test": [
+      0,
+      8,
+      16
+    ]
+  },
+  "options": [
+    0,
+    80,
+    160,
+    -1
+  ],
+  "option_names": [
+    "resume_policy",
+    "geometry_80_then_policy",
+    "geometry_160_then_policy",
+    "geometry_to_end"
+  ],
+  "max_steps": 600,
+  "forecast_horizons": [
+    1,
+    4,
+    8,
+    16
+  ],
+  "forecast_stride": 8,
+  "ensemble_members": 5,
+  "model_updates": 700,
+  "seed": 20261207,
+  "selection_grid": {
+    "risk_limit": [
+      0.05,
+      0.15,
+      0.3
+    ],
+    "time_weight": [
+      0.03,
+      0.1
+    ],
+    "uncertainty_weight": [
+      0.0,
+      0.5
+    ]
+  },
+  "protocol": "Geometry runs before each decision and during a pending decision. Branches share an exact physical/controller state and remaining budget. Delayed decisions act after real physics has advanced by the specified control steps. Each evaluated recovery episode makes one option choice. Both anchors from one seed stay in one split; all conditions share that seed's split. Terminal anchors and sensing failures remain explicit records.",
+  "task_endpoint": "Measured finger-contact lift >=5cm for 3 steps, followed by correct-pad release within 3.5cm, table height, speed <3cm/s and no finger contact for 10 consecutive steps.",
+  "test_rule": "Test collection/evaluation requires a frozen model/selection manifest. Do not tune on test outcomes.",
+  "execution_environment": "Fresh Tetra Linux CPU study using OSMesa. Preserve the separate Windows development run; do not pool its outcomes."
+}

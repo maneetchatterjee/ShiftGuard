@@ -1,0 +1,109 @@
+{
+  "records": [
+    {
+      "report": "910000_human_geometry_to_end_delay8.json",
+      "video": "910000_human_geometry_to_end_delay8.mp4",
+      "sha256": "bd2e047ee48f1ad65a2f5ff0b7c0721312d428fdc40b62567ad259519b1729d3",
+      "frames": 600,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    },
+    {
+      "report": "910000_human_predictive_delay8.json",
+      "video": "910000_human_predictive_delay8.mp4",
+      "sha256": "f31ba7be01c73056c1c38b752397c8e70ccb702b8eabd6b944cc18767ceab824",
+      "frames": 600,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    },
+    {
+      "report": "910000_nominal_geometry_to_end_delay8.json",
+      "video": "910000_nominal_geometry_to_end_delay8.mp4",
+      "sha256": "021154e5555183954a25dc13bd7cbc1790a1ed9487d1f33aba9474295e4aa381",
+      "frames": 148,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    },
+    {
+      "report": "910000_nominal_predictive_delay8.json",
+      "video": "910000_nominal_predictive_delay8.mp4",
+      "sha256": "f017e98a07829d6d95cf7b78296984fd7fee0e53de246e83fca53da677166686",
+      "frames": 148,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    },
+    {
+      "report": "910000_obstacle_geometry_to_end_delay8.json",
+      "video": "910000_obstacle_geometry_to_end_delay8.mp4",
+      "sha256": "564e4b77daa4c6fd39273c4bd82ce057d8ae7bcfaab194494cb4124aaf49e876",
+      "frames": 372,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    },
+    {
+      "report": "910000_obstacle_predictive_delay8.json",
+      "video": "910000_obstacle_predictive_delay8.mp4",
+      "sha256": "8bdf5663498e28082ba469fb24921ee6e83e02f4fd4be810bfc466cdc2a965ee",
+      "frames": 372,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    },
+    {
+      "report": "910000_sensor_corruption_geometry_to_end_delay8.json",
+      "video": "910000_sensor_corruption_geometry_to_end_delay8.mp4",
+      "sha256": "d2e5ef965ac8d28e94370cc920505f4533a9cf7f0e314b8fd75698af17155fb8",
+      "frames": 370,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    },
+    {
+      "report": "910000_sensor_corruption_predictive_delay8.json",
+      "video": "910000_sensor_corruption_predictive_delay8.mp4",
+      "sha256": "4bdf7148b7a61882b5e04c2eb806dbce699bb54600c50fe6e603b4c13ab62e11",
+      "frames": 370,
+      "shape": [
+        456,
+        1280,
+        3
+      ],
+      "fps": 25.0,
+      "all_frames_decoded": true
+    }
+  ],
+  "scope": "Decode and trace-length verification; not visual or scientific validation."
+}
