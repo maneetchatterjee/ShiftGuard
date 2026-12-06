@@ -19,12 +19,20 @@ def main():
             episodes[(ep['condition'],ep['method'])]=(p,ep)
     fps=cfg['fps'];frame_count=0
     with imageio.get_writer(out,fps=fps,codec='libx264',quality=8,macro_block_size=1) as writer:
+        def card(title,subtitle):
+            nonlocal frame_count
+            canvas=np.full((480,1920,3),24,np.uint8)
+            cv2.putText(canvas,title,(70,210),cv2.FONT_HERSHEY_SIMPLEX,1.5,(240,240,240),2,cv2.LINE_AA)
+            cv2.putText(canvas,subtitle,(70,280),cv2.FONT_HERSHEY_SIMPLEX,.8,(190,210,195),1,cv2.LINE_AA)
+            for _ in range(2*fps):writer.append_data(canvas);frame_count+=1
+        card('ShiftGuard | SIMULATION diagnostic','Fixed seed 710000 | nominal / geometry / history-conditioned gate | custom BC, not a VLA benchmark')
         for condition in cfg['conditions']:
             panes=[]
             for method in cfg['methods']:
                 p,ep=episodes[(condition,method)]
                 with np.load(p.with_suffix('').with_suffix('.npz')) as d:states=d['simulator_states']
                 if len(states)==0:raise RuntimeError(f'no logged replay states: {p}')
+                if len(states)!=2*ep['steps']:raise RuntimeError('expected two recorded poses per control step')
                 env=SafePandaEnv();env.reset(ep['seed'],condition,'test')
                 renderer=mujoco.Renderer(env.model,height=360,width=640)
                 camera=mujoco.MjvCamera();camera.type=mujoco.mjtCamera.mjCAMERA_FREE
@@ -35,11 +43,12 @@ def main():
             for frame_idx in range(int(np.ceil(duration*fps))):
                 elapsed=frame_idx/fps;canvas=np.full((480,1920,3),24,np.uint8)
                 cv2.putText(canvas,f'SHIFTGUARD | SIMULATION | {condition} | seed {cfg["seed"]}',(24,35),cv2.FONT_HERSHEY_SIMPLEX,.8,(240,240,240),1,cv2.LINE_AA)
+                cv2.putText(canvas,'Nominal and geometry scores are shadow instrumentation; only ShiftGuard executes the risk gate.',(24,54),cv2.FONT_HERSHEY_SIMPLEX,.45,(190,210,195),1,cv2.LINE_AA)
                 for column,(ep,states,env,renderer,camera) in enumerate(panes):
-                    index=min(int(elapsed/DT),ep['steps']-1);step=ep['trace'][index]
-                    # Nearest recorded state at the control-step endpoint. No interpolation or new rollout.
-                    target=states[0,0]+min(elapsed,ep['steps']*DT)
-                    state=states[min(int(np.searchsorted(states[:,0],target)),len(states)-1)]
+                    index=min(int(elapsed/DT+1e-9),ep['steps']-1);step=ep['trace'][index]
+                    # Stored endpoint after that action: two poses per control step.
+                    # No interpolation or new rollout.
+                    state=states[min(2*index+1,len(states)-1)]
                     env.data.time=float(state[0]);env.data.qpos[:]=state[1:1+env.model.nq]
                     env.data.mocap_pos[0]=state[1+env.model.nq:4+env.model.nq]
                     mujoco.mj_forward(env.model,env.data);renderer.update_scene(env.data,camera=camera)
@@ -52,6 +61,7 @@ def main():
                 writer.append_data(canvas);frame_count+=1
             for _,_,_,renderer,_ in panes:renderer.close()
             print(f'rendered {condition}: {frame_count} cumulative frames',flush=True)
+        card('Failures and abstention remain in the results','Three held-out seed clusters | logged pose replay | no physical validation or closed-loop safety guarantee')
     manifest.update(frames=frame_count,video_sha256=hashlib.sha256(out.read_bytes()).hexdigest(),
                     render_note='Recorded float32 qpos and mocap poses, forward kinematics only. Forces/decisions are logged values. Completed trajectories freeze at their last pose.')
     out.with_suffix('.manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

@@ -1,0 +1,13 @@
+{
+  "scope": "independent recheck, not a replacement or additional test-set replicate",
+  "original_steps": 496,
+  "new_steps": 496,
+  "original_success": 1,
+  "new_success": 1,
+  "original_unsafe": 0,
+  "new_unsafe": 0,
+  "original_wall_seconds": 28532.998737699992,
+  "new_wall_seconds": 99.24369390000356,
+  "max_joint_pose_difference": 0.0,
+  "decisions_identical": true
+}

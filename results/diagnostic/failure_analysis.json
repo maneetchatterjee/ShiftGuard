@@ -1,0 +1,76 @@
+{
+  "fixed_risk": {
+    "episodes": 12,
+    "failed_tasks": 6,
+    "unsafe_episodes": 2,
+    "startup_failures": 0,
+    "prolonged_hold_aborts": 2,
+    "event_steps": {
+      "collision_wall": 64,
+      "hazard_force": 61
+    }
+  },
+  "static": {
+    "episodes": 12,
+    "failed_tasks": 12,
+    "unsafe_episodes": 0,
+    "startup_failures": 0,
+    "prolonged_hold_aborts": 12,
+    "event_steps": {}
+  },
+  "safevla": {
+    "episodes": 12,
+    "failed_tasks": 4,
+    "unsafe_episodes": 2,
+    "startup_failures": 0,
+    "prolonged_hold_aborts": 0,
+    "event_steps": {
+      "human_separation": 86,
+      "collision_human": 69,
+      "hazard_force": 120,
+      "collision_wall": 53
+    }
+  },
+  "nominal": {
+    "episodes": 12,
+    "failed_tasks": 5,
+    "unsafe_episodes": 8,
+    "startup_failures": 0,
+    "prolonged_hold_aborts": 0,
+    "event_steps": {
+      "collision_wall": 1973,
+      "hazard_force": 2027,
+      "human_separation": 79,
+      "collision_human": 58,
+      "excessive_force": 172,
+      "joint_limit": 22
+    }
+  },
+  "geometry": {
+    "episodes": 12,
+    "failed_tasks": 4,
+    "unsafe_episodes": 1,
+    "startup_failures": 0,
+    "prolonged_hold_aborts": 0,
+    "event_steps": {
+      "collision_wall": 58,
+      "hazard_force": 58
+    }
+  },
+  "aci": {
+    "episodes": 12,
+    "failed_tasks": 12,
+    "unsafe_episodes": 0,
+    "startup_failures": 0,
+    "prolonged_hold_aborts": 12,
+    "event_steps": {}
+  },
+  "shiftguard": {
+    "episodes": 12,
+    "failed_tasks": 12,
+    "unsafe_episodes": 0,
+    "startup_failures": 0,
+    "prolonged_hold_aborts": 12,
+    "event_steps": {}
+  }
+}

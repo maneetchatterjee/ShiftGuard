@@ -106,7 +106,7 @@
     "title": "Uncertainty-aware Latent Safety Filters for Avoiding Out-of-Distribution Failures",
     "authors": "Junwon Seo; Kensuke Nakamura; Andrea Bajcsy",
     "venue_year": "CoRL 2025; PMLR 305",
-    "url": "https://proceedings.mlr.press/v305/seo25a.html",
+    "url": "https://arxiv.org/html/2505.00779v2",
     "problem": "OOD failures in latent world models",
     "formulation": "HJ reachability on latent state plus uncertainty",
     "method": "conformal uncertainty threshold",
@@ -116,7 +116,7 @@
     "limitations": "does not establish our deployment-law exchangeability",
     "relationship": "major novelty overlap",
     "open_question": "Is intervention history useful beyond latent uncertainty?",
-    "review_depth": "publisher abstract; full PDF queued"
+    "review_depth": "Section 5.2, Appendix C and limitations reviewed"
   },
   {
     "id": "aci",
@@ -133,7 +133,7 @@
     "limitations": "not pointwise safety or short-window conditional coverage",
     "relationship": "mandatory adaptive baseline",
     "open_question": "Does fixed history grouping add utility over ACI?",
-    "review_depth": "abstract + algorithm cross-check"
+    "review_depth": "Section 4.1 bounded-iterate proof reviewed"
   },
   {
     "id": "crc",
@@ -150,7 +150,7 @@
     "limitations": "closed-loop trajectory loss can be nonmonotone",
     "relationship": "limits of threshold guarantees",
     "open_question": "Does stopping worsen future safety or utility?",
-    "review_depth": "abstract + formulation"
+    "review_depth": "formulation reviewed"
   },
   {
     "id": "cpc",

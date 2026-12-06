@@ -1,0 +1,21 @@
+{
+  "time_unix": 1796500840.8209195,
+  "source_hashes": {
+    "src/shiftguard/__init__.py": "2cad7ac3849df280279c441a006ce19883bafac3543d57ad895ec5732e700c76",
+    "src/shiftguard/audit.py": "147a837916e54884268185c6478307e741910b0e610374909841a941e96df969",
+    "src/shiftguard/calibration.py": "9946e2af80fd84835766a00d0f986e9e545f732f7d9c77c960e688d6a9fc6582",
+    "src/shiftguard/cli.py": "20529690dc5d18aaf8ddd9424f95a660a8ed7b09e6e7b0c84480b9082bb93b08",
+    "src/shiftguard/diagnostic.py": "90c6e288cbd4f73930d702ac5d99267c2307b2e11e59adf323a7adb2bc600f49",
+    "src/shiftguard/evaluation.py": "444bbdf46f7c895a24b5b6cc3c10ef2a7491f9e98ba62d66ac2658da8305a56c",
+    "src/shiftguard/experiments.py": "d7d0e6b899a522f29ad47762faccec10c3ba15c921d184b41a3432770e36cc38",
+    "src/shiftguard/interfaces.py": "a93a77a530f335b35c370ad88edeed44ed1c4f42f5ce1200ac0247daab6ab671",
+    "src/shiftguard/libero_pilot.py": "f43121ace16a0d35df76192d6560359a22f690120dface8ad5dfa9ff68088dcc",
+    "src/shiftguard/monitor.py": "327215bef3b2dbf49d4ce30c3dce509a654c4c099f033b063898c7b33df16428",
+    "src/shiftguard/risk.py": "3615b02e3254c0dd59118621d78eb83d383fc3d7fc3d8be46e725e1dd18fadf8",
+    "src/shiftguard/runtime.py": "9bd2ce4f883c151e70e866a0bdd6ba27fe9f35f4ce2fd87579dda69e31b54941",
+    "src/shiftguard/safety.py": "851d55ea69a29018a2231675fd980b5c695605bb78d9bcc2b98840d55ada3e9d",
+    "src/shiftguard/statistics.py": "0fcfced5bcb90a0acaf94e8ba8bd943ed5d448f25b092444672181211a82d6be"
+  },
+  "cached_episodes_before_resume": 36,
+  "scope": "exploratory diagnostic; earlier cached data may predate documented integration repairs"
+}

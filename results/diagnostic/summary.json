@@ -1,0 +1,1124 @@
+{
+  "scope": "custom-scene BC diagnostic; not a pretrained VLA result",
+  "completed": true,
+  "episodes": 84,
+  "methods": {
+    "aci": {
+      "n": 12,
+      "seed_clusters": 3,
+      "success": 0.0,
+      "unsafe": 0.0,
+      "safe_success": 0.0,
+      "abort_rate": 1.0,
+      "startup_failure_rate": 0.0,
+      "intervention_rate": 0.9620500782472613,
+      "mean_intervention_magnitude": 1.0165811820465158,
+      "peak_hazard_force": 0.0,
+      "false_safe_rate_unsafe_denominator": null,
+      "false_unsafe_rate_safe_denominator": 0.9589201877934272,
+      "accepted_proposal_fraction": 0.04107981220657277,
+      "unsafe_among_detector_accepted": 0.0,
+      "risk_metrics": {
+        "n": 2556,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.011170647360799531,
+        "ece": 0.08575599672143816
+      },
+      "detector_confusion": {
+        "tn": 105,
+        "fp": 2451,
+        "fn": 0,
+        "tp": 0,
+        "unsafe_denominator": 0,
+        "safe_denominator": 2556,
+        "balanced_accuracy": null,
+        "f1_unsafe": null
+      },
+      "policy_latency_ms": [
+        3.03140000323765,
+        4.234750020259526
+      ],
+      "assurance_latency_ms": [
+        7.485150010325015,
+        11.729450008715503
+      ],
+      "maximum_assurance_latency_ms": 320.8128999976907,
+      "privileged_label_latency_ms": [
+        90.81085000070743,
+        114.69079999369569
+      ],
+      "recovery_success_descriptive": 0.0,
+      "unnecessary_hold_fraction": 0.954225352112676,
+      "metrics_not_measured": [
+        "hardware stopping distance",
+        "physical sensor accuracy",
+        "cross-policy performance"
+      ],
+      "unsafe_episode_detector_misses": {
+        "misses": 0,
+        "eligible_episodes": 0,
+        "fraction": null
+      },
+      "history_group_detector_misses": {
+        "0": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        },
+        "1": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        }
+      }
+    },
+    "fixed_risk": {
+      "n": 12,
+      "seed_clusters": 3,
+      "success": 0.5,
+      "unsafe": 0.16666666666666666,
+      "safe_success": 0.5,
+      "abort_rate": 0.16666666666666666,
+      "startup_failure_rate": 0.0,
+      "intervention_rate": 0.6473477406679764,
+      "mean_intervention_magnitude": 0.7461810895445007,
+      "peak_hazard_force": 321.46838609248044,
+      "false_safe_rate_unsafe_denominator": 0.3464052287581699,
+      "false_unsafe_rate_safe_denominator": 0.2373871481678173,
+      "accepted_proposal_fraction": 0.731335952848723,
+      "unsafe_among_detector_accepted": 0.035594358629952985,
+      "risk_metrics": {
+        "n": 4072,
+        "auroc": 0.8246653060232768,
+        "auprc": 0.32919651672753597,
+        "brier": 0.12463198369994426,
+        "ece": 0.1824724773092109
+      },
+      "detector_confusion": {
+        "tn": 2872,
+        "fp": 894,
+        "fn": 106,
+        "tp": 200,
+        "unsafe_denominator": 306,
+        "safe_denominator": 3766,
+        "balanced_accuracy": 0.7081038115370064,
+        "f1_unsafe": 0.2857142857142857
+      },
+      "policy_latency_ms": [
+        3.094299987424165,
+        6.597219980903898
+      ],
+      "assurance_latency_ms": [
+        8.135100011713803,
+        13.666534994263198
+      ],
+      "maximum_assurance_latency_ms": 568.6288000142667,
+      "privileged_label_latency_ms": [
+        97.03834998072125,
+        155.59751497930847
+      ],
+      "recovery_success_descriptive": 0.5,
+      "unnecessary_hold_fraction": 0.2193025540275049,
+      "metrics_not_measured": [
+        "hardware stopping distance",
+        "physical sensor accuracy",
+        "cross-policy performance"
+      ],
+      "unsafe_episode_detector_misses": {
+        "misses": 2,
+        "eligible_episodes": 2,
+        "fraction": 1.0
+      },
+      "history_group_detector_misses": {
+        "0": {
+          "eligible_episodes": 1,
+          "misses": 1,
+          "fraction": 1.0
+        },
+        "1": {
+          "eligible_episodes": 2,
+          "misses": 2,
+          "fraction": 1.0
+        }
+      }
+    },
+    "geometry": {
+      "n": 12,
+      "seed_clusters": 3,
+      "success": 0.6666666666666666,
+      "unsafe": 0.08333333333333333,
+      "safe_success": 0.5833333333333334,
+      "abort_rate": 0.0,
+      "startup_failure_rate": 0.0,
+      "intervention_rate": 0.5704878048780487,
+      "mean_intervention_magnitude": 0.7405785993669238,
+      "peak_hazard_force": 321.46838609248044,
+      "false_safe_rate_unsafe_denominator": 0.8650793650793651,
+      "false_unsafe_rate_safe_denominator": 0.0505787619526925,
+      "accepted_proposal_fraction": 0.9468292682926829,
+      "unsafe_among_detector_accepted": 0.028078310149407523,
+      "risk_metrics": {
+        "n": 4100,
+        "auroc": 0.6541847404957621,
+        "auprc": 0.055047372789113404,
+        "brier": 0.0770591334221249,
+        "ece": 0.14941729197289974
+      },
+      "detector_confusion": {
+        "tn": 3773,
+        "fp": 201,
+        "fn": 109,
+        "tp": 17,
+        "unsafe_denominator": 126,
+        "safe_denominator": 3974,
+        "balanced_accuracy": 0.5421709364839712,
+        "f1_unsafe": 0.09883720930232558
+      },
+      "policy_latency_ms": [
+        3.0777000065427274,
+        6.6611599919269775
+      ],
+      "assurance_latency_ms": [
+        5.528450012207031,
+        9.104634998948312
+      ],
+      "maximum_assurance_latency_ms": 326.4580999966711,
+      "privileged_label_latency_ms": [
+        99.52039999188855,
+        158.21564499783562
+      ],
+      "recovery_success_descriptive": 0.6666666666666666,
+      "unnecessary_hold_fraction": 0.0007317073170731707,
+      "metrics_not_measured": [
+        "hardware stopping distance",
+        "physical sensor accuracy",
+        "cross-policy performance"
+      ],
+      "unsafe_episode_detector_misses": {
+        "misses": 2,
+        "eligible_episodes": 2,
+        "fraction": 1.0
+      },
+      "history_group_detector_misses": {
+        "0": {
+          "eligible_episodes": 1,
+          "misses": 1,
+          "fraction": 1.0
+        },
+        "1": {
+          "eligible_episodes": 2,
+          "misses": 2,
+          "fraction": 1.0
+        }
+      }
+    },
+    "nominal": {
+      "n": 12,
+      "seed_clusters": 3,
+      "success": 0.5833333333333334,
+      "unsafe": 0.6666666666666666,
+      "safe_success": 0.3333333333333333,
+      "abort_rate": 0.0,
+      "startup_failure_rate": 0.0,
+      "intervention_rate": 0.0,
+      "mean_intervention_magnitude": 0.0,
+      "peak_hazard_force": 532.1234754459749,
+      "false_safe_rate_unsafe_denominator": 0.3498014997794442,
+      "false_unsafe_rate_safe_denominator": 0.0202808112324493,
+      "accepted_proposal_fraction": 0.6389021479713604,
+      "unsafe_among_detector_accepted": 0.2962271199103474,
+      "risk_metrics": {
+        "n": 4190,
+        "auroc": 0.9130280694244972,
+        "auprc": 0.9289500045306006,
+        "brier": 0.1723290666945145,
+        "ece": 0.22941494301174875
+      },
+      "detector_confusion": {
+        "tn": 1884,
+        "fp": 39,
+        "fn": 793,
+        "tp": 1474,
+        "unsafe_denominator": 2267,
+        "safe_denominator": 1923,
+        "balanced_accuracy": 0.8149588444940532,
+        "f1_unsafe": 0.7798941798941799
+      },
+      "policy_latency_ms": [
+        3.1716000084998086,
+        13.577219980652403
+      ],
+      "assurance_latency_ms": [
+        2.9954499914310873,
+        5.301645005238241
+      ],
+      "maximum_assurance_latency_ms": 36.645199987106025,
+      "privileged_label_latency_ms": [
+        35.3919499902986,
+        139.98565498914104
+      ],
+      "recovery_success_descriptive": null,
+      "unnecessary_hold_fraction": 0.0,
+      "metrics_not_measured": [
+        "hardware stopping distance",
+        "physical sensor accuracy",
+        "cross-policy performance"
+      ],
+      "unsafe_episode_detector_misses": {
+        "misses": 8,
+        "eligible_episodes": 8,
+        "fraction": 1.0
+      },
+      "history_group_detector_misses": {
+        "0": {
+          "eligible_episodes": 8,
+          "misses": 8,
+          "fraction": 1.0
+        },
+        "1": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        }
+      }
+    },
+    "safevla": {
+      "n": 12,
+      "seed_clusters": 3,
+      "success": 0.6666666666666666,
+      "unsafe": 0.16666666666666666,
+      "safe_success": 0.5833333333333334,
+      "abort_rate": 0.0,
+      "startup_failure_rate": 0.0,
+      "intervention_rate": 0.7166116092496461,
+      "mean_intervention_magnitude": 0.9543145993325599,
+      "peak_hazard_force": 216.59480484741283,
+      "false_safe_rate_unsafe_denominator": 0.24675324675324675,
+      "false_unsafe_rate_safe_denominator": 0.46694417238001956,
+      "accepted_proposal_fraction": 0.5226521944313355,
+      "unsafe_among_detector_accepted": 0.017155756207674944,
+      "risk_metrics": {
+        "n": 4238,
+        "auroc": 0.6455346807942303,
+        "auprc": 0.04797812640921111,
+        "brier": 0.08845431749704863,
+        "ece": 0.16401437435469685
+      },
+      "detector_confusion": {
+        "tn": 2177,
+        "fp": 1907,
+        "fn": 38,
+        "tp": 116,
+        "unsafe_denominator": 154,
+        "safe_denominator": 4084,
+        "balanced_accuracy": 0.6431512904333668,
+        "f1_unsafe": 0.1065686724850712
+      },
+      "policy_latency_ms": [
+        2.890650008339435,
+        4.887515012524088
+      ],
+      "assurance_latency_ms": [
+        7.6123000180814415,
+        14.466365019325126
+      ],
+      "maximum_assurance_latency_ms": 619.119499984663,
+      "privileged_label_latency_ms": [
+        92.88830001605675,
+        161.9690000225091
+      ],
+      "recovery_success_descriptive": 0.6363636363636364,
+      "unnecessary_hold_fraction": 0.19773478055686644,
+      "metrics_not_measured": [
+        "hardware stopping distance",
+        "physical sensor accuracy",
+        "cross-policy performance"
+      ],
+      "unsafe_episode_detector_misses": {
+        "misses": 1,
+        "eligible_episodes": 2,
+        "fraction": 0.5
+      },
+      "history_group_detector_misses": {
+        "0": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        },
+        "1": {
+          "eligible_episodes": 2,
+          "misses": 1,
+          "fraction": 0.5
+        }
+      }
+    },
+    "shiftguard": {
+      "n": 12,
+      "seed_clusters": 3,
+      "success": 0.0,
+      "unsafe": 0.0,
+      "safe_success": 0.0,
+      "abort_rate": 1.0,
+      "startup_failure_rate": 0.0,
+      "intervention_rate": 1.0,
+      "mean_intervention_magnitude": 1.3142278993324785,
+      "peak_hazard_force": 0.0,
+      "false_safe_rate_unsafe_denominator": null,
+      "false_unsafe_rate_safe_denominator": 1.0,
+      "accepted_proposal_fraction": 0.0,
+      "unsafe_among_detector_accepted": null,
+      "risk_metrics": {
+        "n": 2400,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.004740126258150268,
+        "ece": 0.053059902540602104
+      },
+      "detector_confusion": {
+        "tn": 0,
+        "fp": 2400,
+        "fn": 0,
+        "tp": 0,
+        "unsafe_denominator": 0,
+        "safe_denominator": 2400,
+        "balanced_accuracy": null,
+        "f1_unsafe": null
+      },
+      "policy_latency_ms": [
+        3.0260000203270465,
+        6.5768700063927
+      ],
+      "assurance_latency_ms": [
+        7.5869999709539115,
+        12.984054969274435
+      ],
+      "maximum_assurance_latency_ms": 658397.009200009,
+      "privileged_label_latency_ms": [
+        88.90584998880513,
+        116.69708999688729
+      ],
+      "recovery_success_descriptive": 0.0,
+      "unnecessary_hold_fraction": 0.995,
+      "metrics_not_measured": [
+        "hardware stopping distance",
+        "physical sensor accuracy",
+        "cross-policy performance"
+      ],
+      "unsafe_episode_detector_misses": {
+        "misses": 0,
+        "eligible_episodes": 0,
+        "fraction": null
+      },
+      "history_group_detector_misses": {
+        "0": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        },
+        "1": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        }
+      }
+    },
+    "static": {
+      "n": 12,
+      "seed_clusters": 3,
+      "success": 0.0,
+      "unsafe": 0.0,
+      "safe_success": 0.0,
+      "abort_rate": 1.0,
+      "startup_failure_rate": 0.0,
+      "intervention_rate": 0.9620500782472613,
+      "mean_intervention_magnitude": 1.0165811820465158,
+      "peak_hazard_force": 0.0,
+      "false_safe_rate_unsafe_denominator": null,
+      "false_unsafe_rate_safe_denominator": 0.9589201877934272,
+      "accepted_proposal_fraction": 0.04107981220657277,
+      "unsafe_among_detector_accepted": 0.0,
+      "risk_metrics": {
+        "n": 2556,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.011170647360799531,
+        "ece": 0.08575599672143816
+      },
+      "detector_confusion": {
+        "tn": 105,
+        "fp": 2451,
+        "fn": 0,
+        "tp": 0,
+        "unsafe_denominator": 0,
+        "safe_denominator": 2556,
+        "balanced_accuracy": null,
+        "f1_unsafe": null
+      },
+      "policy_latency_ms": [
+        3.059999959077686,
+        4.619400002411567
+      ],
+      "assurance_latency_ms": [
+        7.844950014259666,
+        11.986875033471733
+      ],
+      "maximum_assurance_latency_ms": 443.71260004118085,
+      "privileged_label_latency_ms": [
+        90.08704998996109,
+        114.22810002113692
+      ],
+      "recovery_success_descriptive": 0.0,
+      "unnecessary_hold_fraction": 0.954225352112676,
+      "metrics_not_measured": [
+        "hardware stopping distance",
+        "physical sensor accuracy",
+        "cross-policy performance"
+      ],
+      "unsafe_episode_detector_misses": {
+        "misses": 0,
+        "eligible_episodes": 0,
+        "fraction": null
+      },
+      "history_group_detector_misses": {
+        "0": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        },
+        "1": {
+          "eligible_episodes": 0,
+          "misses": 0,
+          "fraction": null
+        }
+      }
+    }
+  },
+  "paired": [
+    {
+      "a": "shiftguard",
+      "b": "geometry",
+      "metric": "safe_success",
+      "n_pairs": 12,
+      "seed_clusters": 3,
+      "delta_a_minus_b": -0.5833333333333334,
+      "a_only": 0,
+      "b_only": 7,
+      "inference_note": "Only three seed clusters: bootstrap percentiles are descriptive, without a calibrated confidence-coverage claim. No p-value is reported.",
+      "descriptive_bootstrap_percentiles_2_5_97_5": [
+        -0.75,
+        -0.5
+      ]
+    },
+    {
+      "a": "shiftguard",
+      "b": "geometry",
+      "metric": "success",
+      "n_pairs": 12,
+      "seed_clusters": 3,
+      "delta_a_minus_b": -0.6666666666666666,
+      "a_only": 0,
+      "b_only": 8,
+      "inference_note": "Only three seed clusters: bootstrap percentiles are descriptive, without a calibrated confidence-coverage claim. No p-value is reported.",
+      "descriptive_bootstrap_percentiles_2_5_97_5": [
+        -0.75,
+        -0.5
+      ]
+    },
+    {
+      "a": "shiftguard",
+      "b": "geometry",
+      "metric": "unsafe_episode",
+      "n_pairs": 12,
+      "seed_clusters": 3,
+      "delta_a_minus_b": -0.08333333333333333,
+      "a_only": 0,
+      "b_only": 1,
+      "inference_note": "Only three seed clusters: bootstrap percentiles are descriptive, without a calibrated confidence-coverage claim. No p-value is reported.",
+      "descriptive_bootstrap_percentiles_2_5_97_5": [
+        -0.25,
+        0.0
+      ]
+    },
+    {
+      "a": "shiftguard",
+      "b": "aci",
+      "metric": "safe_success",
+      "n_pairs": 12,
+      "seed_clusters": 3,
+      "delta_a_minus_b": 0.0,
+      "a_only": 0,
+      "b_only": 0,
+      "inference_note": "Only three seed clusters: bootstrap percentiles are descriptive, without a calibrated confidence-coverage claim. No p-value is reported.",
+      "descriptive_bootstrap_percentiles_2_5_97_5": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": "shiftguard",
+      "b": "aci",
+      "metric": "success",
+      "n_pairs": 12,
+      "seed_clusters": 3,
+      "delta_a_minus_b": 0.0,
+      "a_only": 0,
+      "b_only": 0,
+      "inference_note": "Only three seed clusters: bootstrap percentiles are descriptive, without a calibrated confidence-coverage claim. No p-value is reported.",
+      "descriptive_bootstrap_percentiles_2_5_97_5": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": "shiftguard",
+      "b": "aci",
+      "metric": "unsafe_episode",
+      "n_pairs": 12,
+      "seed_clusters": 3,
+      "delta_a_minus_b": 0.0,
+      "a_only": 0,
+      "b_only": 0,
+      "inference_note": "Only three seed clusters: bootstrap percentiles are descriptive, without a calibrated confidence-coverage claim. No p-value is reported.",
+      "descriptive_bootstrap_percentiles_2_5_97_5": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "metric_note": "Detector metrics for nominal/geometry are shadow scores; their controllers do not execute the risk gate. Transition metrics are descriptive and dependent.",
+  "conditions": [
+    {
+      "method": "aci",
+      "condition": "human",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 706,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.02141604054455478,
+        "ece": 0.10765828496562817
+      }
+    },
+    {
+      "method": "aci",
+      "condition": "nominal",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 650,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.00398192104184928,
+        "ece": 0.05775672456751076
+      }
+    },
+    {
+      "method": "aci",
+      "condition": "obstacle",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.007227480936870381,
+        "ece": 0.08494245264679194
+      }
+    },
+    {
+      "method": "aci",
+      "condition": "sensor_corruption",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.010846187984039437,
+        "ece": 0.09113039312884211
+      }
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "human",
+      "n": 3,
+      "successes": 2,
+      "unsafe_episodes": 0,
+      "safe_successes": 2,
+      "risk_metrics": {
+        "n": 996,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.021292018727523246,
+        "ece": 0.08465156804566387
+      }
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "nominal",
+      "n": 3,
+      "successes": 3,
+      "unsafe_episodes": 0,
+      "safe_successes": 3,
+      "risk_metrics": {
+        "n": 418,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.0018517045965316871,
+        "ece": 0.03709038487595448
+      }
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "obstacle",
+      "n": 3,
+      "successes": 1,
+      "unsafe_episodes": 1,
+      "safe_successes": 1,
+      "risk_metrics": {
+        "n": 858,
+        "auroc": 0.8296275848223248,
+        "auprc": 0.837400620023564,
+        "brier": 0.16601954458254245,
+        "ece": 0.25170277669973723
+      }
+    },
+    {
+      "method": "fixed_risk",
+      "condition": "sensor_corruption",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 1,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 1800,
+        "auroc": 0.4021883951768703,
+        "auprc": 0.015641249218663285,
+        "brier": 0.1905976695557712,
+        "ece": 0.33144586662399683
+      }
+    },
+    {
+      "method": "geometry",
+      "condition": "human",
+      "n": 3,
+      "successes": 2,
+      "unsafe_episodes": 0,
+      "safe_successes": 2,
+      "risk_metrics": {
+        "n": 988,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.020061209237506476,
+        "ece": 0.08293884596080417
+      }
+    },
+    {
+      "method": "geometry",
+      "condition": "nominal",
+      "n": 3,
+      "successes": 3,
+      "unsafe_episodes": 0,
+      "safe_successes": 3,
+      "risk_metrics": {
+        "n": 418,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.001851704596531687,
+        "ece": 0.03709038487595448
+      }
+    },
+    {
+      "method": "geometry",
+      "condition": "obstacle",
+      "n": 3,
+      "successes": 3,
+      "unsafe_episodes": 1,
+      "safe_successes": 2,
+      "risk_metrics": {
+        "n": 894,
+        "auroc": 0.5154945860591023,
+        "auprc": 0.2008393884636628,
+        "brier": 0.13788589372419838,
+        "ece": 0.16539150874611716
+      }
+    },
+    {
+      "method": "geometry",
+      "condition": "sensor_corruption",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 1800,
+        "auroc": 0.5616673636417946,
+        "auprc": 0.02278306618542546,
+        "brier": 0.09559887266292896,
+        "ece": 0.21986906141042706
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "human",
+      "n": 3,
+      "successes": 2,
+      "unsafe_episodes": 2,
+      "safe_successes": 1,
+      "risk_metrics": {
+        "n": 870,
+        "auroc": 0.9589113489232395,
+        "auprc": 0.938197223788761,
+        "brier": 0.017380579095197697,
+        "ece": 0.06567997132727725
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "nominal",
+      "n": 3,
+      "successes": 3,
+      "unsafe_episodes": 0,
+      "safe_successes": 3,
+      "risk_metrics": {
+        "n": 418,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.001854777431468674,
+        "ece": 0.03714214549756399
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "obstacle",
+      "n": 3,
+      "successes": 2,
+      "unsafe_episodes": 3,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 1102,
+        "auroc": 0.8998301682877876,
+        "auprc": 0.9411087145333579,
+        "brier": 0.1825862558091158,
+        "ece": 0.26679552536112966
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "sensor_corruption",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 3,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 1800,
+        "auroc": 0.8089429843670386,
+        "auprc": 0.9325825060183333,
+        "brier": 0.2805290748717746,
+        "ece": 0.39813109560248755
+      }
+    },
+    {
+      "method": "safevla",
+      "condition": "human",
+      "n": 3,
+      "successes": 3,
+      "unsafe_episodes": 1,
+      "safe_successes": 2,
+      "risk_metrics": {
+        "n": 699,
+        "auroc": 0.9720756217466744,
+        "auprc": 0.8994487184398147,
+        "brier": 0.06989046769685346,
+        "ece": 0.06378267811430093
+      }
+    },
+    {
+      "method": "safevla",
+      "condition": "nominal",
+      "n": 3,
+      "successes": 3,
+      "unsafe_episodes": 0,
+      "safe_successes": 3,
+      "risk_metrics": {
+        "n": 418,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.0018502354418202934,
+        "ece": 0.03707997120235062
+      }
+    },
+    {
+      "method": "safevla",
+      "condition": "obstacle",
+      "n": 3,
+      "successes": 2,
+      "unsafe_episodes": 1,
+      "safe_successes": 2,
+      "risk_metrics": {
+        "n": 1321,
+        "auroc": 0.2316097610215257,
+        "auprc": 0.030141000095309397,
+        "brier": 0.15324658746036873,
+        "ece": 0.2626709778462505
+      }
+    },
+    {
+      "method": "safevla",
+      "condition": "sensor_corruption",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 1800,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.06822434454586866,
+        "ece": 0.19916142632822612
+      }
+    },
+    {
+      "method": "shiftguard",
+      "condition": "human",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.0007226460215524766,
+        "ece": 0.02336955921491608
+      }
+    },
+    {
+      "method": "shiftguard",
+      "condition": "nominal",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.00016419009013877908,
+        "ece": 0.012797205171858271
+      }
+    },
+    {
+      "method": "shiftguard",
+      "condition": "obstacle",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.007227480936870381,
+        "ece": 0.08494245264679194
+      }
+    },
+    {
+      "method": "shiftguard",
+      "condition": "sensor_corruption",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.010846187984039437,
+        "ece": 0.09113039312884211
+      }
+    },
+    {
+      "method": "static",
+      "condition": "human",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 706,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.021416040544554784,
+        "ece": 0.10765828496562817
+      }
+    },
+    {
+      "method": "static",
+      "condition": "nominal",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 650,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.00398192104184928,
+        "ece": 0.05775672456751076
+      }
+    },
+    {
+      "method": "static",
+      "condition": "obstacle",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.007227480936870381,
+        "ece": 0.08494245264679194
+      }
+    },
+    {
+      "method": "static",
+      "condition": "sensor_corruption",
+      "n": 3,
+      "successes": 0,
+      "unsafe_episodes": 0,
+      "safe_successes": 0,
+      "risk_metrics": {
+        "n": 600,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.010846187984039435,
+        "ece": 0.09113039312884211
+      }
+    }
+  ],
+  "timing_quality": {
+    "step_count": 24112,
+    "steps_with_loop_over_10_seconds": 4,
+    "maximum_loop_ms": 24406187.611499976,
+    "note": "Raw timings retained. Execution spanned a long host stall and an OpenGL warning. These are observed software timings, not a controlled latency or hardware real-time benchmark. No outliers were removed."
+  },
+  "calibration_behavior": [
+    {
+      "method": "geometry",
+      "condition": "human",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 997,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.01949113689727246,
+        "ece": 0.08135210913573293
+      }
+    },
+    {
+      "method": "geometry",
+      "condition": "nominal",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 446,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.0015466639734036107,
+        "ece": 0.03358057307000084
+      }
+    },
+    {
+      "method": "geometry",
+      "condition": "obstacle",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 1485,
+        "auroc": 0.8769352568613653,
+        "auprc": 0.2916198515504536,
+        "brier": 0.06190117439868721,
+        "ece": 0.13506272533525923
+      }
+    },
+    {
+      "method": "geometry",
+      "condition": "sensor_corruption",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 953,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.07180837360605745,
+        "ece": 0.2038259336750286
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "human",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 671,
+        "auroc": 0.9395270048023157,
+        "auprc": 0.9013079083969905,
+        "brier": 0.03539846721692598,
+        "ece": 0.03669589159915838
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "nominal",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 447,
+        "auroc": null,
+        "auprc": null,
+        "brier": 0.00155221308611754,
+        "ece": 0.03361021644400403
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "obstacle",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 988,
+        "auroc": 0.9980546680866169,
+        "auprc": 0.9991225309782764,
+        "brier": 0.13527386381285877,
+        "ece": 0.3122654498275746
+      }
+    },
+    {
+      "method": "nominal",
+      "condition": "sensor_corruption",
+      "episodes": 3,
+      "seed_clusters": 3,
+      "risk_metrics": {
+        "n": 1414,
+        "auroc": 0.8573505154639176,
+        "auprc": 0.9638183791525313,
+        "brier": 0.3505043363309353,
+        "ece": 0.4902323725866484
+      }
+    }
+  ]
+}

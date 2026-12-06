@@ -1,0 +1,12 @@
+{
+  "decoded_frames": 1500,
+  "fps": 25.0,
+  "seconds": 60.0,
+  "video_sha256": "fde640610a811b65cf51b22c01b75ecbf73debcc2a12857072da97318ccadff0",
+  "visual_samples": [
+    55,
+    450,
+    1100,
+    1499
+  ]
+}

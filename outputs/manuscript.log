@@ -428,17 +428,17 @@ Underfull \hbox (badness 1028) in paragraph at lines 14--16
  []
 
 
-Underfull \hbox (badness 6204) in paragraph at lines 24--24
+Underfull \hbox (badness 6204) in paragraph at lines 26--26
 []\TU/lmr/bx/n/14.4 Related work and novelty
  []
 
 
-Underfull \hbox (badness 2269) in paragraph at lines 25--26
+Underfull \hbox (badness 2269) in paragraph at lines 27--28
  []\TU/lmr/bx/n/10 Generalist policies.[] \TU/lmr/m/n/10 OpenVLA, OpenVLA-OFT,
  []
 
 
-Underfull \hbox (badness 3612) in paragraph at lines 29--30
+Underfull \hbox (badness 3612) in paragraph at lines 31--32
 \TU/lmr/m/n/10 level loss may be nonmonotone in intervention
  []
 
@@ -458,32 +458,38 @@ Package microtype Info: Loading generic protrusion settings for font family
 File: ../results/figures/archived_tradeoff.pdf Graphic file (type pdf)
 <use ../results/figures/archived_tradeoff.pdf>
 
-Underfull \hbox (badness 1067) in paragraph at lines 124--125
+Underfull \hbox (badness 1067) in paragraph at lines 126--127
  []\TU/lmr/bx/n/10 Implementation issues.[] \TU/lmr/m/n/10 The sphere assignmen
 t
  []
 
 
-Underfull \hbox (badness 3942) in paragraph at lines 133--134
+Underfull \hbox (badness 3942) in paragraph at lines 135--136
 \TU/lmr/m/n/10 adaptive baselines, provenance, complete rollout
  []
 
 
-Underfull \hbox (badness 1077) in paragraph at lines 133--134
+Underfull \hbox (badness 1077) in paragraph at lines 135--136
 \TU/lmr/m/n/10 traces, and a resumable custom-scene experiment.
  []
 
 [3]
-Underfull \hbox (badness 1715) in paragraph at lines 144--145
+File: ../results/figures/diagnostic_results.pdf Graphic file (type pdf)
+<use ../results/figures/diagnostic_results.pdf>
+ [4]
+Underfull \hbox (badness 1715) in paragraph at lines 172--173
 \TU/lmr/m/n/10 matched-arbitration, no-adaptation, no-learned-risk
  []
 
 
-Underfull \hbox (badness 2799) in paragraph at lines 154--155
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Underfull \hbox (badness 2799) in paragraph at lines 184--185
 \TU/lmr/m/n/10 The repository preserves original source licenses,
  []
 
-[4] (manuscript.bbl
+[5] (manuscript.bbl
 Underfull \hbox (badness 3701) in paragraph at lines 10--14
 []\TU/lmr/m/n/10 Anastasios N. Angelopoulos, Stephen Bates,
  []
@@ -493,8 +499,8 @@ Underfull \hbox (badness 1502) in paragraph at lines 63--67
 \TU/lmr/m/n/10 action models with plug-and-play safety con-
  []
 
-) [5] (manuscript.aux)
+) [6] (manuscript.aux)
 Package rerunfilecheck Info: File `manuscript.out' has not changed.
-(rerunfilecheck)             Checksum: 4C6CE5FCE0E09A7CE472BC98835546B6;2446.
+(rerunfilecheck)             Checksum: 995F2F3099C2468F335DDDE9157DDDEC;2527.
  )
-Output written on manuscript.xdv (5 pages, 222600 bytes).
+Output written on manuscript.xdv (6 pages, 260704 bytes).

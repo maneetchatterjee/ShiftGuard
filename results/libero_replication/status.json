@@ -1,0 +1,11 @@
+{
+  "requested_executions": 20,
+  "last_verified_remote_trajectory_files": 18,
+  "completed": null,
+  "raw_results_retrieved": false,
+  "scope": "original nominal/geometric injected-hazard adapter replication, not ShiftGuard efficacy",
+  "blocker": "SSH gateway unreachable from Windows and WSL; final completion marker and results unverified",
+  "remote_root": "/work/paul/shiftguard_20261206_001",
+  "retry_watchdog_seconds": 1800,
+  "date": "2026-12-06"
+}

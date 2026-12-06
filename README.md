@@ -11,8 +11,11 @@ Status: research in progress. This repository contains a working research implem
 - The source defines 11 collision spheres, not the 13 claimed in its README. Pooled transition calibration, temperature-split reuse and solver-result acceptance require correction.
 - The fresh local test suite passed 30 tests, including a new real MuJoCo adapter/gating integration and 13 inherited tests. See [test output](outputs/tests.xml). Software checks are not a benchmark efficacy result.
 - A fresh native OpenVLA/LIBERO setup completed two preselected development cases in 76/86 steps. [Recorded outcomes and scope](docs/native_openvla_results.md). This is separate from the archived pilot and from candidate safety evaluation.
+- The fresh seven-method custom-BC diagnostic completed all 84 held-out executions. ShiftGuard safely completes 0/12 tasks and aborts all twelve, versus 7/12 safe completions for geometry. [Results](docs/diagnostic_results.md) and [research decision](docs/research_decision.md) explain the sparse-bank failure. The predeclared offline history probe does not establish a runtime benefit.
 
 Fresh experiments have their own completion markers in results/. Read [STATUS.md](STATUS.md) before using any claim.
+
+Start with the [delivery guide](docs/DELIVERY.md) for the completed artifacts, negative results, retrieval blocker and remaining scientific gates.
 
 ## Method and scope
 
@@ -54,6 +57,8 @@ Windows commands, exact environment records, Docker and HPC scope are in [reprod
 ## Research artifacts
 
 [Manuscript draft](outputs/manuscript.pdf) · [Supplement](outputs/supplement.pdf) · [Ten-slide interview deck](outputs/ShiftGuard_Research_Interview.pptx) · [Research website](https://shiftguard-research-maneet.mphys2022.chatgpt.site) (owner-private publication)
+
+[60-second recorded-state comparison](outputs/ShiftGuard_Diagnostic.mp4) · [Current research decision](docs/research_decision.md) · [External retrieval status](docs/remote_reproduction_status.md)
 
 The website deployment is verified; browser rendering QA was unavailable in this session. Deck slides and manuscript pages were rendered and inspected. The manuscript is a research draft, not submission-ready or an accepted paper.
 

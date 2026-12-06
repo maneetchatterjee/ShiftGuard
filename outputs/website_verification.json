@@ -1,0 +1,26 @@
+{
+  "resources": {
+    "ShiftGuard_Diagnostic.mp4": 200,
+    "ShiftGuard_Research_Interview.pptx": 200,
+    "archived_tradeoff.svg": 200,
+    "audit.md": 200,
+    "close_prior_review.md": 200,
+    "diagnostic_results.md": 200,
+    "experimental_protocol.md": 200,
+    "formulation.md": 200,
+    "limitations.md": 200,
+    "literature_matrix.csv": 200,
+    "literature_review.md": 200,
+    "manuscript.pdf": 200,
+    "remote_reproduction_status.md": 200,
+    "research_decision.md": 200,
+    "style.css": 200,
+    "supplement.pdf": 200,
+    "task0_init48.mp4": 200,
+    "task0_init48_last.png": 200,
+    "task5_init48.mp4": 200,
+    "task5_init48_last.png": 200
+  },
+  "browser_visual_qa": "unavailable",
+  "scope": "local HTTP resource availability only"
+}

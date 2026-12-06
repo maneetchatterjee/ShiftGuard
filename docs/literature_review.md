@@ -52,16 +52,16 @@ Simin Liu; Changliu Liu; John Dolan. 2022 preprint. [Primary source](https://arx
 learning safe controllers; neural barrier synthesis with input constraints. Assumptions: correct feasibility/verification conditions. Strength: addresses actuator saturation. Limitation: not a calibration-under-supervisor theorem. ShiftGuard: input-feasibility audit. Open: Do corrected commands remain realizable? Review: abstract.
 
 ### Uncertainty-aware Latent Safety Filters for Avoiding Out-of-Distribution Failures
-Junwon Seo; Kensuke Nakamura; Andrea Bajcsy. CoRL 2025; PMLR 305. [Primary source](https://proceedings.mlr.press/v305/seo25a.html).
-conformal uncertainty threshold; HJ reachability on latent state plus uncertainty. Assumptions: world-model and uncertainty reliability. Strength: safe in-distribution alternatives. Limitation: does not establish our deployment-law exchangeability. ShiftGuard: major novelty overlap. Open: Is intervention history useful beyond latent uncertainty? Review: publisher abstract; full PDF queued.
+Junwon Seo; Kensuke Nakamura; Andrea Bajcsy. CoRL 2025; PMLR 305. [Primary source](https://arxiv.org/html/2505.00779v2).
+conformal uncertainty threshold; HJ reachability on latent state plus uncertainty. Assumptions: world-model and uncertainty reliability. Strength: safe in-distribution alternatives. Limitation: does not establish our deployment-law exchangeability. ShiftGuard: major novelty overlap. Open: Is intervention history useful beyond latent uncertainty? Review: Section 5.2, Appendix C and limitations reviewed.
 
 ### Adaptive Conformal Inference Under Distribution Shift
 Isaac Gibbs; Emmanuel Candes. NeurIPS 2021. [Primary source](https://arxiv.org/abs/2106.00170).
-online miscoverage feedback; alpha_(t+1)=alpha_t+gamma(alpha-error_t). Assumptions: observed labels; appropriate extreme-level conventions. Strength: long-run feedback control. Limitation: not pointwise safety or short-window conditional coverage. ShiftGuard: mandatory adaptive baseline. Open: Does fixed history grouping add utility over ACI? Review: abstract + algorithm cross-check.
+online miscoverage feedback; alpha_(t+1)=alpha_t+gamma(alpha-error_t). Assumptions: observed labels; appropriate extreme-level conventions. Strength: long-run feedback control. Limitation: not pointwise safety or short-window conditional coverage. ShiftGuard: mandatory adaptive baseline. Open: Does fixed history grouping add utility over ACI? Review: Section 4.1 bounded-iterate proof reviewed.
 
 ### Conformal Risk Control
 Anastasios N. Angelopoulos; Stephen Bates; Adam Fisch; Lihua Lei; Tal Schuster. ICLR 2024; preprint 2022. [Primary source](https://arxiv.org/abs/2208.02814).
-monotone risk threshold selection; (n Rhat(lambda)+B)/(n+1) <= alpha. Assumptions: exchangeability and loss monotonicity. Strength: generalizes coverage. Limitation: closed-loop trajectory loss can be nonmonotone. ShiftGuard: limits of threshold guarantees. Open: Does stopping worsen future safety or utility? Review: abstract + formulation.
+monotone risk threshold selection; (n Rhat(lambda)+B)/(n+1) <= alpha. Assumptions: exchangeability and loss monotonicity. Strength: generalizes coverage. Limitation: closed-loop trajectory loss can be nonmonotone. ShiftGuard: limits of threshold guarantees. Open: Does stopping worsen future safety or utility? Review: formulation reviewed.
 
 ### Conformal Policy Control
 Drew Prinster; Clara Fannjiang; Ji Won Park; Kyunghyun Cho; Anqi Liu; Suchi Saria; Samuel Stanton. ICML 2026 (official code). [Primary source](https://arxiv.org/html/2603.02196v1).

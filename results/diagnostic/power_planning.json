@@ -1,0 +1,63 @@
+{
+  "scope": "planning approximation; not a validated sample-size guarantee",
+  "target_safe_completion_difference": 0.05,
+  "family_alpha": 0.05,
+  "primary_comparisons": 2,
+  "power": 0.8,
+  "assumptions": [
+    "independent representative seed clusters",
+    "approximately normal cluster-mean contrast",
+    "variance stable across the definitive task distribution"
+  ],
+  "warning": "Three pilot seed clusters give unstable variance. A zero sample variance does not establish certainty. Re-estimate on a larger development sample before preregistration.",
+  "pilot": [
+    {
+      "baseline": "geometry",
+      "cluster_differences": [
+        -0.5,
+        -0.75,
+        -0.5
+      ],
+      "cluster_variance": 0.020833333333333336,
+      "normal_approximation_clusters": 80
+    },
+    {
+      "baseline": "aci",
+      "cluster_differences": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cluster_variance": 0.0,
+      "normal_approximation_clusters": null
+    }
+  ],
+  "variance_sensitivity": [
+    {
+      "cluster_sd": 0.05,
+      "normal_approximation_clusters": 10
+    },
+    {
+      "cluster_sd": 0.1,
+      "normal_approximation_clusters": 39
+    },
+    {
+      "cluster_sd": 0.2,
+      "normal_approximation_clusters": 153
+    },
+    {
+      "cluster_sd": 0.3,
+      "normal_approximation_clusters": 343
+    },
+    {
+      "cluster_sd": 0.5,
+      "normal_approximation_clusters": 951
+    }
+  ],
+  "zero_event_bound_example": {
+    "independent_clusters": 3,
+    "one_sided_95_upper": 0.6315968501359612,
+    "event": "any monitored violation in an entire seed cluster",
+    "note": "Illustrates how little zero events in three independent clusters would establish; not a bound on arbitrary physical operation."
+  }
+}

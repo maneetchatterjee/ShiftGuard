@@ -29,3 +29,14 @@
 - Hardware protocol is proposed only. Docker and SLURM files are supplied but untested on a real container runtime/scheduler in this session.
 
 - Public GitHub publication explicitly approved and completed. An accidentally included Sites deployment archive contained only project ID/static-hosting metadata (no credentials); removed it from current files and, with separate explicit approval, from branch history. Current root commit is 873724e. CI passed. A further regression test preserves all-startup-failure denominators and null unobserved metrics; all 30 tests passed.
+
+## Completed diagnostic decision, 6 December 2026
+
+- All 24 train, 16 validation, 24 calibration and 84 held-out custom-BC executions completed. The 84 test rows comprise twelve matched settings and three seed clusters. All raw rows and negative outcomes remain.
+- Candidate, pooled static and pooled ACI each record zero safe completions and twelve prolonged-hold aborts. Geometry records 8/12 successes, 1/12 unsafe and 7/12 safe completions; legacy SafeVLA records 8/12, 2/12 and 7/12; fixed risk records 6/12, 2/12 and 6/12.
+- History banks have eight and two eligible unsafe episodes, below the predeclared ten-block minimum. Reject the current configuration for utility; do not claim perfect recall when no unsafe proposals were observed while stopped.
+- State/history logistic probes were specified and committed before any test episode was recorded. Their mixed predictive association does not establish a causal history effect or runtime improvement. Full failure accounting and descriptive planning estimates are saved.
+- Execution spanned a long host stall and a GLFW warning. The affected 496-step rollout independently reproduces all decisions and joint positions exactly, with identical outcomes; the recheck remains separate from the 84 test rows. Raw timing outliers are retained and not called a controlled latency benchmark.
+- All 30 unit/integration tests passed again after completing the diagnostic.
+- External original-controller replication saved sixteen episodes, then its process stopped producing results for over nine hours. Verified the recorded PID/command/cwd, preserved source/logs, stopped only that project process and resumed under a 30-minute watchdog with four Torch CPU threads. The first remaining case completed; the original stall's root cause is unresolved. Do not infer an infinite-token bug: cached predict_action already limits generation to seven action tokens.
+- Final external inspection observed eighteen saved traces. Subsequent retrieval failed during SSH handshake; bounded Windows TCP tests also found both configured gateway ports unreachable. Final external completion/outcomes remain unverified. No twenty-case result is credited. The six-page paper, ten-slide deck and sixty-second comparison video are finalized; the owner-private website was updated successfully.

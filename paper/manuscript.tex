@@ -11,7 +11,7 @@
 \begin{document}
 \maketitle
 \begin{abstract}
-Runtime safety interventions alter the actions and future observations of a robot policy, potentially changing the distribution on which a learned risk estimator operates. We investigate this feedback problem through a source and archived-result audit of SafeVLA, and implement an episode-block calibration candidate conditioned on pre-action intervention history. The audit independently recomputes 2,790 prior simulator method executions across 630 matched task/condition/seed settings, plus a separate 20-execution OpenVLA pilot. It identifies mismatches in collision-model documentation, unsupported pooled-transition conformal arguments, calibration-set reuse, and an important distinction between discrimination and false-negative control. On the archived ManiSkill data, the geometric layer completes 333/360 tasks versus 286/360 for the combined learned layer; their unsafe counts are 4/360 and 0/360. The stored AUROC drop does not establish a false-negative failure: stored test FNR is 7.2\% against a 10\% target. We present a restricted blockwise rank proposition and explicitly explain why it does not automatically transfer to a quantile-dependent closed-loop supervisor. Fresh simulator experiments and an independent pretrained-policy reproduction are instrumented separately. No new algorithmic novelty, comprehensive benchmark superiority, or physical robot safety guarantee is established by this manuscript.
+Runtime safety interventions alter the actions and future observations of a robot policy, potentially changing the distribution on which a learned risk estimator operates. We investigate this feedback problem through a source and archived-result audit of SafeVLA, and implement an episode-block calibration candidate conditioned on pre-action intervention history. The audit independently recomputes 2,790 prior simulator method executions across 630 matched task/condition/seed settings, plus a separate 20-execution OpenVLA pilot. It identifies mismatches in collision-model documentation, unsupported pooled-transition conformal arguments, calibration-set reuse, and an important distinction between discrimination and false-negative control. On the archived ManiSkill data, the geometric layer completes 333/360 tasks versus 286/360 for the combined learned layer; their unsafe counts are 4/360 and 0/360. The stored AUROC drop does not establish a false-negative failure: stored test FNR is 7.2\% against a 10\% target. We present a restricted blockwise rank proposition and explain why it does not automatically transfer to a quantile-dependent closed-loop supervisor. A fresh 84-execution custom-BC diagnostic records zero safe completions in twelve candidate cases versus seven for geometry: sparse history calibration forces rejection and prolonged-hold aborts. Two separate native OpenVLA development cases verify pretrained-policy execution. These negative and limited results establish neither new algorithmic novelty nor comprehensive benchmark superiority or physical robot safety.
 \end{abstract}
 
 \section{Introduction}
@@ -20,6 +20,8 @@ Generalist robot policies offer a reusable mapping from visual observations and 
 This observation is not by itself novel. Policy-induced shift has long motivated imitation-learning methods such as DAgger \cite{dagger}. Adaptive conformal inference \cite{aci}, Conformal Decision Theory \cite{cdt}, ConformalDAgger \cite{iqt}, and Conformal Policy Control \cite{cpc} cover substantial parts of the statistical and decision-making problem. VLSA/AEGIS explicitly reports safety-induced unfamiliar states and task failures; robot safety layers and uncertainty-aware latent filters also rule out a generic integration claim \cite{vlsa,latent}.
 
 Our immediate contribution is an evidence audit and a falsifiable experimental design. The candidate implementation is a hypothesis-testing instrument built from established components. A stronger contribution would require demonstrating that history explains residual deployment error beyond state information and global adaptive calibration, and that this improves the joint safety/task outcome over geometric filtering. Neither conclusion is assumed.
+
+The completed diagnostic rejects the current gate configuration as useful: it trades away all task completion. A separate predeclared predictive probe suggests that history can improve some probability estimates without improving this decision rule. Information value and control utility must therefore be tested separately.
 
 \section{Related work and novelty boundary}
 \paragraph{Generalist policies.} OpenVLA, OpenVLA-OFT, $\pi_0$, and Octo differ in action parameterization, chunking and normalization \cite{openvla,oft,pi0,octo}. These choices affect how a correction is executed and how much observation feedback is lost during a chunk. We begin with one cached OpenVLA spatial checkpoint and preserve its native evaluation preprocessing. Custom BC policy results are labeled separately.
@@ -129,13 +131,39 @@ The combined method loses 47 successes relative to geometry. The four fewer unsa
 
 \paragraph{Simulator artifact.} The custom v4 analysis reclassifies an episode only if its sole event is fragile-object disturbance and the same seed exhibits that event with the robot frozen. We reimplement the disclosed rule and report both raw and corrected values. This audit does not rerun frozen-robot controls or validate the rule independently.
 
-\section{Fresh experiment protocol}
+\section{Fresh diagnostic and experiment protocol}
 The implementation provides typed interfaces, checked projection, fixed-group block calibration, static and adaptive baselines, provenance, complete rollout traces, and a resumable custom-scene experiment. Unit and inherited integration checks include deterministic reset, state restoration, collision detection, perception, geometry, model serialization, finite-sample edge cases and tied-score AUROC. Passing software tests is distinct from demonstrating a scientific improvement.
 
 \subsection{Custom-scene diagnostic}
 A new small three-member BC ensemble is trained for 2,000 updates per member from 240 archived successful demonstrations. Risk training, temperature validation, block calibration and test seeds are disjoint. Four conditions cover nominal, obstacle, human-proxy and sensor corruption. Training/validation/calibration use nominal and geometry behavior. Three test-seed clusters and seven methods yield 84 planned test executions. This is explicitly a custom simulator diagnostic, not an external-benchmark or pretrained-policy result.
 
 The seven methods are nominal, checked geometry, fixed risk, pooled static block calibration, pooled ACI, original SafeVLA logic, and history-conditioned block ACI. New risk-gate methods share geometry and hold/abort logic; legacy combined SafeVLA uses different margin/slack arbitration. Matched-arbitration controls are therefore required before attributing a difference solely to calibration.
+
+\begin{table}[t]
+\centering\small
+\caption{Fresh custom-BC diagnostic: twelve executions per method, four conditions and three test-seed clusters. Safe completion requires task success and no monitored violation.}
+\begin{tabular}{lrrrr}
+\toprule Method & Success & Unsafe & Safe & Abort\\\midrule
+Nominal & 7 & 8 & 4 & 0\\
+Geometry & 8 & 1 & 7 & 0\\
+Fixed risk & 6 & 2 & 6 & 2\\
+Static block & 0 & 0 & 0 & 12\\
+Pooled ACI & 0 & 0 & 0 & 12\\
+Legacy SafeVLA & 8 & 2 & 7 & 0\\
+History ACI & 0 & 0 & 0 & 12\\\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Sparse calibration and abstention.} The completed calibration bank contains ten eligible pooled unsafe episodes, but only eight low-intervention and two high-intervention episodes. Both history groups fall below the predeclared minimum of ten and reject all proposals, followed by a prolonged-hold abort. The pooled block threshold is approximately 0.022 and also over-stops. All twelve candidate episodes contain no unsafe nominal proposals while stopped: the recall denominator is zero, so recall and AUROC are undefined, not perfect. Zero violations with no useful completion fails the intended assurance objective.
+
+\paragraph{Predictive information is distinct from decision utility.} Before any held-out episode was recorded, we specified two logistic probes: the same 27 current features, and those features plus pre-action history level and previous correction magnitude. Training and temperature validation use their separate designated splits, without a hyperparameter search. On geometric trajectories, Brier loss changes from 0.0723 to 0.0380 with history; on nominal trajectories it changes from 0.1409 to 0.1415. This is mixed, dependent-transition predictive association, not a causal effect or a runtime improvement. Under a sufficient Markov state $Z$, nominal action $A$ and future disturbance $W$ satisfying $W\perp H\mid(Z,A)$, a label $Y=f(Z,A,W)$ satisfies $Y\perp H\mid(Z,A)$. Practical history benefits may therefore reflect omitted state or model approximation.
+
+The fixed ensemble's descriptive AUROC is 0.913 on nominal proposals and 0.654 on geometry's proposals; only two geometric episodes contain unsafe proposals. Different induced populations and prevalence, together with three seed clusters, preclude a strong discrimination or causal claim. The full report retains all class denominators, false alarms, failures and timing outliers. No diagnostic p-values are reported. Calibration rollouts also share three seeds, so episode blocking alone does not establish exchangeability of these banks.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.98\textwidth]{../results/figures/diagnostic_results.pdf}
+\caption{Fresh custom-BC diagnostic. Left: mutually exclusive episode outcomes, with twelve executions per method. Right: descriptive detector risk--coverage on each method's own induced proposal population; score ties are accepted together. This is not an external VLA benchmark or a common-population ranking comparison.}
+\end{figure*}
 
 \subsection{Pretrained-policy reproduction}
 The independent native LIBERO pilot uses the cached OpenVLA spatial checkpoint, tasks 0 and 5, init-state index 48, a 220-step horizon and 10 no-op settling steps. It preserves rotated agentview, native image preprocessing and gripper conventions. These development episodes are excluded from later confirmatory tests. Native task success is not an independent physical-safety endpoint. Both preselected native cases completed successfully, in 76 and 86 policy steps. Mean policy inference was 319.6 and 274.1 ms on a Tesla V100-32GB, respectively. Raw actions and decoded videos are preserved. Two development cases do not establish a generalized success rate, safety outcome, or ShiftGuard improvement.
@@ -147,6 +175,8 @@ Primary endpoint is safe task completion, alongside unsafe episode rate. Additio
 
 \section{Limitations and research decision}
 No unconditional physical safety follows from the software or rank proposition. Geometry, sensing, tracking and stopping uncertainty remain incompletely modeled. ManiSkill/LIBERO hazard segmentation is privileged; custom v4 uses color segmentation. Counterfactual labels are simulator-only and may be unavailable after selective hardware intervention. Holding can deadlock a policy and degrade task progress. Sparse history groups may be too conservative.
+
+The exploratory local execution spans a long host stall and a GLFW/OpenGL warning. Raw wall-clock outliers are retained; reported software timings are not a controlled real-time benchmark. Earlier cached training/validation rollouts predate documented integration repairs. The candidate configuration is rejected for utility; the next scientific gate is adequate independent calibration data, nondegenerate acceptance and state/history controls on new development cases, before a larger untouched confirmatory evaluation.
 
 Generic novelty is not established. A scientifically useful outcome may be that existing ACI or geometric filtering suffices, or that ordinary state variables explain apparent history effects. A publication claim requires complete external-benchmark comparisons, stronger controls, an adequate uncertainty analysis and further close-prior reading. Hardware validation remains a proposed supervised protocol, with no physical experiment fabricated or implied.
 

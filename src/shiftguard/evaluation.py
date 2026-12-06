@@ -14,6 +14,11 @@ def analyze_run(root:Path) -> dict:
             'completed':(run/'completion.json').exists(),'episodes':len(episodes),'methods':{},'paired':[],
             'metric_note':'Detector metrics for nominal/geometry are shadow scores; their controllers do not execute the risk gate. Transition metrics are descriptive and dependent.',
             'conditions':[]}
+    all_steps=[t for e in episodes for t in e['trace']]
+    report['timing_quality']={'step_count':len(all_steps),
+        'steps_with_loop_over_10_seconds':sum(t['loop_ms']>10000 for t in all_steps),
+        'maximum_loop_ms':max((t['loop_ms'] for t in all_steps),default=None),
+        'note':'Raw timings retained. Execution spanned a long host stall and an OpenGL warning. These are observed software timings, not a controlled latency or hardware real-time benchmark. No outliers were removed.'}
     for m in sorted(set(e['method'] for e in episodes)):
         eps=[e for e in episodes if e['method']==m];tr=[t for e in eps for t in e['trace']]
         p=np.array([t['p'] for t in tr]);y=np.array([t['y'] for t in tr],int);r=np.array([t['detector_reject'] for t in tr],bool);n=len(eps)
@@ -38,6 +43,7 @@ def analyze_run(root:Path) -> dict:
                  'f1_unsafe':2*tp/(2*tp+fp+fn) if tp+fn else None},
            'policy_latency_ms':np.percentile([t['policy_ms'] for t in tr],[50,95]).tolist() if tr else None,
            'assurance_latency_ms':np.percentile([t['assurance_ms'] for t in tr],[50,95]).tolist() if tr else None,
+           'maximum_assurance_latency_ms':max((t['assurance_ms'] for t in tr),default=None),
            'privileged_label_latency_ms':np.percentile([t['privileged_label_ms'] for t in tr],[50,95]).tolist() if tr else None,
            'recovery_success_descriptive':None,'unnecessary_hold_fraction':float(np.mean([t['decision']=='SAFE_STOP' and t['y']==0 for t in tr])) if tr else None,
            'metrics_not_measured':['hardware stopping distance','physical sensor accuracy','cross-policy performance']}
@@ -77,7 +83,12 @@ def analyze_run(root:Path) -> dict:
                 'risk_metrics':discrimination([t['p'] for t in tt],[t['y'] for t in tt])})
     for a,b in [('shiftguard','geometry'),('shiftguard','aci')]:
         for metric in ['safe_success','success','unsafe_episode']:
-            try:report['paired'].append(paired_comparison(episodes,a,b,metric))
+            try:
+                paired=paired_comparison(episodes,a,b,metric)
+                paired.pop('mcnemar_p_descriptive',None)
+                paired['descriptive_bootstrap_percentiles_2_5_97_5']=paired.pop('cluster_bootstrap_ci95')
+                paired['inference_note']='Only three seed clusters: bootstrap percentiles are descriptive, without a calibrated confidence-coverage claim. No p-value is reported.'
+                report['paired'].append(paired)
             except ValueError:pass # Partial run: do not invent pairing.
     (run/'summary.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n')
     lines=['# Fresh custom-scene diagnostic','',report['scope']+'.',f"Recorded test episodes: {len(episodes)}. Complete: {report['completed']}.",'',
@@ -85,7 +96,8 @@ def analyze_run(root:Path) -> dict:
     for m,s in report['methods'].items():
         latency=f"{s['assurance_latency_ms'][1]:.1f}" if s['assurance_latency_ms'] else 'unobserved'
         lines.append(f"|{m}|{s['n']}|{s['success']:.3f}|{s['unsafe']:.3f}|{s['safe_success']:.3f}|{s['abort_rate']:.3f}|{latency}|")
-    lines+=['','Three test-seed clusters are a diagnostic, not confirmatory statistical evidence. Calibration used nominal/geometry behavior; no deployed-law guarantee follows. Original SafeVLA uses legacy arbitration/solver and a newly trained risk model, so this is not reproduction of its old checkpoint.','']
+    lines+=['','Three test-seed clusters are a diagnostic, not confirmatory statistical evidence. Calibration used nominal/geometry behavior; no deployed-law guarantee follows. Original SafeVLA uses legacy arbitration/solver and a newly trained risk model, so this is not reproduction of its old checkpoint.',
+        '',report['timing_quality']['note'],'']
     (root/'docs/diagnostic_results.md').write_text('\n'.join(lines))
     plot(root,episodes,report)
     return report
@@ -95,11 +107,17 @@ def plot(root,episodes,report):
     matplotlib.use('Agg')
     import matplotlib.pyplot as plt
     out=root/'results/figures';out.mkdir(exist_ok=True)
-    fig,axs=plt.subplots(1,2,figsize=(10,4),layout='constrained')
-    for m,s in report['methods'].items():
-        axs[0].scatter(s['unsafe']*100,s['safe_success']*100,s=45)
-        axs[0].annotate(m,(s['unsafe']*100,s['safe_success']*100),xytext=(3,3),textcoords='offset points',fontsize=8)
-        ee=[e for e in episodes if e['method']==m];p=np.concatenate([e['p'] for e in ee]);y=np.concatenate([e['y'] for e in ee]);order=np.argsort(p);cov=np.linspace(.05,1,20)
+    fig,axs=plt.subplots(1,2,figsize=(11,4.6),layout='constrained')
+    methods=[m for m in ('nominal','geometry','fixed_risk','static','aci','safevla','shiftguard') if m in report['methods']]
+    safe=np.array([report['methods'][m]['safe_success'] for m in methods])*100
+    unsafe=np.array([report['methods'][m]['unsafe'] for m in methods])*100
+    other=100-safe-unsafe
+    axs[0].barh(methods,safe,color='#267a65',label='Safe completion')
+    axs[0].barh(methods,unsafe,left=safe,color='#c46454',label='Unsafe episode')
+    axs[0].barh(methods,other,left=safe+unsafe,color='#d5dcd8',label='Safe but incomplete')
+    axs[0].invert_yaxis();axs[0].legend(fontsize=7,loc='lower center',bbox_to_anchor=(.5,-.27),ncol=2)
+    for m in methods:
+        ee=[e for e in episodes if e['method']==m];p=np.concatenate([e['p'] for e in ee]);y=np.concatenate([e['y'] for e in ee])
         if len(y):
             # A deployable threshold accepts all ties together.
             thresholds=np.unique(np.quantile(p,np.linspace(0,1,30)))
@@ -107,9 +125,9 @@ def plot(root,episodes,report):
             coverage=[mask.mean() for mask in accepted]
             risk=[y[mask].mean() for mask in accepted]
             axs[1].plot(coverage,risk,label=m)
-    axs[0].set(xlabel='Unsafe episodes (%)',ylabel='Safe task completion (%)',title='Custom BC diagnostic | no VLA claim')
-    axs[1].set(xlabel='Accepted proposal fraction',ylabel='Counterfactual unsafe fraction',title='Offline detector risk-coverage')
-    axs[1].legend(fontsize=7)
+    axs[0].set(xlabel='Recorded episodes (%)',xlim=(0,100),title='Custom BC diagnostic | no VLA claim')
+    axs[1].set(xlabel='Accepted proposal fraction',ylabel='Counterfactual unsafe fraction',title='Offline risk-coverage | own proposal distributions')
+    if axs[1].lines:axs[1].legend(fontsize=7)
     for ax in axs:ax.spines[['top','right']].set_visible(False)
     for ext in ['png','pdf','svg']:fig.savefig(out/f'diagnostic_results.{ext}',dpi=180)
     plt.close(fig)
