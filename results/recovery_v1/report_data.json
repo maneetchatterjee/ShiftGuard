@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-12-06T11:57:00.850729+00:00",
+  "artifacts": [
+    {
+      "label": "Viewer data",
+      "href": "report_data.json",
+      "available": true
+    },
+    {
+      "label": "Collection hashes",
+      "href": "collection_manifest.json",
+      "available": true
+    },
+    {
+      "label": "Training and calibration",
+      "href": "training.json",
+      "available": false
+    },
+    {
+      "label": "Frozen method",
+      "href": "frozen_model.json",
+      "available": false
+    },
+    {
+      "label": "All test cases",
+      "href": "test_evaluation.json",
+      "available": false
+    },
+    {
+      "label": "Protocol and commands",
+      "href": "../../docs/recovery_study.md",
+      "available": true
+    },
+    {
+      "label": "Collection log",
+      "href": "../../outputs/recovery_collection.log",
+      "available": true
+    },
+    {
+      "label": "Pipeline log",
+      "href": "../../outputs/recovery_pipeline.log",
+      "available": true
+    }
+  ],
+  "pipeline": {
+    "stage": "waiting_for_development_collection",
+    "state": "running",
+    "pid": 27452,
+    "updated_at": "2026-12-06T11:54:30.113872+00:00"
+  },
+  "progress": {
+    "train": {
+      "completed_groups": 15,
+      "expected_groups": 48
+    },
+    "validation": {
+      "completed_groups": 0,
+      "expected_groups": 16
+    },
+    "calibration": {
+      "completed_groups": 0,
+      "expected_groups": 16
+    },
+    "test": {
+      "completed_groups": 0,
+      "expected_groups": 32
+    }
+  },
+  "evaluation": null,
+  "validation": null,
+  "frozen": false,
+  "live": []
+}

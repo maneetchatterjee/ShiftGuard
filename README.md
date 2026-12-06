@@ -9,7 +9,7 @@ Status: research in progress. This repository contains a working research implem
 - Archived CSVs: 1,350 custom MuJoCo v4 executions + 1,440 ManiSkill executions = 2,790 method executions over 630 matched settings. A separate OpenVLA pilot contributes another 20 archived executions.
 - On archived ManiSkill, geometry succeeds on 333/360 episodes versus 286/360 for combined learned supervision; unsafe counts are 4/360 and 0/360. [Audit](docs/audit.md) retains negative results and paired seed-cluster analysis.
 - The source defines 11 collision spheres, not the 13 claimed in its README. Pooled transition calibration, temperature-split reuse and solver-result acceptance require correction.
-- The current local test suite passed 31 tests, including real MuJoCo adapter/gating and full-state restoration checks, plus 13 inherited tests. See [current test output](outputs/recovery_tests.xml); the earlier 30-test record remains in outputs/tests.xml. Software checks are not a benchmark efficacy result.
+- The current local suite passed 38 tests in total, including 13 inherited tests and real MuJoCo adapter/gating, full-state restoration, learning/freeze and asynchronous-execution checks. See [current test output](outputs/recovery_tests.xml); earlier test records remain in outputs/. Software checks are not a benchmark efficacy result.
 - A fresh native OpenVLA/LIBERO setup completed two preselected development cases in 76/86 steps. [Recorded outcomes and scope](docs/native_openvla_results.md). This is separate from the archived pilot and from candidate safety evaluation.
 - The fresh seven-method custom-BC diagnostic completed all 84 held-out executions. ShiftGuard safely completes 0/12 tasks and aborts all twelve, versus 7/12 safe completions for geometry. [Results](docs/diagnostic_results.md) and [research decision](docs/research_decision.md) explain the sparse-bank failure. The predeclared offline history probe does not establish a runtime benefit.
 
@@ -19,7 +19,7 @@ Start with the [delivery guide](docs/DELIVERY.md) for the completed artifacts, n
 
 **Direct task check:** six fresh live-recorded simulator executions confirm that the base policy completes a clear-scene pick-and-place and geometric replanning completes the checked wall-obstacle task. ShiftGuard stops and aborts both checked cases. [Outcomes, videos and independent grasp/lift/release checks](docs/task_verification.md). These one-seed checks are separate from the earlier diagnostic and do not establish general performance.
 
-**Proposed next direction:** [safe recovery and return to autonomy](docs/next_project.md), with a current primary-source comparison, research questions, faculty connections and staged evaluation. An initial full-state branching/handback pilot is implemented and recorded; the proposed learned selector, world model and delay-aware system are not implemented or validated.
+**Recovery build in progress:** [safe recovery and return to autonomy](docs/recovery_study.md) now has an implemented option-value ensemble, compact protected-state predictor, strict task verifier, exact simulator branching, model freeze and asynchronous live executor. Development collection is running; the learned method has no final performance result yet. The [local evidence viewer](results/recovery_v1/report.html) shows saved progress and will include the held-out comparison and fresh videos as the pipeline finishes. The [research direction and close prior work](docs/next_project.md) explain the wider programme and its unresolved novelty.
 
 ## Method and scope
 

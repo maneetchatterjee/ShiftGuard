@@ -79,7 +79,7 @@ These are research connections inferred from current official profiles and proje
 
 ## Execution status and resources
 
-The redesign and custom branching prototype are implemented locally. Learned option selection, world-model training, asynchronous scheduling, external multi-policy evaluation and physical validation are not complete. No improved ShiftGuard result is claimed.
+The custom recovery implementation now includes learned option-value training, a compact feature predictor under geometric control, asynchronous live scheduling, exact branching, model freeze and paired evaluation. See [the implemented study](recovery_study.md). Development collection is running; actual final training, held-out evaluation and fresh learned-controller videos remain pending. External multi-policy evaluation and physical validation are not implemented. No improved ShiftGuard result is claimed.
 
 The existing Landau gateway was rechecked through both approved routes on 6 December and still timed out. Therefore GPU access is not currently verified. A V100 32 GB ran the prior native OpenVLA pilot, but present availability and new-model compatibility must be checked after access returns. The local CPU simulator remains usable for infrastructure/development checks. Do not substitute a launch, model card, or cached checkpoint for a completed robot evaluation.
 
