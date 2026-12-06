@@ -1,0 +1,3042 @@
+{
+  "report": {
+    "name": "geometry_to_end",
+    "seed": 820000,
+    "condition": "obstacle",
+    "anchor_step": 40,
+    "branch_steps": 192,
+    "total_steps": 232,
+    "native_task_success": true,
+    "unsafe_episode": false,
+    "safe_native_task_completion": true,
+    "max_target_lift_m": 0.39131041436345254,
+    "final_goal_error_m": 0.010887236888469832,
+    "events": {},
+    "decisions": {
+      "EXECUTE": 58,
+      "REPLAN_DETOUR": 134
+    },
+    "handback_executed": false,
+    "geometry_steps_requested": 600
+  },
+  "prefix": [
+    {
+      "step": 1,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987700358602328
+      ],
+      "target_lift_m": 6.247212840093663e-07,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 2,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877307877476377
+      ],
+      "target_lift_m": 9.290127371067158e-07,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 3,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877456096970652
+      ],
+      "target_lift_m": 1.0772322313820637e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 4,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987752829524226
+      ],
+      "target_lift_m": 1.1494305029897955e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 5,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877563463523835
+      ],
+      "target_lift_m": 1.1845987845648942e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 6,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987758059429425
+      ],
+      "target_lift_m": 1.2017295549816842e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 7,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987758893885197
+      ],
+      "target_lift_m": 1.2100741127001047e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 8,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877593003566802
+      ],
+      "target_lift_m": 1.2141388275321852e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 9,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877594983529496
+      ],
+      "target_lift_m": 1.216118790225984e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 10,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987759594798902
+      ],
+      "target_lift_m": 1.2170832497486461e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 11,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596417786896
+      ],
+      "target_lift_m": 1.2175530476263297e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 12,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596646630136
+      ],
+      "target_lift_m": 1.2177818908658267e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 13,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596758101978
+      ],
+      "target_lift_m": 1.2178933627080002e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 14,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596812401022
+      ],
+      "target_lift_m": 1.2179476617524276e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 15,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596838850636
+      ],
+      "target_lift_m": 1.2179741113657605e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 16,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596851734507
+      ],
+      "target_lift_m": 1.2179869952368139e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 17,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596858010372
+      ],
+      "target_lift_m": 1.217993271102058e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 18,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596861067402
+      ],
+      "target_lift_m": 1.2179963281323813e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 19,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596862556517
+      ],
+      "target_lift_m": 1.2179978172467687e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 20,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987759686328188
+      ],
+      "target_lift_m": 1.2179985426109818e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 21,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987759686363521
+      ],
+      "target_lift_m": 1.2179988959394594e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 22,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863807325
+      ],
+      "target_lift_m": 1.2179990680552533e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 23,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863891157
+      ],
+      "target_lift_m": 1.2179991518875e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 24,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863931996
+      ],
+      "target_lift_m": 1.21799919272636e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 25,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987759686395189
+      ],
+      "target_lift_m": 1.2179992126201689e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 26,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863961577
+      ],
+      "target_lift_m": 1.2179992223068647e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 27,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.0198775968639663
+      ],
+      "target_lift_m": 1.217999227028782e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 28,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987759686396861
+      ],
+      "target_lift_m": 1.2179992293394337e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 29,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863969726
+      ],
+      "target_lift_m": 1.2179992304565956e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 30,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970264
+      ],
+      "target_lift_m": 1.21799923099436e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 31,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.01987759686397053
+      ],
+      "target_lift_m": 1.2179992312615073e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 32,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970663
+      ],
+      "target_lift_m": 1.2179992313933463e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 33,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970733
+      ],
+      "target_lift_m": 1.2179992314627353e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 34,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 35,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 36,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 37,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 38,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 39,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 40,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    }
+  ],
+  "trace": [
+    {
+      "step": 41,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 42,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 43,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 44,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 45,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 46,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 47,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172312501812526,
+        -0.18488026935901586,
+        0.019877596863970757
+      ],
+      "target_lift_m": 1.2179992314870214e-06,
+      "goal_error_m": 0.49185423112897436,
+      "native_success": false
+    },
+    {
+      "step": 48,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6172023107477885,
+        -0.18485599619820073,
+        0.019715268422567475
+      ],
+      "target_lift_m": -0.00016111044217179474,
+      "goal_error_m": 0.4918205291238949,
+      "native_success": false
+    },
+    {
+      "step": 49,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6169905653788431,
+        -0.1847473178300271,
+        0.019568644664259553
+      ],
+      "target_lift_m": -0.00030773420047971664,
+      "goal_error_m": 0.4916373278567519,
+      "native_success": false
+    },
+    {
+      "step": 50,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.616802798886668,
+        -0.1830759701304345,
+        0.020459382965604084
+      ],
+      "target_lift_m": 0.0005830041008648146,
+      "goal_error_m": 0.49002699558544016,
+      "native_success": false
+    },
+    {
+      "step": 51,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6170373379303977,
+        -0.1810512488971086,
+        0.022750029835072863
+      ],
+      "target_lift_m": 0.002873650970333593,
+      "goal_error_m": 0.4882595990959129,
+      "native_success": false
+    },
+    {
+      "step": 52,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.61675871655235,
+        -0.18113141897729867,
+        0.027772229976207687
+      ],
+      "target_lift_m": 0.007895851111468417,
+      "goal_error_m": 0.48822297077082316,
+      "native_success": false
+    },
+    {
+      "step": 53,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6166376820999732,
+        -0.18118838259858713,
+        0.03452320349243224
+      ],
+      "target_lift_m": 0.014646824627692973,
+      "goal_error_m": 0.48822744730263556,
+      "native_success": false
+    },
+    {
+      "step": 54,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6165744114786424,
+        -0.18118880340825758,
+        0.042438986885937224
+      ],
+      "target_lift_m": 0.022562608021197954,
+      "goal_error_m": 0.48820283328717384,
+      "native_success": false
+    },
+    {
+      "step": 55,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6164582511009046,
+        -0.18110983945144504,
+        0.051099340941461555
+      ],
+      "target_lift_m": 0.031222962076722285,
+      "goal_error_m": 0.48808440630695943,
+      "native_success": false
+    },
+    {
+      "step": 56,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6162292708587744,
+        -0.18099305328096982,
+        0.060232160294262295
+      ],
+      "target_lift_m": 0.04035578142952302,
+      "goal_error_m": 0.4878867081794143,
+      "native_success": false
+    },
+    {
+      "step": 57,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6159176363352303,
+        -0.18084331553884686,
+        0.0696680812464233
+      ],
+      "target_lift_m": 0.04979170238168404,
+      "goal_error_m": 0.48762619550798597,
+      "native_success": false
+    },
+    {
+      "step": 58,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6155305882229621,
+        -0.18067645616111921,
+        0.07929300485930642
+      ],
+      "target_lift_m": 0.05941662599456715,
+      "goal_error_m": 0.4873203586353833,
+      "native_success": false
+    },
+    {
+      "step": 59,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.615087602537358,
+        -0.1804967680611437,
+        0.08903453606160394
+      ],
+      "target_lift_m": 0.06915815719686468,
+      "goal_error_m": 0.4869809112508499,
+      "native_success": false
+    },
+    {
+      "step": 60,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6146289219819281,
+        -0.18031138381112183,
+        0.09884699453312742
+      ],
+      "target_lift_m": 0.07897061566838816,
+      "goal_error_m": 0.4866302990913935,
+      "native_success": false
+    },
+    {
+      "step": 61,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6141895142915311,
+        -0.18012287785340692,
+        0.10869659627288293
+      ],
+      "target_lift_m": 0.08882021740814366,
+      "goal_error_m": 0.4862846147628036,
+      "native_success": false
+    },
+    {
+      "step": 62,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6138803366929279,
+        -0.17997969431469601,
+        0.11856008139650678
+      ],
+      "target_lift_m": 0.09868370253176752,
+      "goal_error_m": 0.4860318123060658,
+      "native_success": false
+    },
+    {
+      "step": 63,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6136786934406908,
+        -0.17987350400687277,
+        0.1283717075954207
+      ],
+      "target_lift_m": 0.10849532873068142,
+      "goal_error_m": 0.4858552069583984,
+      "native_success": false
+    },
+    {
+      "step": 64,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6135478677021369,
+        -0.17978972161375634,
+        0.13803169109439462
+      ],
+      "target_lift_m": 0.11815531222965535,
+      "goal_error_m": 0.4857269464781653,
+      "native_success": false
+    },
+    {
+      "step": 65,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6133479228746611,
+        -0.17966711384428088,
+        0.14735501338610968
+      ],
+      "target_lift_m": 0.1274786345213704,
+      "goal_error_m": 0.4855359599970669,
+      "native_success": false
+    },
+    {
+      "step": 66,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6128334864741664,
+        -0.17935696500258141,
+        0.15612769350811492
+      ],
+      "target_lift_m": 0.13625131464337564,
+      "goal_error_m": 0.4850496356133844,
+      "native_success": false
+    },
+    {
+      "step": 67,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6112822820647131,
+        -0.1783455565944699,
+        0.16400345813779107
+      ],
+      "target_lift_m": 0.1441270792730518,
+      "goal_error_m": 0.48351452093687264,
+      "native_success": false
+    },
+    {
+      "step": 68,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.6078623335353855,
+        -0.17578493575314796,
+        0.17075564868604168
+      ],
+      "target_lift_m": 0.1508792698213024,
+      "goal_error_m": 0.4798324908847925,
+      "native_success": false
+    },
+    {
+      "step": 69,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.602614011263472,
+        -0.17124472242982441,
+        0.17642247970417124
+      ],
+      "target_lift_m": 0.15654610083943196,
+      "goal_error_m": 0.47363578747828916,
+      "native_success": false
+    },
+    {
+      "step": 70,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5960288398004079,
+        -0.16500935744824566,
+        0.18098482789677717
+      ],
+      "target_lift_m": 0.1611084490320379,
+      "goal_error_m": 0.46538987479853405,
+      "native_success": false
+    },
+    {
+      "step": 71,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5886286233476866,
+        -0.15872059048842704,
+        0.18294917539132918
+      ],
+      "target_lift_m": 0.1630727965265899,
+      "goal_error_m": 0.45683046614665757,
+      "native_success": false
+    },
+    {
+      "step": 72,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5826273394508195,
+        -0.15332000125381764,
+        0.18271894783610906
+      ],
+      "target_lift_m": 0.16284256897136978,
+      "goal_error_m": 0.44964222475076304,
+      "native_success": false
+    },
+    {
+      "step": 73,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5804477066426705,
+        -0.14932989774667937,
+        0.1837300179681248
+      ],
+      "target_lift_m": 0.16385363910338552,
+      "goal_error_m": 0.4451397105291042,
+      "native_success": false
+    },
+    {
+      "step": 74,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5810608498957394,
+        -0.1463878117342158,
+        0.18607496241760146
+      ],
+      "target_lift_m": 0.16619858355286218,
+      "goal_error_m": 0.44260492147683383,
+      "native_success": false
+    },
+    {
+      "step": 75,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5835291912678245,
+        -0.14420033036226268,
+        0.1892620912938854
+      ],
+      "target_lift_m": 0.16938571242914613,
+      "goal_error_m": 0.44144876294201457,
+      "native_success": false
+    },
+    {
+      "step": 76,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5872142566543588,
+        -0.14254068467274517,
+        0.19297120880776067
+      ],
+      "target_lift_m": 0.1730948299430214,
+      "goal_error_m": 0.4412544300738764,
+      "native_success": false
+    },
+    {
+      "step": 77,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5916915237884315,
+        -0.14124704940387958,
+        0.19699744935223695
+      ],
+      "target_lift_m": 0.17712107048749767,
+      "goal_error_m": 0.44173643589201145,
+      "native_success": false
+    },
+    {
+      "step": 78,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.59668134011565,
+        -0.14021384873862724,
+        0.20120871075851507
+      ],
+      "target_lift_m": 0.1813323318937758,
+      "goal_error_m": 0.44270688098168565,
+      "native_success": false
+    },
+    {
+      "step": 79,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6019999980438995,
+        -0.13936806750195643,
+        0.20551900715028093
+      ],
+      "target_lift_m": 0.18564262828554165,
+      "goal_error_m": 0.44403735988494974,
+      "native_success": false
+    },
+    {
+      "step": 80,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6075272286300687,
+        -0.13865956252526052,
+        0.2098719632963321
+      ],
+      "target_lift_m": 0.1899955844315928,
+      "goal_error_m": 0.4456400537531345,
+      "native_success": false
+    },
+    {
+      "step": 81,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6131844771192533,
+        -0.13805423901311417,
+        0.21423021315450091
+      ],
+      "target_lift_m": 0.19435383428976163,
+      "goal_error_m": 0.447454957167847,
+      "native_success": false
+    },
+    {
+      "step": 82,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.618920119159579,
+        -0.1375291008308809,
+        0.2185681499177573
+      ],
+      "target_lift_m": 0.19869177105301802,
+      "goal_error_m": 0.4494408527883433,
+      "native_success": false
+    },
+    {
+      "step": 83,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6247029265719093,
+        -0.13707125497721823,
+        0.22286999304488353
+      ],
+      "target_lift_m": 0.20299361418014425,
+      "goal_error_m": 0.4515727456469345,
+      "native_success": false
+    },
+    {
+      "step": 84,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6305112674888061,
+        -0.1366691158543796,
+        0.22712220522824206
+      ],
+      "target_lift_m": 0.20724582636350278,
+      "goal_error_m": 0.4538300067626092,
+      "native_success": false
+    },
+    {
+      "step": 85,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6363306179843864,
+        -0.13631833747211994,
+        0.23131395059432266
+      ],
+      "target_lift_m": 0.21143757172958338,
+      "goal_error_m": 0.45620098837050876,
+      "native_success": false
+    },
+    {
+      "step": 86,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6421519447137377,
+        -0.13601631944956452,
+        0.2354355851576144
+      ],
+      "target_lift_m": 0.21555920629287512,
+      "goal_error_m": 0.45867763924963506,
+      "native_success": false
+    },
+    {
+      "step": 87,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6479708765446759,
+        -0.13576486303042543,
+        0.23947831575531164
+      ],
+      "target_lift_m": 0.21960193689057236,
+      "goal_error_m": 0.4612576849130402,
+      "native_success": false
+    },
+    {
+      "step": 88,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6537328363689812,
+        -0.13556539580091223,
+        0.243403165078761
+      ],
+      "target_lift_m": 0.22352678621402172,
+      "goal_error_m": 0.4639134023488987,
+      "native_success": false
+    },
+    {
+      "step": 89,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6591756193212246,
+        -0.13541330249968334,
+        0.24705764172810696
+      ],
+      "target_lift_m": 0.22718126286336768,
+      "goal_error_m": 0.46650492928235415,
+      "native_success": false
+    },
+    {
+      "step": 90,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6641343810144715,
+        -0.13531394731027874,
+        0.2503290294177447
+      ],
+      "target_lift_m": 0.23045265055300543,
+      "goal_error_m": 0.4689422347880353,
+      "native_success": false
+    },
+    {
+      "step": 91,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6687321748888526,
+        -0.13427935984688177,
+        0.25383455791392756
+      ],
+      "target_lift_m": 0.23395817904918828,
+      "goal_error_m": 0.4704327243385163,
+      "native_success": false
+    },
+    {
+      "step": 92,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6732769136171005,
+        -0.13223321864092916,
+        0.25765782252171354
+      ],
+      "target_lift_m": 0.23778144365697426,
+      "goal_error_m": 0.4710792881043078,
+      "native_success": false
+    },
+    {
+      "step": 93,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6777572534110906,
+        -0.12949720978199655,
+        0.2616793798243457
+      ],
+      "target_lift_m": 0.2418030009596064,
+      "goal_error_m": 0.47116181148854347,
+      "native_success": false
+    },
+    {
+      "step": 94,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6821719194482366,
+        -0.12630436923255314,
+        0.26581596815487896
+      ],
+      "target_lift_m": 0.24593958929013968,
+      "goal_error_m": 0.4708848539356654,
+      "native_success": false
+    },
+    {
+      "step": 95,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6865281198732835,
+        -0.1228176354966363,
+        0.2700111026899956
+      ],
+      "target_lift_m": 0.25013472382525637,
+      "goal_error_m": 0.4703943862316335,
+      "native_success": false
+    },
+    {
+      "step": 96,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6908375977295769,
+        -0.11915145293868243,
+        0.2742259667630929
+      ],
+      "target_lift_m": 0.25434958789835366,
+      "goal_error_m": 0.4697954726970715,
+      "native_success": false
+    },
+    {
+      "step": 97,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6951131141743396,
+        -0.11538775523191129,
+        0.2784321469841305
+      ],
+      "target_lift_m": 0.25855576811939124,
+      "goal_error_m": 0.4691648297392484,
+      "native_success": false
+    },
+    {
+      "step": 98,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6993680864639058,
+        -0.11158755485752292,
+        0.28260801146607345
+      ],
+      "target_lift_m": 0.2627316326013342,
+      "goal_error_m": 0.4685609782979734,
+      "native_success": false
+    },
+    {
+      "step": 99,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7036158630579188,
+        -0.10779905773305017,
+        0.2867353717841706
+      ],
+      "target_lift_m": 0.2668589929194313,
+      "goal_error_m": 0.468030967939943,
+      "native_success": false
+    },
+    {
+      "step": 100,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.707859582008294,
+        -0.10406922060073726,
+        0.2907891309242816
+      ],
+      "target_lift_m": 0.27091275205954235,
+      "goal_error_m": 0.46761376716562253,
+      "native_success": false
+    },
+    {
+      "step": 101,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7118945952880034,
+        -0.1005467146303675,
+        0.2945879085757331
+      ],
+      "target_lift_m": 0.27471152971099383,
+      "goal_error_m": 0.46729890996676154,
+      "native_success": false
+    },
+    {
+      "step": 102,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7155927967908566,
+        -0.09737546721523939,
+        0.29800557525656346
+      ],
+      "target_lift_m": 0.2781291963918242,
+      "goal_error_m": 0.4671087750333708,
+      "native_success": false
+    },
+    {
+      "step": 103,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7188895539470026,
+        -0.09463007949169193,
+        0.3009785324543976
+      ],
+      "target_lift_m": 0.28110215358965834,
+      "goal_error_m": 0.46704530777561887,
+      "native_success": false
+    },
+    {
+      "step": 104,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7226384946329086,
+        -0.09137506211143614,
+        0.30330852827018184
+      ],
+      "target_lift_m": 0.2834321494054426,
+      "goal_error_m": 0.46691878812824655,
+      "native_success": false
+    },
+    {
+      "step": 105,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7265957272042103,
+        -0.08740332926746903,
+        0.30496052217527925
+      ],
+      "target_lift_m": 0.28508414331054,
+      "goal_error_m": 0.46643485962272846,
+      "native_success": false
+    },
+    {
+      "step": 106,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.730669407085539,
+        -0.08298325510291281,
+        0.30612132441252976
+      ],
+      "target_lift_m": 0.2862449455477905,
+      "goal_error_m": 0.4657572962354678,
+      "native_success": false
+    },
+    {
+      "step": 107,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7348004773432503,
+        -0.07830687008234344,
+        0.3069295906666292
+      ],
+      "target_lift_m": 0.28705321180189,
+      "goal_error_m": 0.4650042792904497,
+      "native_success": false
+    },
+    {
+      "step": 108,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7389516957198115,
+        -0.07350905670983707,
+        0.30748615508969307
+      ],
+      "target_lift_m": 0.2876097762249538,
+      "goal_error_m": 0.4642584310064857,
+      "native_success": false
+    },
+    {
+      "step": 109,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7430960605810791,
+        -0.06868583749538623,
+        0.3078632180348049
+      ],
+      "target_lift_m": 0.2879868391700656,
+      "goal_error_m": 0.46357507961200184,
+      "native_success": false
+    },
+    {
+      "step": 110,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7472142441612918,
+        -0.06391358341868647,
+        0.3081147151513983
+      ],
+      "target_lift_m": 0.28823833628665907,
+      "goal_error_m": 0.4629962345841859,
+      "native_success": false
+    },
+    {
+      "step": 111,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7512895441773124,
+        -0.05925606497550053,
+        0.3082815864710281
+      ],
+      "target_lift_m": 0.28840520760628885,
+      "goal_error_m": 0.4625531993841831,
+      "native_success": false
+    },
+    {
+      "step": 112,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7551503462705559,
+        -0.05485686048839016,
+        0.3083603322732674
+      ],
+      "target_lift_m": 0.28848395340852817,
+      "goal_error_m": 0.46221871418983007,
+      "native_success": false
+    },
+    {
+      "step": 113,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.758650356360441,
+        -0.05087714618333135,
+        0.3083704828510406
+      ],
+      "target_lift_m": 0.2884941039863013,
+      "goal_error_m": 0.46198514164730753,
+      "native_success": false
+    },
+    {
+      "step": 114,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7617258517583919,
+        -0.047413681172683374,
+        0.30834284510471766
+      ],
+      "target_lift_m": 0.2884664662399784,
+      "goal_error_m": 0.4618528674066146,
+      "native_success": false
+    },
+    {
+      "step": 115,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7643630714004512,
+        -0.044497998659111894,
+        0.308299781715637
+      ],
+      "target_lift_m": 0.28842340285089774,
+      "goal_error_m": 0.461813019363037,
+      "native_success": false
+    },
+    {
+      "step": 116,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.765772958333484,
+        -0.041030035119891485,
+        0.3092879734527866
+      ],
+      "target_lift_m": 0.2894115945880473,
+      "goal_error_m": 0.4605250311239226,
+      "native_success": false
+    },
+    {
+      "step": 117,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7666683172282437,
+        -0.03682804944509606,
+        0.31160778024733404
+      ],
+      "target_lift_m": 0.2917314013825948,
+      "goal_error_m": 0.4583919295520392,
+      "native_success": false
+    },
+    {
+      "step": 118,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7671946164418326,
+        -0.03219357663994031,
+        0.314827755846098
+      ],
+      "target_lift_m": 0.29495137698135876,
+      "goal_error_m": 0.4557269090025717,
+      "native_success": false
+    },
+    {
+      "step": 119,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7674596212583134,
+        -0.027332766886238907,
+        0.31862977466702097
+      ],
+      "target_lift_m": 0.2987533958022817,
+      "goal_error_m": 0.452748541894391,
+      "native_success": false
+    },
+    {
+      "step": 120,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.767550197089583,
+        -0.02238304179401173,
+        0.3227922693665093
+      ],
+      "target_lift_m": 0.30291589050177004,
+      "goal_error_m": 0.44961244974418596,
+      "native_success": false
+    },
+    {
+      "step": 121,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7675381231362386,
+        -0.017441118335180965,
+        0.32715710312693286
+      ],
+      "target_lift_m": 0.3072807242621936,
+      "goal_error_m": 0.44643512956330555,
+      "native_success": false
+    },
+    {
+      "step": 122,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7674836501113765,
+        -0.012582414963687154,
+        0.33160441878281915
+      ],
+      "target_lift_m": 0.3117280399180799,
+      "goal_error_m": 0.4433097811124325,
+      "native_success": false
+    },
+    {
+      "step": 123,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7674065032891856,
+        -0.007961214768647583,
+        0.33589458928080485
+      ],
+      "target_lift_m": 0.3160182104160656,
+      "goal_error_m": 0.4403465962706767,
+      "native_success": false
+    },
+    {
+      "step": 124,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7673045567017783,
+        -0.003752085476577563,
+        0.33981168964514397
+      ],
+      "target_lift_m": 0.3199353107804047,
+      "goal_error_m": 0.43764778050405945,
+      "native_success": false
+    },
+    {
+      "step": 125,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7671830225278681,
+        -6.238562864402321e-05,
+        0.3432422154584756
+      ],
+      "target_lift_m": 0.32336583659373636,
+      "goal_error_m": 0.43527636150369864,
+      "native_success": false
+    },
+    {
+      "step": 126,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7670537396237918,
+        0.0030693375365820775,
+        0.34614346126223705
+      ],
+      "target_lift_m": 0.3262670823974978,
+      "goal_error_m": 0.43325735079673006,
+      "native_success": false
+    },
+    {
+      "step": 127,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7669304471337829,
+        0.005651621818057729,
+        0.34852240773883164
+      ],
+      "target_lift_m": 0.3286460288740924,
+      "goal_error_m": 0.43158930497480935,
+      "native_success": false
+    },
+    {
+      "step": 128,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7663012341575405,
+        0.009144774549217721,
+        0.3519125013081803
+      ],
+      "target_lift_m": 0.33203612244344105,
+      "goal_error_m": 0.4289779210440109,
+      "native_success": false
+    },
+    {
+      "step": 129,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7647828349729207,
+        0.013793200835562186,
+        0.35588288762669634
+      ],
+      "target_lift_m": 0.3360065087619571,
+      "goal_error_m": 0.4249771071306407,
+      "native_success": false
+    },
+    {
+      "step": 130,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7626789681399088,
+        0.019183250791604694,
+        0.3597838790884269
+      ],
+      "target_lift_m": 0.33990750022368765,
+      "goal_error_m": 0.42008453620472536,
+      "native_success": false
+    },
+    {
+      "step": 131,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7601511794590889,
+        0.025047090675389003,
+        0.36356354847753414
+      ],
+      "target_lift_m": 0.3436871696127949,
+      "goal_error_m": 0.4145940584543073,
+      "native_success": false
+    },
+    {
+      "step": 132,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7573339067669453,
+        0.031213248145618613,
+        0.3672224674662693
+      ],
+      "target_lift_m": 0.34734608860153005,
+      "goal_error_m": 0.40871862131124154,
+      "native_success": false
+    },
+    {
+      "step": 133,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7543401115002091,
+        0.0375709617750553,
+        0.3707695737686668
+      ],
+      "target_lift_m": 0.35089319490392756,
+      "goal_error_m": 0.40261730586699035,
+      "native_success": false
+    },
+    {
+      "step": 134,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7512642472888393,
+        0.04404905501827238,
+        0.374230863993646
+      ],
+      "target_lift_m": 0.35435448512890677,
+      "goal_error_m": 0.39641103466982885,
+      "native_success": false
+    },
+    {
+      "step": 135,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7481848986375055,
+        0.05060140675734905,
+        0.37763200728897106
+      ],
+      "target_lift_m": 0.3577556284242318,
+      "goal_error_m": 0.39019370229778283,
+      "native_success": false
+    },
+    {
+      "step": 136,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7451675214015988,
+        0.05719717899716245,
+        0.38099596241907785
+      ],
+      "target_lift_m": 0.3611195835543386,
+      "goal_error_m": 0.3840403194734707,
+      "native_success": false
+    },
+    {
+      "step": 137,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.742268513366094,
+        0.06381365701104384,
+        0.3843199678267757
+      ],
+      "target_lift_m": 0.36444358896203644,
+      "goal_error_m": 0.37801455531244454,
+      "native_success": false
+    },
+    {
+      "step": 138,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7395377528376598,
+        0.07043135268587093,
+        0.38762396027248913
+      ],
+      "target_lift_m": 0.3677475814077499,
+      "goal_error_m": 0.37217358480289736,
+      "native_success": false
+    },
+    {
+      "step": 139,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7370317822528202,
+        0.07698359756112895,
+        0.3908938389420435
+      ],
+      "target_lift_m": 0.37101746007730424,
+      "goal_error_m": 0.36660548294727735,
+      "native_success": false
+    },
+    {
+      "step": 140,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7348217758279509,
+        0.08319638965389611,
+        0.39396671257408644
+      ],
+      "target_lift_m": 0.3740903337093472,
+      "goal_error_m": 0.3615153603793005,
+      "native_success": false
+    },
+    {
+      "step": 141,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7329331769358153,
+        0.08882509692184155,
+        0.3967264971957025
+      ],
+      "target_lift_m": 0.37685011833096327,
+      "goal_error_m": 0.35704470505322533,
+      "native_success": false
+    },
+    {
+      "step": 142,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7309596996149684,
+        0.09454690046655798,
+        0.4005219219083801
+      ],
+      "target_lift_m": 0.38064554304364084,
+      "goal_error_m": 0.3524977223929347,
+      "native_success": false
+    },
+    {
+      "step": 143,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7278820508666375,
+        0.10049846181271839,
+        0.4039874114083402
+      ],
+      "target_lift_m": 0.38411103254360096,
+      "goal_error_m": 0.3469178068904289,
+      "native_success": false
+    },
+    {
+      "step": 144,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7241027990334082,
+        0.10658075150789115,
+        0.4064939833531284
+      ],
+      "target_lift_m": 0.38661760448838917,
+      "goal_error_m": 0.3406978224242898,
+      "native_success": false
+    },
+    {
+      "step": 145,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7198121648968571,
+        0.11272231869161128,
+        0.4082459844283749
+      ],
+      "target_lift_m": 0.38836960556363564,
+      "goal_error_m": 0.33403465681053623,
+      "native_success": false
+    },
+    {
+      "step": 146,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7151573248736327,
+        0.11888562540792287,
+        0.40943528743410723
+      ],
+      "target_lift_m": 0.389558908569368,
+      "goal_error_m": 0.32707287154853987,
+      "native_success": false
+    },
+    {
+      "step": 147,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7102555121825628,
+        0.12505449095697965,
+        0.4102073484656296
+      ],
+      "target_lift_m": 0.39033096960089037,
+      "goal_error_m": 0.3199223254190132,
+      "native_success": false
+    },
+    {
+      "step": 148,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7051988485088383,
+        0.13122642246044272,
+        0.41068775250025313
+      ],
+      "target_lift_m": 0.3908113736355139,
+      "goal_error_m": 0.31266603539867915,
+      "native_success": false
+    },
+    {
+      "step": 149,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.7000591914478588,
+        0.1374065300021741,
+        0.41096230527269983
+      ],
+      "target_lift_m": 0.3910859264079606,
+      "goal_error_m": 0.3053671992347109,
+      "native_success": false
+    },
+    {
+      "step": 150,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6948946916249061,
+        0.1436046724829768,
+        0.4110960976295098
+      ],
+      "target_lift_m": 0.3912197187647706,
+      "goal_error_m": 0.2980763080337858,
+      "native_success": false
+    },
+    {
+      "step": 151,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6897537629365462,
+        0.14983397093064635,
+        0.4111392335379469
+      ],
+      "target_lift_m": 0.39126285467320765,
+      "goal_error_m": 0.2908354248000551,
+      "native_success": false
+    },
+    {
+      "step": 152,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6848153348935776,
+        0.15592422125679858,
+        0.41116916500146905
+      ],
+      "target_lift_m": 0.3912927861367298,
+      "goal_error_m": 0.28388049633893325,
+      "native_success": false
+    },
+    {
+      "step": 153,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6802708464605656,
+        0.16160771944832183,
+        0.4111867932281918
+      ],
+      "target_lift_m": 0.39131041436345254,
+      "goal_error_m": 0.27749197427333755,
+      "native_success": false
+    },
+    {
+      "step": 154,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6756976852446758,
+        0.16699669082253446,
+        0.4097944429550203
+      ],
+      "target_lift_m": 0.38991806409028107,
+      "goal_error_m": 0.27123035892229075,
+      "native_success": false
+    },
+    {
+      "step": 155,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6710199830520518,
+        0.1722061016736676,
+        0.4074920402196626
+      ],
+      "target_lift_m": 0.38761566135492337,
+      "goal_error_m": 0.26497608098345055,
+      "native_success": false
+    },
+    {
+      "step": 156,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6662675929678221,
+        0.17729060789294887,
+        0.4045693419178068
+      ],
+      "target_lift_m": 0.38469296305306755,
+      "goal_error_m": 0.25873346448891227,
+      "native_success": false
+    },
+    {
+      "step": 157,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6614681208382588,
+        0.1822890642355124,
+        0.4012342876676563
+      ],
+      "target_lift_m": 0.38135790880291703,
+      "goal_error_m": 0.2525129561189338,
+      "native_success": false
+    },
+    {
+      "step": 158,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.65664308980643,
+        0.18722559343457332,
+        0.39762009229142325
+      ],
+      "target_lift_m": 0.377743713426684,
+      "goal_error_m": 0.2463262555520377,
+      "native_success": false
+    },
+    {
+      "step": 159,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6518113315097332,
+        0.1921215436535,
+        0.39381694254315147
+      ],
+      "target_lift_m": 0.3739405636784122,
+      "goal_error_m": 0.24018489957447006,
+      "native_success": false
+    },
+    {
+      "step": 160,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6469888820866904,
+        0.1969947349115853,
+        0.38988646121333614
+      ],
+      "target_lift_m": 0.3700100823485969,
+      "goal_error_m": 0.23410027096136873,
+      "native_success": false
+    },
+    {
+      "step": 161,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6421893664813274,
+        0.20185812103216924,
+        0.3858708265444593
+      ],
+      "target_lift_m": 0.36599444767972006,
+      "goal_error_m": 0.2280841955858674,
+      "native_success": false
+    },
+    {
+      "step": 162,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6374241868142972,
+        0.2067220744227597,
+        0.38178974193630794
+      ],
+      "target_lift_m": 0.3619133630715687,
+      "goal_error_m": 0.22214825406297672,
+      "native_success": false
+    },
+    {
+      "step": 163,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6327022961796138,
+        0.21159617664718267,
+        0.3776657704705111
+      ],
+      "target_lift_m": 0.35778939160577183,
+      "goal_error_m": 0.21630299631216834,
+      "native_success": false
+    },
+    {
+      "step": 164,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.628031539918284,
+        0.2164887560508428,
+        0.3735144967505769
+      ],
+      "target_lift_m": 0.35363811788583766,
+      "goal_error_m": 0.21055937096775176,
+      "native_success": false
+    },
+    {
+      "step": 165,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6234193390205494,
+        0.2214073259918996,
+        0.36934641729704093
+      ],
+      "target_lift_m": 0.3494700384323017,
+      "goal_error_m": 0.2049293006882319,
+      "native_success": false
+    },
+    {
+      "step": 166,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6188733889790157,
+        0.22635910890744634,
+        0.3651685239133402
+      ],
+      "target_lift_m": 0.34529214504860095,
+      "goal_error_m": 0.1994263124694391,
+      "native_success": false
+    },
+    {
+      "step": 167,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6144025712303371,
+        0.23135176719237394,
+        0.3609854678817742
+      ],
+      "target_lift_m": 0.34110908901703496,
+      "goal_error_m": 0.19406641251050577,
+      "native_success": false
+    },
+    {
+      "step": 168,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6101092244663083,
+        0.23625775894020745,
+        0.3569249541487406
+      ],
+      "target_lift_m": 0.33704857528400134,
+      "goal_error_m": 0.1889815550347954,
+      "native_success": false
+    },
+    {
+      "step": 169,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6061474696858562,
+        0.2408607681530468,
+        0.35315667820585955
+      ],
+      "target_lift_m": 0.3332802993411203,
+      "goal_error_m": 0.18435863043900408,
+      "native_success": false
+    },
+    {
+      "step": 170,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.6026280703484157,
+        0.2450062435642792,
+        0.349783834423381
+      ],
+      "target_lift_m": 0.32990745555864176,
+      "goal_error_m": 0.1803170666910498,
+      "native_success": false
+    },
+    {
+      "step": 171,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.598367014128563,
+        0.24798727983075491,
+        0.34555919335821755
+      ],
+      "target_lift_m": 0.3256828144934783,
+      "goal_error_m": 0.17573700534957493,
+      "native_success": false
+    },
+    {
+      "step": 172,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5936742353714498,
+        0.25003882871177885,
+        0.34091289902047456
+      ],
+      "target_lift_m": 0.3210365201557353,
+      "goal_error_m": 0.17085401611020648,
+      "native_success": false
+    },
+    {
+      "step": 173,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5886834452659959,
+        0.2514520936844609,
+        0.33599173945183797
+      ],
+      "target_lift_m": 0.3161153605870987,
+      "goal_error_m": 0.16574845281426553,
+      "native_success": false
+    },
+    {
+      "step": 174,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5834838741014504,
+        0.25242893328032456,
+        0.33088617872259063
+      ],
+      "target_lift_m": 0.3110097998578514,
+      "goal_error_m": 0.16048001757848718,
+      "native_success": false
+    },
+    {
+      "step": 175,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.578140405661403,
+        0.2531080295328543,
+        0.32565751163024614
+      ],
+      "target_lift_m": 0.3057811327655069,
+      "goal_error_m": 0.15509672118786647,
+      "native_success": false
+    },
+    {
+      "step": 176,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5726996130967036,
+        0.25358535916052694,
+        0.3203467765245724
+      ],
+      "target_lift_m": 0.30047039765983313,
+      "goal_error_m": 0.14963507794796313,
+      "native_success": false
+    },
+    {
+      "step": 177,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5671958850360065,
+        0.2539270579705581,
+        0.3149769607966079
+      ],
+      "target_lift_m": 0.29510058193186867,
+      "goal_error_m": 0.14412328711860184,
+      "native_success": false
+    },
+    {
+      "step": 178,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5616539671560719,
+        0.25417937865708906,
+        0.30956855320636095
+      ],
+      "target_lift_m": 0.2896921743416217,
+      "goal_error_m": 0.13858210851806801,
+      "native_success": false
+    },
+    {
+      "step": 179,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5560916347675172,
+        0.2543746362999821,
+        0.3041357547142003
+      ],
+      "target_lift_m": 0.28425937584946104,
+      "goal_error_m": 0.13302668210050705,
+      "native_success": false
+    },
+    {
+      "step": 180,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5505215846689625,
+        0.2545354161623465,
+        0.29868795403509824
+      ],
+      "target_lift_m": 0.278811575170359,
+      "goal_error_m": 0.12746792500680545,
+      "native_success": false
+    },
+    {
+      "step": 181,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5449528890872213,
+        0.2546775767339801,
+        0.2932312908734233
+      ],
+      "target_lift_m": 0.27335491200868406,
+      "goal_error_m": 0.12191368396478425,
+      "native_success": false
+    },
+    {
+      "step": 182,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5393919697426292,
+        0.2548123377476144,
+        0.287769669893454
+      ],
+      "target_lift_m": 0.26789329102871473,
+      "goal_error_m": 0.11636952333156364,
+      "native_success": false
+    },
+    {
+      "step": 183,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5338434019979931,
+        0.25494772933040594,
+        0.2823054999281214
+      ],
+      "target_lift_m": 0.2624291210633821,
+      "goal_error_m": 0.11083941026006404,
+      "native_success": false
+    },
+    {
+      "step": 184,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5283104742414132,
+        0.2550896141955021,
+        0.276840167561009
+      ],
+      "target_lift_m": 0.25696378869626973,
+      "goal_error_m": 0.10532619440783672,
+      "native_success": false
+    },
+    {
+      "step": 185,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5227955979869873,
+        0.255242403237104,
+        0.27137435502619883
+      ],
+      "target_lift_m": 0.2514979761614596,
+      "goal_error_m": 0.09983196365966414,
+      "native_success": false
+    },
+    {
+      "step": 186,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5173006135674777,
+        0.2554095617066333,
+        0.26590824777205563
+      ],
+      "target_lift_m": 0.24603186890731635,
+      "goal_error_m": 0.09435831127746741,
+      "native_success": false
+    },
+    {
+      "step": 187,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5118270248367963,
+        0.25559397315321064,
+        0.26044167160519516
+      ],
+      "target_lift_m": 0.24056529274045588,
+      "goal_error_m": 0.08890654195652518,
+      "native_success": false
+    },
+    {
+      "step": 188,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.506376182217002,
+        0.25579821022307847,
+        0.2549741734485545
+      ],
+      "target_lift_m": 0.23509779458381522,
+      "goal_error_m": 0.08347783189478715,
+      "native_success": false
+    },
+    {
+      "step": 189,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.5009494304157253,
+        0.25602474933246844,
+        0.24950506110669043
+      ],
+      "target_lift_m": 0.22962868224195115,
+      "goal_error_m": 0.0780733557036093,
+      "native_success": false
+    },
+    {
+      "step": 190,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4955482329823184,
+        0.2562761476685079,
+        0.24403340431785145
+      ],
+      "target_lift_m": 0.22415702545311217,
+      "goal_error_m": 0.07269439055883402,
+      "native_success": false
+    },
+    {
+      "step": 191,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.49017431337038286,
+        0.2565552106128616,
+        0.23855801518434433
+      ],
+      "target_lift_m": 0.21868163631960505,
+      "goal_error_m": 0.06734243303304838,
+      "native_success": false
+    },
+    {
+      "step": 192,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4848298148287581,
+        0.2568651776972866,
+        0.23307739383356701
+      ],
+      "target_lift_m": 0.21320101496882773,
+      "goal_error_m": 0.06201932537883713,
+      "native_success": false
+    },
+    {
+      "step": 193,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4795174848449818,
+        0.2572098319580475,
+        0.22758961544354137
+      ],
+      "target_lift_m": 0.20771323657880209,
+      "goal_error_m": 0.05672741100382486,
+      "native_success": false
+    },
+    {
+      "step": 194,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4742410321527238,
+        0.25759410375644987,
+        0.2220922061788144
+      ],
+      "target_lift_m": 0.20221582731407511,
+      "goal_error_m": 0.05146976017363594,
+      "native_success": false
+    },
+    {
+      "step": 195,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4690714732397515,
+        0.258013922128848,
+        0.21666603712702942
+      ],
+      "target_lift_m": 0.19678965826229014,
+      "goal_error_m": 0.04631715669051446,
+      "native_success": false
+    },
+    {
+      "step": 196,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4642123372413965,
+        0.2584397212291361,
+        0.21155548093860543
+      ],
+      "target_lift_m": 0.19167910207386615,
+      "goal_error_m": 0.04147500740774999,
+      "native_success": false
+    },
+    {
+      "step": 197,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.45982755866340735,
+        0.2588566680339178,
+        0.20692715562282196
+      ],
+      "target_lift_m": 0.18705077675808268,
+      "goal_error_m": 0.03710610756915029,
+      "native_success": false
+    },
+    {
+      "step": 198,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4566264149327662,
+        0.2592212677021819,
+        0.2010066552650238
+      ],
+      "target_lift_m": 0.1811302764002845,
+      "goal_error_m": 0.033907992504015994,
+      "native_success": false
+    },
+    {
+      "step": 199,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4539718832108712,
+        0.25934921873320343,
+        0.1939057166443113
+      ],
+      "target_lift_m": 0.17402933777957202,
+      "goal_error_m": 0.03130348782841772,
+      "native_success": false
+    },
+    {
+      "step": 200,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4516452796921008,
+        0.25935150575458576,
+        0.18602359634038873
+      ],
+      "target_lift_m": 0.16614721747564945,
+      "goal_error_m": 0.029058493751988285,
+      "native_success": false
+    },
+    {
+      "step": 201,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.44958924952943546,
+        0.2593245686967573,
+        0.1776392102977867
+      ],
+      "target_lift_m": 0.15776283143304742,
+      "goal_error_m": 0.027094555472391927,
+      "native_success": false
+    },
+    {
+      "step": 202,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.44771772662128856,
+        0.2593310139074592,
+        0.16893097667734008
+      ],
+      "target_lift_m": 0.1490545978126008,
+      "goal_error_m": 0.02530983786795098,
+      "native_success": false
+    },
+    {
+      "step": 203,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4459772597095296,
+        0.2593671635362354,
+        0.1600151478668771
+      ],
+      "target_lift_m": 0.14013876900213781,
+      "goal_error_m": 0.023652012337356934,
+      "native_success": false
+    },
+    {
+      "step": 204,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.44440641380375623,
+        0.2594396485363394,
+        0.150967424867565
+      ],
+      "target_lift_m": 0.13109104600282573,
+      "goal_error_m": 0.022152516490637365,
+      "native_success": false
+    },
+    {
+      "step": 205,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.44297479641065957,
+        0.2595277853220889,
+        0.14183445388445337
+      ],
+      "target_lift_m": 0.1219580750197141,
+      "goal_error_m": 0.020787061977828286,
+      "native_success": false
+    },
+    {
+      "step": 206,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4416675194768869,
+        0.25965715781648474,
+        0.13264678159234455
+      ],
+      "target_lift_m": 0.11277040272760529,
+      "goal_error_m": 0.0195296430692774,
+      "native_success": false
+    },
+    {
+      "step": 207,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4404335472624496,
+        0.2598118528743146,
+        0.12342466945056879
+      ],
+      "target_lift_m": 0.10354829058582952,
+      "goal_error_m": 0.018336643049202437,
+      "native_success": false
+    },
+    {
+      "step": 208,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43932959624277235,
+        0.2600197422293587,
+        0.11418219789203696
+      ],
+      "target_lift_m": 0.09430581902729769,
+      "goal_error_m": 0.017245962642518188,
+      "native_success": false
+    },
+    {
+      "step": 209,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4383357037385848,
+        0.26024197883810835,
+        0.10493066325749932
+      ],
+      "target_lift_m": 0.08505428439276005,
+      "goal_error_m": 0.016252567724705704,
+      "native_success": false
+    },
+    {
+      "step": 210,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43744478267426046,
+        0.2604190287511504,
+        0.09568216704698318
+      ],
+      "target_lift_m": 0.07580578818224391,
+      "goal_error_m": 0.015374780722566594,
+      "native_success": false
+    },
+    {
+      "step": 211,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4366200205073541,
+        0.26048804167171125,
+        0.08645656164184748
+      ],
+      "target_lift_m": 0.06658018277710821,
+      "goal_error_m": 0.014609497730001725,
+      "native_success": false
+    },
+    {
+      "step": 212,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4359042461027376,
+        0.26053189050191106,
+        0.0772904161569008
+      ],
+      "target_lift_m": 0.05741403729216153,
+      "goal_error_m": 0.013958883380144125,
+      "native_success": false
+    },
+    {
+      "step": 213,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43525783450580763,
+        0.2605446204522656,
+        0.06826055927416902
+      ],
+      "target_lift_m": 0.04838418040942975,
+      "goal_error_m": 0.013390690075418241,
+      "native_success": false
+    },
+    {
+      "step": 214,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43465240496028174,
+        0.2604943822836369,
+        0.059527926595239686
+      ],
+      "target_lift_m": 0.03965154773050042,
+      "goal_error_m": 0.012897904918973866,
+      "native_success": false
+    },
+    {
+      "step": 215,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43412419480602255,
+        0.26040245450852423,
+        0.05146745169682985
+      ],
+      "target_lift_m": 0.031591072832090575,
+      "goal_error_m": 0.01250269600697288,
+      "native_success": false
+    },
+    {
+      "step": 216,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4337017854080147,
+        0.2603021009458894,
+        0.04451871285308684
+      ],
+      "target_lift_m": 0.02464233398834757,
+      "goal_error_m": 0.012209751545784462,
+      "native_success": false
+    },
+    {
+      "step": 217,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.433429769859766,
+        0.2602148138373724,
+        0.03884138677314623
+      ],
+      "target_lift_m": 0.018965007908406963,
+      "goal_error_m": 0.01203894459652604,
+      "native_success": false
+    },
+    {
+      "step": 218,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43336687802010104,
+        0.2601931825384868,
+        0.0342739338476186
+      ],
+      "target_lift_m": 0.01439755498287933,
+      "goal_error_m": 0.012000932996415734,
+      "native_success": false
+    },
+    {
+      "step": 219,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43345636224074063,
+        0.26025047690799485,
+        0.030588244145638165
+      ],
+      "target_lift_m": 0.010711865280898895,
+      "goal_error_m": 0.01203955315913851,
+      "native_success": false
+    },
+    {
+      "step": 220,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43359071996787957,
+        0.2604007667944449,
+        0.02776133441162504
+      ],
+      "target_lift_m": 0.007884955546885772,
+      "goal_error_m": 0.01206220694469152,
+      "native_success": false
+    },
+    {
+      "step": 221,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43372059249579564,
+        0.26065323608016,
+        0.025873536856465085
+      ],
+      "target_lift_m": 0.0059971579917258155,
+      "goal_error_m": 0.012027721080082427,
+      "native_success": false
+    },
+    {
+      "step": 222,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4338274682612511,
+        0.2609828128738624,
+        0.025009000021205437
+      ],
+      "target_lift_m": 0.005132621156466167,
+      "goal_error_m": 0.011939442957091657,
+      "native_success": false
+    },
+    {
+      "step": 223,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.43305497287978323,
+        0.2610312538398783,
+        0.01918004219266235
+      ],
+      "target_lift_m": -0.0006963366720769207,
+      "goal_error_m": 0.011264176044451792,
+      "native_success": false
+    },
+    {
+      "step": 224,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4325235862858882,
+        0.2610241784600041,
+        0.018960103883275178
+      ],
+      "target_lift_m": -0.0009162749814640922,
+      "goal_error_m": 0.010830706583250905,
+      "native_success": false
+    },
+    {
+      "step": 225,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.4325815280983812,
+        0.26105400380610266,
+        0.01944617478426476
+      ],
+      "target_lift_m": -0.000430204080474509,
+      "goal_error_m": 0.01086082387802985,
+      "native_success": false
+    },
+    {
+      "step": 226,
+      "decision": "EXECUTE",
+      "events": [],
+      "target_position": [
+        0.432607763673641,
+        0.2610670950389573,
+        0.019670855752393232
+      ],
+      "target_lift_m": -0.00020552311234603785,
+      "goal_error_m": 0.010874798582467819,
+      "native_success": false
+    },
+    {
+      "step": 227,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4326199660328264,
+        0.26107318095841703,
+        0.01977760197081783
+      ],
+      "target_lift_m": -9.877689392143868e-05,
+      "goal_error_m": 0.01088132078784208,
+      "native_success": false
+    },
+    {
+      "step": 228,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.4326258087545178,
+        0.2610760949029554,
+        0.019829046214197697
+      ],
+      "target_lift_m": -4.7332650541572624e-05,
+      "goal_error_m": 0.010884448470734632,
+      "native_success": false
+    },
+    {
+      "step": 229,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.43262863790917117,
+        0.2610775058790765,
+        0.019853983608868756
+      ],
+      "target_lift_m": -2.239525587051372e-05,
+      "goal_error_m": 0.010885964043045196,
+      "native_success": false
+    },
+    {
+      "step": 230,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.43263001433675496,
+        0.26107819233973667,
+        0.01986610307608726
+      ],
+      "target_lift_m": -1.0275788652008844e-05,
+      "goal_error_m": 0.010886701648776875,
+      "native_success": false
+    },
+    {
+      "step": 231,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.43263068542089766,
+        0.26107852702693696,
+        0.019872000117732432
+      ],
+      "target_lift_m": -4.378747006837658e-06,
+      "goal_error_m": 0.010887061332884196,
+      "native_success": false
+    },
+    {
+      "step": 232,
+      "decision": "REPLAN_DETOUR",
+      "events": [],
+      "target_position": [
+        0.43263101293849016,
+        0.26107869036850573,
+        0.019874871103898552
+      ],
+      "target_lift_m": -1.5077608407181031e-06,
+      "goal_error_m": 0.010887236888469832,
+      "native_success": true
+    }
+  ]
+}

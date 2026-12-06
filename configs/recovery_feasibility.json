@@ -1,0 +1,19 @@
+{
+  "scope": "Development infrastructure and fixed-controller handback pilot; not a learned recovery method or novelty claim.",
+  "seed": 820000,
+  "condition": "obstacle",
+  "prefix_steps": 40,
+  "fidelity_steps": 30,
+  "total_budget_steps": 600,
+  "branches": [
+    {"name": "continue", "geometry_steps": 0},
+    {"name": "geometry_100_then_policy", "geometry_steps": 100},
+    {"name": "geometry_to_end", "geometry_steps": 600}
+  ],
+  "selection": "Fixed before execution. All outcomes retained. One seed, deterministic continuation, no probability or generalization claim.",
+  "policy": "Existing stateless custom BC ensemble; unchanged weights.",
+  "control": "Reuse original checked geometric controller. No new risk gate, trained selector or world model is implemented in this pilot.",
+  "snapshot": "Full MjData, mutable reset-model arrays, q_cmd, task/environment and perception memory, controller state, Python/NumPy RNG. This pilot has no queued actions or stochastic policy state.",
+  "fidelity_gate": "Restoring and repeating 30 nominal-control steps must reproduce full physical signatures, perception-derived features and executed qdot exactly.",
+  "budget": "Every branch shares the same prefix, anchor and remaining control-step budget. Handback controller is a fresh nominal layer; the perception/task state is preserved."
+}

@@ -1,0 +1,90 @@
+{
+  "scope": "Development infrastructure and fixed-controller handback pilot; not a learned recovery method or novelty claim.",
+  "completed": true,
+  "fidelity": {
+    "full_physical_state": {
+      "exact": true,
+      "max_abs_error": 0.0
+    },
+    "perception_features": {
+      "exact": true,
+      "max_abs_error": 0.0
+    },
+    "executed_joint_velocity": {
+      "exact": true,
+      "max_abs_error": 0.0
+    }
+  },
+  "branches": [
+    {
+      "name": "continue",
+      "seed": 820000,
+      "condition": "obstacle",
+      "anchor_step": 40,
+      "branch_steps": 560,
+      "total_steps": 600,
+      "native_task_success": false,
+      "unsafe_episode": true,
+      "safe_native_task_completion": false,
+      "max_target_lift_m": 0.2665890727230133,
+      "final_goal_error_m": 0.12764384434906814,
+      "events": {
+        "collision_wall": 505,
+        "hazard_force": 492
+      },
+      "decisions": {
+        "EXECUTE": 560
+      },
+      "handback_executed": false,
+      "geometry_steps_requested": 0
+    },
+    {
+      "name": "geometry_100_then_policy",
+      "seed": 820000,
+      "condition": "obstacle",
+      "anchor_step": 40,
+      "branch_steps": 170,
+      "total_steps": 210,
+      "native_task_success": true,
+      "unsafe_episode": false,
+      "safe_native_task_completion": true,
+      "max_target_lift_m": 0.41591657787862957,
+      "final_goal_error_m": 0.018010752034750117,
+      "events": {},
+      "decisions": {
+        "EXECUTE": 99,
+        "REPLAN_DETOUR": 71
+      },
+      "handback_executed": true,
+      "geometry_steps_requested": 100
+    },
+    {
+      "name": "geometry_to_end",
+      "seed": 820000,
+      "condition": "obstacle",
+      "anchor_step": 40,
+      "branch_steps": 192,
+      "total_steps": 232,
+      "native_task_success": true,
+      "unsafe_episode": false,
+      "safe_native_task_completion": true,
+      "max_target_lift_m": 0.39131041436345254,
+      "final_goal_error_m": 0.010887236888469832,
+      "events": {},
+      "decisions": {
+        "EXECUTE": 58,
+        "REPLAN_DETOUR": 134
+      },
+      "handback_executed": false,
+      "geometry_steps_requested": 600
+    }
+  ],
+  "policy_sha256": "bc4d8fea73b6973b3dbd4a0c1a339ebad36d457ca4146fce76bfdcc70b169713",
+  "config_sha256": "5706c5a8306e5277c6aaa17c351cb76e6bffc8ca98f33383b504150aa42d4f46",
+  "limitations": [
+    "One deterministic development seed; no efficacy inference.",
+    "Native task success plus measured target lift, not the stricter independent task verifier.",
+    "Scripted geometry duration is a baseline, not a learned recovery policy.",
+    "No world model, VLA checkpoint, latency scheduler or hardware test in this pilot."
+  ]
+}

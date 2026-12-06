@@ -1,0 +1,18 @@
+{
+  "scope": "Provenance recorded after the completed fixed-controller development pilot; listed source files unchanged since that execution",
+  "recorded_utc": "2026-12-06T08:05:31.025705+00:00",
+  "python": "3.12.0",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "mujoco": "3.3.5",
+  "torch": "2.8.0+cpu",
+  "execution_torch_threads": 4,
+  "source_sha256": {
+    "scripts/check_recovery_branching.py": "3eae7781a7dd65ac68b56bb7e58d82439a3df1bb388a4931c4fbee516198cba6",
+    "src/shiftguard/recovery_snapshots.py": "3b160c593184fe52fe0f32c7c65a149f7fffc81694e9833bc6156ee11d9e5b00",
+    "src/shiftguard/experiments.py": "d7d0e6b899a522f29ad47762faccec10c3ba15c921d184b41a3432770e36cc38",
+    "src/shiftguard/runtime.py": "9bd2ce4f883c151e70e866a0bdd6ba27fe9f35f4ce2fd87579dda69e31b54941",
+    "src/shiftguard/safety.py": "851d55ea69a29018a2231675fd980b5c695605bb78d9bcc2b98840d55ada3e9d",
+    "configs/recovery_feasibility.json": "5706c5a8306e5277c6aaa17c351cb76e6bffc8ca98f33383b504150aa42d4f46"
+  }
+}

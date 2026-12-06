@@ -1,0 +1,14 @@
+{
+  "full_physical_state": {
+    "exact": true,
+    "max_abs_error": 0.0
+  },
+  "perception_features": {
+    "exact": true,
+    "max_abs_error": 0.0
+  },
+  "executed_joint_velocity": {
+    "exact": true,
+    "max_abs_error": 0.0
+  }
+}
